@@ -38,15 +38,23 @@ Cores cool over geological time. Moko's output is falling — far too slowly for
 
 ## Conductors
 
-Motes move by hopping from one atom's socket to the next. Because every ordinary atom has sockets, **all ordinary matter conducts magic** — rock, water, air, flesh, metal. They differ only in how well:
+Motes move by hopping from one atom's socket to the next. Because every ordinary atom has sockets, **everything except [Null Metal](Null%20Metal.md) conducts magic** — rock, water, air, wood, flesh, metal. Nothing is a true insulator but Null Metal. What differs is **resistance**: how hard it is to push motes through.
 
-| Material | Conductivity |
+Resistance belongs to the object, not just the material. Two iron bars of different purity, two stones of different grain, or the same plank wet and dry will each resist differently. As a rough guide:
+
+| Resistance | Examples |
 |---|---|
-| [Magic Metal](Magic%20Metal.md) | Superconductor — its traps are perfectly ordered, so motes pass without scattering |
-| Carbon and organic tissue | Excellent — magic conducts through skin and flesh easily |
-| Most metals, water, rock | Good to fair |
-| Air | Poor, but not zero |
-| [Null Metal](Null%20Metal.md) | **None.** The only known insulator — its sockets are crushed shut, so there is nowhere to hop |
+| None | [Magic Metal](Magic%20Metal.md) — a superconductor; its traps are perfectly ordered, so motes pass without scattering |
+| Low | Most metals, saltwater, blood and living tissue — carbon conducts well, which is why magic passes through skin and flesh easily |
+| Moderate | Fresh water, living bone, wood, soil |
+| High | Stone, dead bone, glass |
+| Very high | Air |
+| Total | [Null Metal](Null%20Metal.md) — the only insulator; its sockets are crushed shut, so there is nowhere to hop |
+
+Resistance decides two things:
+
+- **Effort.** Low-resistance objects take a charge easily, so they're easy to move with magic. High-resistance objects fight every mote pushed into them.
+- **Heat.** Motes forced through resistance dump some of their energy as heat. A stone pushed hard enough glows or cracks before it ever lifts.
 
 Because nothing in nature insulates, released magic floods into whatever it touches. A caster standing in water or holding an iron rail loses some of a flare to their surroundings.
 
@@ -73,6 +81,8 @@ Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air h
 
 ## Casting
 
+See [Casting](Casting.md) for the full mechanics — how blood, marrow, and bone turn stored motes into a directed spell.
+
 Because everything conducts, the hard part of magic isn't putting energy out — it's **steering** it. Released motes want to flood into everything nearby; skill is forcing them down one path to one target. That's what a **focus** does. A flare without a focus has no path, sprays in every direction, and ends up as magic dust.
 
 Motes themselves drift slowly, but the push travels almost instantly, the same way electrons crawl through a wire while the current arrives at once. Charge stored in the blood moves at the speed of blood, but once a caster opens the path, the effect is immediate.
@@ -81,7 +91,7 @@ Motes themselves drift slowly, but the push travels almost instantly, the same w
 
 Creatures soak up the ground's upward flow through their skin and feet. Most creatures have a process where empty lattice cells move to the walls of their veins. As motes pass through, a cell's traps fill, it detaches, and it starts flowing in the blood. When a creature uses magical energy, these cells move to the walls of the veins to pass the energy to the creature. There is a limit to how much magical energy can be pulled or stored in the blood, though this can be increased with training.
 
-Using magic takes effort like flexing a muscle, since you're extracting motes from your blood — you can only do it for so long, and the more you do it the easier it becomes to cast bigger spells. Stamina is how fast you can empty those cells; training adds capacity and widens the path. Creatures may or may not continuously use magic; a warrior might swing harder by drawing on magical power without ever realizing they're using magic.
+Using magic takes effort like flexing a muscle, since you're extracting motes from your blood — you can only do it for so long, and the more you do it the easier it becomes to cast bigger spells. Stamina is how fast you can empty those cells; training adds capacity and widens the path. Creatures may or may not continuously use magic; a warrior might swing harder by drawing on magical power without ever realizing they're using magic. The body-level mechanics — marrow reserves, heart rate, and bones as foci — are in [Casting](Casting.md).
 
 Casting through skin is blocked by [Null Metal](Null%20Metal.md#superinsulator) — a caster in Null Metal gloves or shackles can't put magic out through their hands.
 
