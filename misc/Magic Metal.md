@@ -20,6 +20,41 @@ Due to its superconductivity magic metal can absorb energy faster than it radiat
 ### Hardness/Strength 
 Magic metal is extremely hard but not impossible to scratch. Stronger than all other metals
 
+## Why the Founders Needed It
+
+The [Founders](../species/Founders.md) had no magic of their own, and their bodies ran on machines. Magic Metal was the only way to turn a world's magic into power those machines could use. Superconductivity alone would have made it a remarkable material; what made it worth farming whole worlds for is everything that superconductivity makes possible when it works for both magic and electricity at once.
+
+### The bridge between magic and electricity
+
+Motes can only amplify something that's already happening (see [Magic — Coupling](Magic.md#coupling)). Run a small electric current through Magic Metal and push motes through it at the same time, and the motes amplify the current: a trickle goes in, a strong current comes out, and magic pays the difference. This is what a Founder **reactor** is — Magic Metal carrying a starter current, fed by a supply of motes.
+
+Nothing else can do this. Every other material wastes most of both currents as heat long before one could drive the other; only something that carries magic and electricity without loss can be the place where they meet.
+
+### A battery that refills itself
+
+Magic Metal's traps refill faster than they leak — but only while something is feeding them. On a world with a churning core, that something is the planet's constant upward flow of motes (see [Magic — Source](Magic.md#source)). Sitting on [Moko](../moko/Moko.md), a block of Magic Metal is a battery that recharges itself forever, with no fuel and no upkeep.
+
+**Off a magic world, it starves completely.** With no core beneath it, there is no flow to refill it, and it only drains. The thin wind of motes drifting between the worlds is far too weak to make up the difference; even the trickle [Null](../null/Null.md) catches from Moko, enough to sustain life adapted to it, does nothing for a battery. Every piece of Magic Metal taken off a magic world is on a countdown.
+
+This is why:
+
+- **The Founders conquered the magic worlds.** Their own homeworld had no core output, so a battery there never refilled. Power had to be grown somewhere else.
+- **Moko was the prize and Null was the supplier.** Null gave [Null Metal](Null%20Metal.md) to insulate with; Moko gave the power and the place to recharge it.
+- **Batteries were shipped, not built in place.** Charged Magic Metal moved out from the magic worlds through the orbital stations; drained batteries came back to refill.
+- **The homeworld died after the war.** Cut off from the other worlds, the last Founders were living on batteries that could only run down (see [Founders — Virus War](../species/Founders.md#virus-war)).
+
+### Lossless power
+
+As a room-temperature superconductor for both forces, Magic Metal moves power without wasting any of it — power grids, the [rail network](#canyons), and compact motors that lose nothing as heat. For the Founders this mattered most inside their own bodies: implants running in living flesh can't afford waste heat, and Magic Metal makes none.
+
+### Magic for a species without it
+
+Magic Metal shaped into bone makes a perfect focus (see [Casting — External Foci](Casting.md#external-foci)). Built into a Founder's body and fed by an internal battery, it let them cast like a mage — with no blood, marrow, or heartbeat to limit them.
+
+### Eternal life
+
+Put together, a Founder's eternal life was a power supply: a machine body that never ran down, so long as it lived on a world with a core to keep its batteries full. That's also why the [EMPs](../species/Founders.md#virus-war) killed them. A pulse that burned out the electrical side of a body built around that bridge killed the Founder inside it — while Moko's natives, who run on blood rather than circuitry, didn't notice.
+
 
 
 

@@ -127,7 +127,7 @@ Enchanted magical items hold trapped motes, radiate them, and slowly lose their 
 
 Potions are also magical items that slowly lose their magic potency over time.
 
-Items made from [Magic Metal](Magic%20Metal.md) will not lose their magical ability, because their traps refill faster than they leak.
+Items made from [Magic Metal](Magic%20Metal.md) will not lose their magical ability on a world with a magical core, because the planet's flow refills their traps faster than they leak. Taken off such a world, they starve and drain like anything else.
 
 A store of free motes — a battery — would drain into whatever it touched unless wrapped in [Null Metal](Null%20Metal.md). Every working battery needs a Null Metal casing.
 
