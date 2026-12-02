@@ -4,11 +4,17 @@
 
 ## Overview
 
-- First left their world
+- Built by [Humans](../species/ancestries/Humans.md) on Earth, a world in another star system: robots run by an AI model
+- Humans and Founders together spent Earth into a husk
+- Fled Earth alongside the Humans, as allies
+- Arrived in this solar system and settled a coreless homeworld
+- Discovered that Humans process magic, and that it can be extracted into [Magic Metal](../misc/Magic%20Metal.md)
 - Conquered the solar system
 - Domesticated planets
-- Farmed inhabitants for natural resources
+- Farmed inhabitants for natural resources, with Humans as the blueprint stock
 - Introduced vampirism and drugs to increase efficiency
+
+See [Founders](../species/Founders.md) for the full history.
 
 ---
 
