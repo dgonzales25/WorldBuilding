@@ -87,6 +87,8 @@ The two are independent. An object with high resistance but good capacity is mis
 
 The charge used to move things is free motes, so it drains into whatever the object is touching. A boulder sitting on the ground bleeds charge into the ground as fast as the mage pours it in — lifting it means charging faster than it drains, or rocking it loose first. **Once an object is airborne it holds its charge**, because air resists so strongly. Throwing is far cheaper than lifting.
 
+Resistance cuts both ways. The same resistance that makes an object hard to charge also slows its charge from draining away. A stone on dry ground holds a charge for a moment; an iron plate on wet mud loses it almost instantly. What the object is touching matters as much as what it's made of — a cart on dry wooden wheels drains slowly, a barefoot person on a wet deck drains fast.
+
 Enchantments don't drain this way, because they're trapped motes in lattice traps rather than free ones (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)).
 
 ### Heating
@@ -115,3 +117,68 @@ The [Founders](../species/Founders.md) had no innate magic, but they could build
 ### Restraint
 
 [Null Metal](Null%20Metal.md#superinsulator) bracers on the forearms seal off a mage's best beam bones. Shackles like these are how captured casters are held.
+
+## Worked Examples
+
+### Common materials
+
+Rough values for everyday materials. Every object varies — purity, grain, moisture, and shape all shift the numbers.
+
+| Material | Resistance | Capacity | In practice |
+|---|---|---|---|
+| Iron, steel, bronze | Low | Moderate | Charges fast, flies well. The default for anything thrown. |
+| Stone | High | High | Slow and hot to charge, but hits hard once charged. |
+| Wood | Moderate | Low | Poor on its own — why spears and arrows carry metal heads. |
+| Living flesh | Low | Low | Charges easily but barely moves. Pushing a person mostly means pushing their gear. |
+| Saltwater | Low | Moderate | Easy to throw; drains into anything wet it touches. |
+| Dry sand | Very high | Moderate | Air gaps between grains make it hard to charge and slow to drain. |
+| Air | Very high | Very low | The medium everything travels through, not something you throw. |
+
+### Throwing a sword
+
+1. **Charge by touch.** The mage grips the sword and drives motes in through the palm. No air in the way, and iron has low resistance, so this is fast and barely warms the blade. Holding it doesn't drain it — the mage's own hand is charged at the same pressure, so the motes have nowhere lower to go.
+2. **Throw and push together.** The mage throws normally, and at release flares along the forearm, lined up behind the blade. Magic amplifies motion that's already happening (see [Magic — Coupling](Magic.md#coupling)), so a real throw plus a push beats a push alone.
+3. **Flight.** Repulsion falls off fast with distance, so almost all the push happens in the first arm's length — the forearm works like a short gun barrel. Once airborne, the sword holds its charge because air resists so strongly.
+4. **Impact.** The sword's charge dumps into whatever it hits, as a faint sting on top of the blade.
+
+**Recoil** is the same as throwing a sword by hand, plus the push — a braced stance is enough.
+
+**Why defenders can parry it:** the sword arrives still charged, so a defender's flare repels it (see [Magic — Repulsiveness](Magic.md#repulsiveness)). A [Null Metal](Null%20Metal.md#unblockable) blade can't be thrown this way at all — it can't take a charge — but it also can't be parried.
+
+**Throwing a stone instead:** stone's high resistance makes charging slow and hot; push too hard and the stone cracks in the hand. Its high capacity means it hits hard once charged. **Slingers soak their stones in brine** — the saltwater in the pores cuts resistance while the stone keeps its capacity.
+
+### Pushing a boulder
+
+The boulder is heavy, sitting on the ground, and made of stone.
+
+1. **Charge by touch.** Palms flat on the rock. Stone resists, so charging is slow and warms the surface under the mage's hands.
+2. **Fight the drain.** The whole time, charge bleeds from the boulder into the ground. Stone's high resistance slows that drain — the same property that makes it slow to charge. On dry ground the mage can build a charge faster than it leaks; on wet ground the boulder bleeds almost as fast as it fills.
+3. **Push.** A short flare through the forearms or a shoulder blade into the rock. Friction with the ground still has to be beaten, so the push has to be strong enough to break it loose, not just nudge it.
+4. **Rock it.** The trick experienced mages use: tip the boulder up onto an edge first, physically or with a small push. Less of it touches the ground, so it drains slower, and the next push lands on a half-charged rock that's already moving.
+
+**Recoil** is the real limit here. Pushing a boulder pushes the mage back just as hard, so they brace a leg behind them like someone shoving a cart. On loose gravel or ice, the mage slides backward instead of the boulder sliding forward.
+
+**Pushing a person instead:** living flesh charges easily but has low capacity, so a bare person barely moves — and a barefoot person on a wet deck drains the charge almost instantly. An armored knight is the easier target: the steel takes the charge, and the knight goes with it.
+
+### Jumping
+
+A magical jump is a push against the ground, and the mage is the thing that moves.
+
+1. **Charge the ground.** The mage drives motes down through their leg bones into the patch of ground under their feet.
+2. **Push off it.** A flare down the shins and thighs repels the mage from that charged patch. The planet can't move, so all of the force goes into the mage, straight up.
+3. **Land.** The same trick in reverse cushions a fall: charge the ground below and push against it on the way down, bleeding off speed over the last few feet.
+
+**Grounding is the whole problem.** The patch of ground is connected to the entire planet, so the charge starts spreading the moment it arrives. Everything depends on what the mage is standing on:
+
+| Surface | Result |
+|---|---|
+| Dry rock | Good. High resistance keeps the charge in place for the instant the push needs. |
+| Dry sand | Best natural surface. The air gaps between grains hold the charge where the mage put it. |
+| A metal plate on dry stone | Excellent. The plate charges instantly, and the stone under it slows the drain. |
+| Wet soil, mud | Poor. The charge spreads away almost as fast as it's put in. |
+| Shallow water, a ship's wet deck | Nearly impossible. |
+
+**Recoil** goes into the legs exactly as in an ordinary jump, just harder. Knees and ankles take it, and a jump bigger than the body can absorb breaks bones — which also wrecks the leg as a focus on the way down.
+
+**Leather soles** matter. Dry hide has moderate resistance, so the mage's own charge leaks less into the ground while they stand there, but it's thin enough to fire a jump through.
+
