@@ -165,13 +165,26 @@ Anyone can attempt any kind of magic, and nobody is required to learn them in or
 | Pushing | Easy | Every mote has the same sign, so pushing is what magic does naturally (see [Push, pull, and hold](#push-pull-and-hold)). |
 | Solid objects | Easiest | A solid keeps its shape, can be charged by touch, and holds its charge once airborne. This is where everyone starts. |
 | Liquids | Moderate | Water charges easily but has no shape of its own. Charge spreads through the whole connected body of liquid and drains into anything wet, so the mage has to split off a parcel and keep it together. |
-| Plant growth and healing | Moderate–hard | Magic can't make flesh or wood from nothing, but it can speed up growth and repair the body is already doing (see [Magic — Coupling](Magic.md#coupling)). The mage has to feed charge into living tissue at a slow, exact rate. Too much and the tissue overheats and burns instead of knitting. |
+| Plant growth and healing | Moderate–hard | Magic can't make flesh or wood from nothing, but it can speed up growth and repair the body is already doing (see [Magic — Coupling](Magic.md#coupling)). Healing works by pushing charge into the wounded body, so it only goes as fast as the patient can take that charge in (see [Healing](#healing)). Too much at once and the tissue overheats and burns instead of knitting. |
 | Aura reading | Moderate | Stored charge radiates, and the fuller the store the stronger it radiates (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). Reading it means quieting your own flow, which takes a calm heart, until you can feel someone else's faint push against your own charge. |
 | Gas | Hard | Air has very high resistance and almost no capacity. It's miserable to charge and barely moves when pushed, so a useful gust means charging a huge volume at once. |
 | Pulling | Hard | Magic can't attract anything. A pull is a push from behind the target, and it's indirect and wasteful (see [Push, pull, and hold](#push-pull-and-hold)). |
 | Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a glowing mass, like a concentrated version of magic dust. Every mote repels every other, so the mass constantly tries to explode outward. Holding it together takes balanced pushes from every side at once, a [hold](#push-pull-and-hold) around something that's fighting back. Only a handful of mages in any generation can do it. |
 
 The difficulty follows from the physics. Solids are easy because they hold still and hold charge. Every step down the list adds something the mage has to manage at the same time: a shape that won't stay put, a living process that can't be rushed, a medium that barely takes a charge, or a force that runs the wrong way.
+
+### Healing
+
+A healer pushes magical energy into the wounded body, and the body spends it on its own repair. Charging living flesh by touch is cheap, because flesh has low resistance. Sending the charge isn't what's hard. **The bottleneck is the patient.** Charge only helps once the patient's blood has taken it up and carried it to the wound, and it can only do that as fast as their body processes magic (see [Magic — Processing](Magic.md#processing)).
+
+- **The patient sets the pace.** Someone whose body takes in magic quickly heals quickly under a healer. Someone who processes it slowly heals slowly, however strong the healer is.
+- **Overfeeding burns.** Charge pushed in faster than the patient can take it up just sits in the tissue as heat. An impatient healer scorches the wound instead of closing it, so most of the skill is matching the push to what this particular patient can absorb.
+- **Mages make good patients.** Training widens the same pathways healing relies on, so a trained caster heals far faster under a healer than an untrained farmhand with the same wound. Warriors who use magic by reflex fall somewhere in between.
+- **Environment carries over.** People raised in dense regions process magic faster, so they're better patients too (see [Environment](#environment)).
+- **Drained patients absorb faster.** An empty body takes charge in quickly, the same as in [Recovery](#recovery), so a mage who fought until empty soaks up healing well. Once they're close to full, intake slows to a crawl and so does the healing.
+- **Some patients can't be helped.** The very old, the very sick, and anyone in shock have slow or failing processing, so magical healing does the least for the people who need it most. A patient wearing [Null Metal](Null%20Metal.md#superinsulator) has to have it removed first, because charge can't pass through it.
+
+Plant growth works the same way. A sickly or slow-growing plant barely responds to magic, and a vigorous one shoots up.
 
 ## Worked Examples
 
