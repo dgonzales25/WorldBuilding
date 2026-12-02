@@ -166,7 +166,7 @@ Every kind of magic can be learned by anyone. There's no inborn gift that opens 
 | Solid objects | Easiest | A solid keeps its shape, can be charged by touch, and holds its charge once airborne. This is where everyone starts. |
 | Liquids | Moderate | Water charges easily but has no shape of its own. Charge spreads through the whole connected body of liquid and drains into anything wet, so the mage has to split off a parcel and keep it together. |
 | Plant growth and healing | Moderate–hard | Magic can't make flesh or wood from nothing, but it can speed up growth and repair the body is already doing (see [Magic — Coupling](Magic.md#coupling)). Healing works by pushing charge into the wounded body, so it only goes as fast as the patient can take that charge in (see [Healing](#healing)). Too much at once and the tissue overheats and burns instead of knitting. |
-| Aura reading | Moderate | Stored charge radiates, and the fuller the store the stronger it radiates (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). Reading it means quieting your own flow, which takes a calm heart, until you can feel someone else's faint push against your own charge. |
+| Aura reading | Moderate | Stored charge radiates, and the fuller the store the stronger it radiates (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). Reading it means quieting your own flow, which takes a calm heart, until you can feel someone else's faint push against your own charge (see [Aura reading](#aura-reading)). |
 | Gas | Hard | Air has very high resistance and almost no capacity. It's miserable to charge and barely moves when pushed, so a useful gust means charging a huge volume at once. |
 | Pulling | Hard | Magic can't attract anything. A pull is a push from behind the target, and it's indirect and wasteful (see [Push, pull, and hold](#push-pull-and-hold)). |
 | Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a glowing mass, like a concentrated version of magic dust. Every mote repels every other, so the mass constantly tries to explode outward. Holding it together takes balanced pushes from every side at once, a [hold](#push-pull-and-hold) around something that's fighting back. Any mage could learn it, but few do: the technique is hard to work out alone, and the people who know it rarely teach it. |
@@ -187,6 +187,41 @@ A healer pushes magical energy into the wounded body, and the body spends it on 
 - **Some patients can't be helped.** The very old, the very sick, and anyone in shock have slow or failing processing, so magical healing does the least for the people who need it most. A patient wearing [Null Metal](Null%20Metal.md#superinsulator) has to have it removed first, because charge can't pass through it.
 
 Plant growth works the same way. A sickly or slow-growing plant barely responds to magic, and a vigorous one shoots up.
+
+### Aura reading
+
+**Everyone has an aura because everyone leaks.** The lattice cells in the blood hold trapped motes, and trapped motes always seep out a little (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). Every day, a living body gives off a small, steady stream of magical energy through its skin. That constant output is the aura. It isn't a separate power; it's the side effect of carrying charge at all.
+
+Because every mote has the same sign, someone else's aura pushes faintly against your own charge. Aura reading is learning to feel that push.
+
+#### Strength
+
+A fuller store pushes outward harder, so **the bigger someone's reserve, the stronger their aura.** That makes the aura the most direct way to gauge how powerful someone is.
+
+- **An ordinary person** gives off a faint, even aura that nobody notices without training.
+- **A trained mage** has a noticeably denser one. Other trained casters can pick it out across a room.
+- **An overwhelming aura is easy to feel.** Anyone can feel a truly powerful mage, trained or not, as a pressure in the air. People describe it as heaviness, the hair standing up on their arms, or a sense that something is leaning on them. Nobody needs to learn to notice it.
+- **A deliberate surge** is felt even more strongly. A powerful mage who lets their output spike pushes on everyone nearby. Weaker people struggle to breathe evenly, their knees go soft, and their own casting falters, because the surge is shoving against the charge in their blood. It's not an attack, since nothing is thrown, but it can end a confrontation before one starts.
+
+#### What it tells you
+
+A skilled reader gets more than size. An aura carries traces of how a person uses magic:
+
+- **Where they cast from.** Charge pools in the bones a mage favors, so those parts of the aura run denser. A beam caster's forearms stand out, while someone who fights with wide fields carries it in the ribs and shoulders.
+- **How much they've spent.** A drained mage radiates weakly, and one who has just cast has flat spots where they pulled charge out. A reader can tell a powerful mage who is tired from a weak one who is rested.
+- **What they're doing right now.** Casting raises the pulse and pushes charge toward the bones (see [Casting raises the pulse](#casting-raises-the-pulse)), so a mage gathering a spell shows it in their aura before they move.
+- **Their control.** A calm, disciplined caster has a smooth aura. A reflexive warrior or an untrained person under stress has one that surges and flickers with their heartbeat.
+- **Where they're from.** People raised in dense regions carry bigger reserves and refill faster, and over time a reader learns to recognize that (see [Environment](#environment)).
+
+Objects have auras too. Enchanted items and potions radiate their trapped charge, and a reader can tell a fresh enchantment from one that's nearly spent.
+
+#### Reading and hiding
+
+Reading means quieting your own flow: a slow heart and steady breathing, so your own aura doesn't drown out what you're trying to feel. That's why it's harder than pushing. A reader who is panicking feels nothing but themselves.
+
+Hiding works through the same gates casters use to aim (see [Vascular Switching](#2-mental-activation--vascular-switching)). The aura leaves through the skin, so a mage who pulls blood away from the skin and holds it deep in the body cuts their aura down. Holding those gates is constant effort, like holding a muscle tense, and a hidden mage gives themselves away the moment they relax or cast.
+
+A body wrapped in [Null Metal](Null%20Metal.md#superinsulator) reads as a blank. Because the metal blocks the aura entirely, that blank is suspicious in its own right.
 
 ## Worked Examples
 

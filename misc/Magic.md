@@ -101,7 +101,7 @@ Conducting and storing are different things.
 - **Free motes** move through conductors and spread themselves out quickly, the way current runs through a wire. A flare is free motes, and it drains into whatever it touches.
 - **Trapped motes** sit in lattice traps — structures with pockets that hold a mote in place. They leak out at their own slow rate no matter what the object is touching. An enchanted sword lying on the ground keeps its enchantment because its charge is trapped.
 
-Trapped motes leak at a rate based on how full the store is: a fuller store pushes outward harder, so it leaks faster. A charged item loses a lot early and less and less over time, and the more someone or something stores, the more it radiates. That radiation can be measured to gauge someone's magical reserves.
+Trapped motes leak at a rate based on how full the store is: a fuller store pushes outward harder, so it leaks faster. A charged item loses a lot early and less and less over time, and the more someone or something stores, the more it radiates. That radiation can be measured to gauge someone's magical reserves. In living creatures it's called an aura (see [Casting — Aura reading](Casting.md#aura-reading)).
 
 When a mote breaks free of a trap it usually gives off a flash of light. This one rule is behind [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds glowing as they discharge, the [Aurora](Aurora.md), and magic dust.
 
