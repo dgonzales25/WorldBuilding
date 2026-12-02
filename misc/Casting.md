@@ -99,6 +99,7 @@ That waste heat is usable. Forcing motes through a high-resistance object will w
 
 - **Recoil** — pushing an object pushes back on the mage's own charged bone, with equal force. Heavy casting takes a braced stance, and a mage who throws a boulder without bracing goes flying the other way. It's the same reason the Founders' rail had to be [buried in solid rock](Magic%20Metal.md#canyons).
 - **Overheating** — even blood and tissue have some resistance. Over-channeling heats the mage from the inside: nosebleeds, internal burns, heatstroke.
+- **Spasms** — nerves run on tiny electrical signals, and heavy channeling drags a little current into them (see [Magic — Magic and Electricity](Magic.md#magic-and-electricity)). Push too hard and the mage's muscles twitch, cramp, or seize — dangerous in the middle of a fight or a jump.
 - **Blood starvation** — shunting too much blood into the limbs for heavy casting drains it from the brain. Tunnel vision first, then blackout.
 - **Broken bones** — a fracture ruins the bone's alignment. Fields scatter, and the charge discharges painfully into the surrounding muscle. A broken arm takes a mage's best focus out of action until it heals.
 

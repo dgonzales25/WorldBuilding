@@ -26,9 +26,23 @@ The [Founders](../species/Founders.md) had no magic of their own, and their bodi
 
 ### The bridge between magic and electricity
 
-Motes can only amplify something that's already happening (see [Magic — Coupling](Magic.md#coupling)). Run a small electric current through Magic Metal and push motes through it at the same time, and the motes amplify the current: a trickle goes in, a strong current comes out, and magic pays the difference. This is what a Founder **reactor** is — Magic Metal carrying a starter current, fed by a supply of motes.
+A flow of motes drags electrons along with it, and a flow of electrons drags motes (see [Magic — Magic and Electricity](Magic.md#magic-and-electricity)). In ordinary matter that drag is scattered into heat. In Magic Metal, perfectly ordered sockets and superconduction for both forces let the two flows move in lockstep, so the drag works in both directions without loss.
 
-Nothing else can do this. Every other material wastes most of both currents as heat long before one could drive the other; only something that carries magic and electricity without loss can be the place where they meet.
+#### Reactors — magic into electricity
+
+Motes on their own only jostle electrons that are already wandering at random, which just makes heat. A Founder **reactor** runs a small starter current through Magic Metal to give the electrons a direction, then feeds motes through it. The motes amplify the current (see [Magic — Coupling](Magic.md#coupling)): a trickle goes in, a strong current comes out, and magic pays the difference.
+
+#### Pumps — electricity into magic
+
+Run current through Magic Metal and it drags motes along. An electric **pump** can:
+
+- **Concentrate** motes — packing a battery fuller than the planet's flow alone ever would.
+- **Route** them — moving charge by wire from a large store into wherever it's needed, such as a train's [skid](#canyons).
+- **Not create** them. Motes are only made in planetary cores. Off a magic world there are no new motes to pump, so a pump can't refill anything there.
+
+Together these closed the loop of Founder engineering: the planet's flow fills Magic Metal, reactors turn it into electricity, and pumps send motes wherever they're needed.
+
+Nothing else can do this. Every other material scatters the drag as heat long before one flow could drive the other; only something that carries magic and electricity without loss can be the place where they meet.
 
 ### A battery that refills itself
 
@@ -53,7 +67,7 @@ Magic Metal shaped into bone makes a perfect focus (see [Casting — External Fo
 
 ### Eternal life
 
-Put together, a Founder's eternal life was a power supply: a machine body that never ran down, so long as it lived on a world with a core to keep its batteries full. That's also why the [EMPs](../species/Founders.md#virus-war) killed them. A pulse that burned out the electrical side of a body built around that bridge killed the Founder inside it — while Moko's natives, who run on blood rather than circuitry, didn't notice.
+Put together, a Founder's eternal life was a power supply: a machine body that never ran down, so long as it lived on a world with a core to keep its batteries full. That's also why the [EMPs](../species/Founders.md#virus-war) killed them. An EMP drives a sudden, enormous electrical surge through every conductor it reaches. In a Founder's Magic Metal implants, that surge dragged the motes violently, and the implants dumped their whole charge at once — inside a body that couldn't afford waste heat. Moko's natives carry no Magic Metal in them; the surge passed through them with nothing to drag, and they didn't notice.
 
 
 

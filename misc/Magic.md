@@ -70,11 +70,29 @@ Resistance is only half of how easily something moves with magic; the other half
 
 Because nothing in nature insulates, released magic floods into whatever it touches. A caster standing in water or holding an iron rail loses some of a flare to their surroundings.
 
+## Magic and Electricity
+
+Magic and electricity are separate forces, but they meet **inside the atoms they share**. Electrons flow through the same atoms that motes knock through. When a mote chain passes through an atom it jostles it, and the jostle hands some momentum to the atom's electrons. So a flow of motes drags electrons along, and a flow of electrons drags motes along.
+
+In ordinary matter this drag is wasted. The sockets are jumbled, so the jostles point every which way, the electrons are shoved at random, and nearly all of it turns into heat — nothing anyone would notice except as a little extra warmth.
+
+In [Magic Metal](Magic%20Metal.md) the sockets are perfectly ordered and the electron paths run the same way, and both flows superconduct. The mote chain and the electrons move in lockstep and the drag passes cleanly from one to the other. It is the one material where the two forces can usefully drive each other (see [Magic Metal — The bridge](Magic%20Metal.md#the-bridge-between-magic-and-electricity)):
+
+- **Magic into electricity** — motes fed through Magic Metal drag electrons into a current. This is a Founder **reactor**.
+- **Electricity into magic** — current run through Magic Metal drags motes along. This is an electric **pump**. It can move and concentrate motes, but never make them; only a planet's core does that (see [Motes](#motes)).
+
+Outside Magic Metal, the drag only matters at enormous currents:
+
+- **Lightning** carries enough current that its drag on motes is real. Ground a bolt has struck holds stray magical charge for a while, and the glass tubes lightning fuses in sand can keep a little.
+- **Nerves** run on tiny electrical signals. Heavy channeling through the body drags a little current into them, which is why over-channeling brings twitching and muscle spasms (see [Casting — Physical Limits](Casting.md#5-physical-limits-and-risks)).
+
+What doesn't happen: the drag needs both flows in the same conductor. Fields don't touch each other, and [Null Metal](Null%20Metal.md), which carries neither, can't host it at all.
+
 ## Magic and Magnetism
 
 Magic behaves like static electricity, not like magnetism. Motes are single charges of one sign, and charged things push on each other whether they're moving or still. There is no magical equivalent of a magnet's two poles, no magical attraction between flowing streams, and no way for a changing flow of motes to drive motes in a nearby object without touching it or sending a charge through the air.
 
-Ordinary electricity and magnetism still exist alongside magic and work as they always do — [Magic Metal](Magic%20Metal.md) conducts both — but they're a separate force. A magnet doesn't move a charged object, and magic doesn't move a compass needle.
+Ordinary electricity and magnetism still exist alongside magic and work as they always do, as a separate force. A magnet doesn't move a charged object, and magic doesn't move a compass needle. The only place the two forces meet is inside matter carrying both flows at once (see [Magic and Electricity](#magic-and-electricity)).
 
 ## Free and Trapped Motes
 
