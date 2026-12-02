@@ -4,45 +4,150 @@
 
 ## Overview
 
-Magic in this world is energy. There is no creating material from nothing, but there is the ability to enhance something that is already there — you can't just make fire appear, there needs to be a source. However, this can be used to incorporate different elements or make attacks stronger or weaker. Putting magical energy into fire will make it burn hotter and bigger. It takes magical stamina to do things for a long time or learn how to channel energy quickly — levitating a small object is easy, but levitating a city is impossible.
+Magic in this world is energy, and that energy is carried by a particle: the **mote**. A mote carries magical energy the way an electron carries electrical energy — the mote is the carrier, not the energy itself. Everything else in this document follows from how motes are made, how they move, and where they get stuck.
 
-Magic can be flared to push magical energy out without a focus. While in air, this causes magic dust to be created, which will disappear.
+There is no creating material from nothing, but there is the ability to enhance something that is already there — you can't just make fire appear, there needs to be a source (see [Coupling](#coupling)). However, this can be used to incorporate different elements or make attacks stronger or weaker. Putting magical energy into fire will make it burn hotter and bigger. It takes magical stamina to do things for a long time or learn how to channel energy quickly — levitating a small object is easy, but levitating a city is impossible.
 
-Magical energy can be trapped inside the lattice structures of materials. Eventually magical energy decays, but at a slow rate. Magical energy radiates from charged creatures and items at a rate based on the charge, causing a slow, gradual decay in magical power. It is possible to measure this radiation to gauge someone's magical reserves — the more stored, the more that radiates off.
+## Motes
 
-[Magic Metal](Magic%20Metal.md) combines a lattice to trap magic with a mechanism to place magical energy into the lattice. It refills over time, but takes time. It can act as a superconductor since it can absorb magical energy at the rate it loses it from transporting it.
+Every mote carries the same fixed amount of magical charge, and every mote carries it with the same sign. There is only one kind of mote — no anti-mote, no second particle.
+
+**Motes are never created or destroyed above ground.** They are made in a planet's core and nowhere else; after that, they only move. What looks like magic "decaying" is motes leaking out of wherever they were stored and scattering into the background. Magical energy is never lost, only spread too thin to use.
+
+**Magical energy** is what motes carry when they have somewhere to go. A large store of motes with a path to flow down is powerful; the same number of motes spread evenly does nothing — the same way a battery is only useful because one end is fuller than the other.
+
+### Sockets
+
+Every ordinary atom carries a faint, fixed magical charge opposite to a mote's, and has **sockets** — places a mote can sit. Sockets come in two kinds:
+
+- **Balancing sockets** hold the motes that cancel out the atom's opposite charge. The planet's background flow keeps them full, which is why everyday matter reads as magically neutral. Balancing motes are held firmly: an outside charge can't shove them around, so a charged object never pulls on a neutral one.
+- **Spare sockets** sit empty at rest. When something is magically charged, the excess motes are sitting in its spare sockets. How many spare sockets an object has for its weight is its **capacity** — how much charge it can take.
+
+[Null Metal](Null%20Metal.md) has no sockets of either kind. Nothing balances its opposite charge, so it's attracted to magic; there's nowhere to put a mote, so it can't be charged; and there's nothing to pass a mote along, so it insulates.
 
 ## Source
 
-The source of magical energy is the core of the planet. Magical energy radiates out of the planet into space.
+The source of magical energy is the core of the planet. A planet's churning molten core generates motes; a still or solid core makes none. How much magic a world has depends on what its core is doing:
 
-Lava has a higher magical charge due to it coming from deeper in the planet.
+- [Moko](../moko/Moko.md) — a large, hot, churning core. Strong, steady output.
+- [Null](../null/Null.md) — a cold, solid core. No output of its own; it lives on the trickle drifting over from Moko.
+- [Fae](../solar-system/Fae.md) — a chaotic core that churns in surges and eddies, so its output gusts instead of flowing steadily. This is the physical root of Fae's wild magic.
+
+Motes are made under enormous pressure at the core, so the pressure is always higher below than above. The result is a **constant, slow upward flow of motes through the whole planet** and out into space. Life on Moko evolved bathed in that flow the way plants evolved in sunlight.
+
+Because rock conducts (see [Conductors](#conductors)), the crust doesn't hold back the core's output — what limits it is how fast the core makes motes. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles, see [Aurora](Aurora.md)) or where fresh material has come up from deep down. Lava has a higher magical charge because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
+
+Motes that escape into space don't vanish — they drift outward as a thin wind between the worlds. That wind is what Null catches from Moko.
+
+Cores cool over geological time. Moko's output is falling — far too slowly for anyone to notice in a lifetime.
 
 ## Conductors
 
-Carbon is a conductor of magic, which allows most organic structures to conduct magic. Magic can conduct through skin.
+Motes move through matter as a **knock-on chain**, like a Newton's cradle. A mote pushed into a full socket knocks that socket's mote on to the next atom, which knocks the next, and so on. Each mote only shifts a little, but the push runs down the chain almost instantly — which is why magic drifts slowly but acts at once (see [Casting](#casting)). Full sockets don't block the flow; the flow runs through them.
+
+Because every ordinary atom has sockets, **everything except [Null Metal](Null%20Metal.md) conducts magic** — rock, water, air, wood, flesh, metal. Nothing is a true insulator but Null Metal. What differs is **resistance**: how cleanly a knock passes from one atom to the next. Two things set it:
+
+- **Spacing.** Sockets packed close together make short, easy knocks. Sockets far apart make long, lossy ones — which is why air resists so strongly.
+- **Order.** Sockets in neat rows pass the knock straight down the line. Jumbled sockets send it ricocheting, and every ricochet loses energy as heat — which is why stone, a jumble of mismatched grains, resists more than metal.
+
+Resistance belongs to the object, not just the material. Two iron bars of different purity, two stones of different grain, or the same plank wet and dry will each resist differently. As a rough guide:
+
+| Resistance | Examples |
+|---|---|
+| None | [Magic Metal](Magic%20Metal.md) — a superconductor; its sockets are perfectly ordered, so nothing scatters |
+| Low | Most metals, saltwater, blood and living tissue — carbon conducts well, which is why magic passes through skin and flesh easily |
+| Moderate | Fresh water, living bone, wood, soil |
+| High | Stone, dead bone, glass |
+| Very high | Air — its sockets are far apart |
+| Total | [Null Metal](Null%20Metal.md) — the only insulator; it has no sockets to pass a knock along |
+
+Resistance decides two things:
+
+- **Effort.** Low-resistance objects take a charge easily. High-resistance objects fight every mote pushed into them.
+- **Heat.** Motes forced through resistance dump some of their energy as heat. A stone pushed hard enough glows or cracks before it ever lifts. Heat doesn't change resistance in return — a hot stone resists no more than a cold one.
+
+Resistance is only half of how easily something moves with magic; the other half is its [capacity](#sockets). See [Casting — Moving Things](Casting.md#4-moving-things).
+
+Because nothing in nature insulates, released magic floods into whatever it touches. A caster standing in water or holding an iron rail loses some of a flare to their surroundings.
+
+## Magic and Electricity
+
+Magic and electricity are separate forces, but they meet **inside the atoms they share**. Electrons flow through the same atoms that motes knock through. When a mote chain passes through an atom it jostles it, and the jostle hands some momentum to the atom's electrons. So a flow of motes drags electrons along, and a flow of electrons drags motes along.
+
+In ordinary matter this drag is wasted. The sockets are jumbled, so the jostles point every which way, the electrons are shoved at random, and nearly all of it turns into heat — nothing anyone would notice except as a little extra warmth.
+
+In [Magic Metal](Magic%20Metal.md) the sockets are perfectly ordered and the electron paths run the same way, and both flows superconduct. The mote chain and the electrons move in lockstep and the drag passes cleanly from one to the other. It is the one material where the two forces can usefully drive each other (see [Magic Metal — The bridge](Magic%20Metal.md#the-bridge-between-magic-and-electricity)):
+
+- **Magic into electricity** — motes fed through Magic Metal drag electrons into a current. This is a Founder **reactor**.
+- **Electricity into magic** — current run through Magic Metal drags motes along. This is an electric **pump**. It can move and concentrate motes, but never make them; only a planet's core does that (see [Motes](#motes)).
+
+Outside Magic Metal, the drag only matters at enormous currents:
+
+- **Lightning** carries enough current that its drag on motes is real. Ground a bolt has struck holds stray magical charge for a while, and the glass tubes lightning fuses in sand can keep a little.
+- **Nerves** run on tiny electrical signals. Heavy channeling through the body drags a little current into them, which is why over-channeling brings twitching and muscle spasms (see [Casting — Physical Limits](Casting.md#5-physical-limits-and-risks)).
+
+What doesn't happen: the drag needs both flows in the same conductor. Fields don't touch each other, and [Null Metal](Null%20Metal.md), which carries neither, can't host it at all.
+
+## Magic and Magnetism
+
+Magic behaves like static electricity, not like magnetism. Motes are single charges of one sign, and charged things push on each other whether they're moving or still. There is no magical equivalent of a magnet's two poles, no magical attraction between flowing streams, and no way for a changing flow of motes to drive motes in a nearby object without touching it or sending a charge through the air.
+
+Ordinary electricity and magnetism still exist alongside magic and work as they always do, as a separate force. A magnet doesn't move a charged object, and magic doesn't move a compass needle. The only place the two forces meet is inside matter carrying both flows at once (see [Magic and Electricity](#magic-and-electricity)).
+
+## Free and Trapped Motes
+
+Conducting and storing are different things.
+
+- **Free motes** move through conductors and spread themselves out quickly, the way current runs through a wire. A flare is free motes, and it drains into whatever it touches.
+- **Trapped motes** sit in lattice traps — structures with pockets that hold a mote in place. They leak out at their own slow rate no matter what the object is touching. An enchanted sword lying on the ground keeps its enchantment because its charge is trapped.
+
+Trapped motes leak at a rate based on how full the store is: a fuller store pushes outward harder, so it leaks faster. A charged item loses a lot early and less and less over time, and the more someone or something stores, the more it radiates. That radiation can be measured to gauge someone's magical reserves.
+
+When a mote breaks free of a trap it usually gives off a flash of light. This one rule is behind [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds glowing as they discharge, the [Aurora](Aurora.md), and magic dust.
+
+**Magic dust:** a flare pushes magical energy out without a focus. Those loose motes latch onto air and floating dust, glow briefly, and scatter. The dust disappears because the motes leak back into the background.
+
+[Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) are geodes whose crystal traps are packed far past stable. Cracking one breaks the traps all at once.
+
+## Coupling
+
+Motes can only hand their energy to something that is already happening — a reaction that's running, an object that's moving, a force already at work. Magic amplifies; it doesn't start things.
+
+Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air has nothing for the motes to couple to, so no fire appears. A sword swing is already moving, so motes can make it hit harder. This is why every spell needs a source.
+
+## Casting
+
+See [Casting](Casting.md) for the full mechanics — how blood, marrow, and bone turn stored motes into a directed spell.
+
+Because everything conducts, the hard part of magic isn't putting energy out — it's **steering** it. Released motes want to flood into everything nearby; skill is forcing them down one path to one target. That's what a **focus** does. A flare without a focus has no path, sprays in every direction, and ends up as magic dust.
+
+Motes themselves drift slowly, but the push travels almost instantly, the same way electrons crawl through a wire while the current arrives at once. Charge stored in the blood moves at the speed of blood, but once a caster opens the path, the effect is immediate.
 
 ## Processing
 
-Most creatures have a process where empty lattice cells move to the walls of their veins. As magical energy passes through a cell it gets charged and detaches, then starts flowing in the blood. When a creature uses magical energy, these cells move to the walls of the veins to pass the energy to the creature. There is a limit to how much magical energy can be pulled or stored in the blood, though this can be increased with training.
+Creatures soak up the ground's upward flow through their skin and feet. Most creatures have a process where empty lattice cells move to the walls of their veins. As motes pass through, a cell's traps fill, it detaches, and it starts flowing in the blood. When a creature uses magical energy, these cells move to the walls of the veins to pass the energy to the creature. There is a limit to how much magical energy can be pulled or stored in the blood, though this can be increased with training.
 
-Using magic takes effort like flexing a muscle, since you're extracting the magical energy from your blood — you can only do it for so long, and the more you do it the easier it becomes to cast bigger spells. Creatures may or may not continuously use magic; a warrior might swing harder by drawing on magical power without ever realizing they're using magic.
+Using magic takes effort like flexing a muscle, since you're extracting motes from your blood — you can only do it for so long, and the more you do it the easier it becomes to cast bigger spells. Stamina is how fast you can empty those cells; training adds capacity and widens the path. Creatures may or may not continuously use magic; a warrior might swing harder by drawing on magical power without ever realizing they're using magic. The body-level mechanics — marrow reserves, heart rate, and bones as foci — are in [Casting](Casting.md).
+
+Casting through skin is blocked by [Null Metal](Null%20Metal.md#superinsulator) — a caster in Null Metal gloves or shackles can't put magic out through their hands.
 
 ## Repulsiveness
 
-Two sources of magical energy repel each other — like charges repel. [Null Metal](Null%20Metal.md) carries the opposite charge, so it's the one exception: instead of being pushed away by magic, it's pulled toward it.
+Two sources of magical energy repel each other — like charges repel, because every mote carries the same sign. [Null Metal](Null%20Metal.md) is the one exception: it has no sockets to balance its opposite charge, so instead of being pushed away by magic, it's pulled toward it.
 
 On its own this force is faint, on the order of a pound, whether it's the repulsion between two charged objects or the pull toward something null. It's rarely strong enough to notice in the moment — but it never stops, and applied for centuries or millennia even a pound of constant push or pull is enough to keep dust from settling on an exposed surface, or to work a weak spot loose.
 
-Flaring changes the scale entirely: a creature can push far more magical energy through themselves for a brief moment, spiking that same force by orders of magnitude — enough to physically deflect an incoming weapon. This takes skill and can't be sustained; it's a controlled overload of the ambient baseline, not a different force.
+Flaring changes the scale entirely: a creature can push far more motes through themselves for a brief moment, spiking that same force by orders of magnitude — enough to physically deflect an incoming weapon. This takes skill and can't be sustained; it's a controlled overload of the ambient baseline, not a different force.
 
 ## Magic items
 
-Enchanted magical items radiate magical energy and slowly lose their magic properties unless recharged by something or someone.
+Enchanted magical items hold trapped motes, radiate them, and slowly lose their magic properties unless recharged by something or someone.
 
 Potions are also magical items that slowly lose their magic potency over time.
 
-Items made from [Magic Metal](Magic%20Metal.md) will not lose their magical ability.
+Items made from [Magic Metal](Magic%20Metal.md) will not lose their magical ability on a world with a magical core, because the planet's flow refills their traps faster than they leak. Taken off such a world, they starve and drain like anything else.
+
+A store of free motes — a battery — would drain into whatever it touched unless wrapped in [Null Metal](Null%20Metal.md). Every working battery needs a Null Metal casing.
 
 ## Power level
 
