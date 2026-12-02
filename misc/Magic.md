@@ -152,3 +152,5 @@ A store of free motes — a battery — would drain into whatever it touched unl
 ## Power level
 
 Magic is basically like a muscle and needs to be exercised to grow in power. However, as creatures get older they don't lose magical ability.
+
+Spent magic refills fastest when a creature is nearly empty and slows as it fills, so spending deep and recovering is how casters train (see [Casting — Recovery](Casting.md#recovery)). Creatures raised where the planet's flow runs dense grow bigger reserves, like runners trained at altitude (see [Casting — Environment](Casting.md#environment)). Some kinds of magic are far harder than others; the usual order of learning is in [Casting — Progression](Casting.md#progression).

@@ -29,6 +29,33 @@ Charge moves at the speed of blood, so **blood flow sets the current**:
 
 Mages train breathing and calm the way archers do, because panic makes for powerful, sloppy magic.
 
+### Casting raises the pulse
+
+Casting itself speeds the heart. As a mage pulls charge out of the blood feeding a bone, that blood goes flat, and the body answers the way it answers a sprint: the heart pumps harder to keep charged blood arriving where it's being spent. Sustained casting is cardio. A mage holding a spell for minutes ends up flushed, breathing hard, and pounding, even if they never moved their feet.
+
+This builds a feedback loop. Casting raises the pulse, a higher pulse raises output and loosens control, and looser control wastes charge, so the body asks for more blood still. Left alone, heavy casting drifts toward a flare. Most of a mage's calm training is about breaking this loop: keeping the heart steady while the body asks it to race.
+
+It also gives casters away. A racing pulse with no exertion to explain it is the oldest tell there is. Interrogators and duelists watch the throat.
+
+### Recovery
+
+Spent charge comes back the same way it arrived. The body soaks up the planet's upward flow through the skin, and empty lattice cells along the vein walls catch it (see [Magic — Processing](Magic.md#processing)). **How fast that happens depends on how empty the mage is.**
+
+Every empty cell is a place for a mote to land. A drained mage has empty cells lining every vein, all catching at once, so charge pours back in. As the cells fill there are fewer places left to land, and the refill slows. Recovery is logarithmic: it climbs steeply at first and then flattens out.
+
+- **Drained** — recovery is fastest. A mage who has run themselves to empty gets a large share of it back in a short rest.
+- **Half full** — steady and noticeably slower.
+- **Nearly full** — a crawl. The last stretch takes longer than everything before it.
+
+In practice:
+
+- **Topping off is slow, refilling is fast.** A mage who casts a little and rests barely recovers anything, because there was hardly any room to fill. A mage who spends deep recovers far more charge in the same rest.
+- **Few mages walk around full.** Getting the last bit back is so slow that most working casters live a little below their ceiling and accept it.
+- **Spending deep is how mages train.** Draining low and refilling fast pushes more charge through the body per day, which is what builds capacity (see [Magic — Power level](Magic.md#power-level)). It's the magical version of training to failure.
+- **Marrow refills last.** Blood fills first because it's the part touching the vein walls. Marrow only refills from the blood, so a mage who drew on their deep reserve recovers their everyday charge long before the reserve comes back. That's why marrow-drain is felt for days.
+
+The local flow sets the overall speed. The same mage refills faster near the poles or over fresh lava than on ordinary ground (see [Environment](#environment)), but the curve has the same shape everywhere.
+
 ## 2. Mental Activation — Vascular Switching
 
 The small muscle rings that gate blood into each patch of tissue are, in most creatures, wired to nerves under conscious control. A trained caster can choose where their blood goes.
@@ -109,6 +136,16 @@ That waste heat is usable. Forcing motes through a high-resistance object will w
 
 Bone shape and density vary by ancestry, so casting styles do too. Heavy, long-boned peoples throw powerful beams; slender-boned peoples trade raw power for fine control; dense-boned peoples take more heat before burning out.
 
+### Environment
+
+The upward flow of motes isn't the same everywhere. It runs denser where the crust is thin, near fresh volcanic rock, and deep underground (see [Magic — Source](Magic.md#source)). **People raised or trained in dense regions are better at magic**, the same way runners who train at high altitude outperform everyone once they come down.
+
+Bodies adapt to the flow they live in. In a dense region the blood is always taking in more motes than usual, so the body builds more lattice cells, the vein walls carry more of them, and the pathways that move charge widen to handle the load. A mage from there carries a bigger tank and a faster refill wherever they go.
+
+- **The advantage travels but fades.** A mage who moves to ordinary ground keeps the edge for a season or so, then slowly settles back toward the local norm. One who goes back home regains it.
+- **Training camps follow the flow.** Serious schools of magic sit in dense places or send students there for training, and families with the means send their children.
+- **Thin regions breed careful casters.** People from low-flow land refill slowly and can't afford waste, so they tend toward efficient, precise styles.
+
 ### External foci
 
 A **staff** or **wand** is an external bone — a straight conductor held in line with the arm. A Magic Metal staff beats any living bone: no resistance, no heating, no fractures. It also lets an injured mage keep casting.
@@ -118,6 +155,23 @@ The [Founders](../species/Founders.md) had no innate magic, but they could build
 ### Restraint
 
 [Null Metal](Null%20Metal.md#superinsulator) bracers on the forearms seal off a mage's best beam bones. Shackles like these are how captured casters are held.
+
+## Progression
+
+Anyone can attempt any kind of magic, and nobody is required to learn them in order. But some kinds are much easier than others, and most mages learn them in roughly this sequence, from easiest to hardest:
+
+| Kind | Difficulty | Why |
+|---|---|---|
+| Pushing | Easy | Every mote has the same sign, so pushing is what magic does naturally (see [Push, pull, and hold](#push-pull-and-hold)). |
+| Solid objects | Easiest | A solid keeps its shape, can be charged by touch, and holds its charge once airborne. This is where everyone starts. |
+| Liquids | Moderate | Water charges easily but has no shape of its own. Charge spreads through the whole connected body of liquid and drains into anything wet, so the mage has to split off a parcel and keep it together. |
+| Plant growth and healing | Moderate–hard | Magic can't make flesh or wood from nothing, but it can speed up growth and repair the body is already doing (see [Magic — Coupling](Magic.md#coupling)). The mage has to feed charge into living tissue at a slow, exact rate. Too much and the tissue overheats and burns instead of knitting. |
+| Aura reading | Moderate | Stored charge radiates, and the fuller the store the stronger it radiates (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). Reading it means quieting your own flow, which takes a calm heart, until you can feel someone else's faint push against your own charge. |
+| Gas | Hard | Air has very high resistance and almost no capacity. It's miserable to charge and barely moves when pushed, so a useful gust means charging a huge volume at once. |
+| Pulling | Hard | Magic can't attract anything. A pull is a push from behind the target, and it's indirect and wasteful (see [Push, pull, and hold](#push-pull-and-hold)). |
+| Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a glowing mass, like a concentrated version of magic dust. Every mote repels every other, so the mass constantly tries to explode outward. Holding it together takes balanced pushes from every side at once, a [hold](#push-pull-and-hold) around something that's fighting back. Only a handful of mages in any generation can do it. |
+
+The difficulty follows from the physics. Solids are easy because they hold still and hold charge. Every step down the list adds something the mage has to manage at the same time: a shape that won't stay put, a living process that can't be rushed, a medium that barely takes a charge, or a force that runs the wrong way.
 
 ## Worked Examples
 
