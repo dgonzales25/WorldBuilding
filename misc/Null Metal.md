@@ -6,7 +6,7 @@
 
 Null metal is metal that has been formed with no natural magic lattices, so it can't hold or channel magic the way [Magic Metal](Magic%20Metal.md) does. That doesn't mean it's inert, though.
 
-Every ordinary atom has sockets that motes can sit in, and carries a faint opposite charge that the motes it picks up balance out (see [Magic — Sockets](Magic.md#sockets)). Null Metal is crushed so hard during forming that its sockets close up. Motes can no longer get in to balance it, but the opposite pull still reaches out — leaving it permanently charged opposite to ordinary magic. Instead of repelling magically charged matter the way everything else does, it's drawn toward it. One fact — sealed sockets — is behind every one of its properties below.
+Every ordinary atom carries a faint charge opposite to magic, plus sockets that hold motes to balance it out (see [Magic — Sockets](Magic.md#sockets)). Null Metal is formed under such pressure that no sockets form at all. Its atoms still carry the opposite charge, but there's nowhere for a mote to sit and cancel it — leaving it permanently charged opposite to ordinary magic. Instead of repelling magically charged matter the way everything else does, it's drawn toward it. One fact — no sockets — is behind every one of its properties below.
 
 ## Properties
 
@@ -24,7 +24,7 @@ Because it pulls in whatever magically charged dust and sediment drifts within r
 
 ### Superinsulator
 
-It can be made into a superinsulator for magical energy and electrical energy. With its sockets sealed, motes have nowhere to hop, so magic can't pass through it at all.
+It can be made into a superinsulator for magical energy and electrical energy. With no sockets, there's nothing to pass a mote along, so magic can't pass through it at all.
 
 It is the **only** known magical insulator. Every other material conducts magic to some degree (see [Magic — Conductors](Magic.md#conductors)), which makes Null Metal the only way to fence magic in, route it, or keep it out:
 
@@ -35,4 +35,4 @@ It is the **only** known magical insulator. Every other material conducts magic 
 
 ## Forging
 
-This requires the metal to be formed under immense pressure, causing no lattices to be formed.
+This requires the metal to be formed under immense pressure, so that neither lattices nor sockets form.

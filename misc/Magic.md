@@ -18,11 +18,16 @@ Every mote carries the same fixed amount of magical charge, and every mote carri
 
 ### Sockets
 
-Every ordinary atom has sockets — places a mote can sit. Ordinary atoms also carry a faint opposite magical charge of their own, balanced out by the motes they pick up from the background. That's why everyday matter reads as magically neutral, and why something only becomes noticeably "charged" when it holds more motes than its sockets balance.
+Every ordinary atom carries a faint, fixed magical charge opposite to a mote's, and has **sockets** — places a mote can sit. Sockets come in two kinds:
+
+- **Balancing sockets** hold the motes that cancel out the atom's opposite charge. The planet's background flow keeps them full, which is why everyday matter reads as magically neutral. Balancing motes are held firmly: an outside charge can't shove them around, so a charged object never pulls on a neutral one.
+- **Spare sockets** sit empty at rest. When something is magically charged, the excess motes are sitting in its spare sockets. How many spare sockets an object has for its weight is its **capacity** — how much charge it can take.
+
+[Null Metal](Null%20Metal.md) has no sockets of either kind. Nothing balances its opposite charge, so it's attracted to magic; there's nowhere to put a mote, so it can't be charged; and there's nothing to pass a mote along, so it insulates.
 
 ## Source
 
-The source of magical energy is the core of the planet. A planet's churning molten core generates motes the way a churning core generates a magnetic field. How much magic a world has depends on what its core is doing:
+The source of magical energy is the core of the planet. A planet's churning molten core generates motes; a still or solid core makes none. How much magic a world has depends on what its core is doing:
 
 - [Moko](../moko/Moko.md) — a large, hot, churning core. Strong, steady output.
 - [Null](../null/Null.md) — a cold, solid core. No output of its own; it lives on the trickle drifting over from Moko.
@@ -38,25 +43,38 @@ Cores cool over geological time. Moko's output is falling — far too slowly for
 
 ## Conductors
 
-Motes move by hopping from one atom's socket to the next. Because every ordinary atom has sockets, **everything except [Null Metal](Null%20Metal.md) conducts magic** — rock, water, air, wood, flesh, metal. Nothing is a true insulator but Null Metal. What differs is **resistance**: how hard it is to push motes through.
+Motes move through matter as a **knock-on chain**, like a Newton's cradle. A mote pushed into a full socket knocks that socket's mote on to the next atom, which knocks the next, and so on. Each mote only shifts a little, but the push runs down the chain almost instantly — which is why magic drifts slowly but acts at once (see [Casting](#casting)). Full sockets don't block the flow; the flow runs through them.
+
+Because every ordinary atom has sockets, **everything except [Null Metal](Null%20Metal.md) conducts magic** — rock, water, air, wood, flesh, metal. Nothing is a true insulator but Null Metal. What differs is **resistance**: how cleanly a knock passes from one atom to the next. Two things set it:
+
+- **Spacing.** Sockets packed close together make short, easy knocks. Sockets far apart make long, lossy ones — which is why air resists so strongly.
+- **Order.** Sockets in neat rows pass the knock straight down the line. Jumbled sockets send it ricocheting, and every ricochet loses energy as heat — which is why stone, a jumble of mismatched grains, resists more than metal.
 
 Resistance belongs to the object, not just the material. Two iron bars of different purity, two stones of different grain, or the same plank wet and dry will each resist differently. As a rough guide:
 
 | Resistance | Examples |
 |---|---|
-| None | [Magic Metal](Magic%20Metal.md) — a superconductor; its traps are perfectly ordered, so motes pass without scattering |
+| None | [Magic Metal](Magic%20Metal.md) — a superconductor; its sockets are perfectly ordered, so nothing scatters |
 | Low | Most metals, saltwater, blood and living tissue — carbon conducts well, which is why magic passes through skin and flesh easily |
 | Moderate | Fresh water, living bone, wood, soil |
 | High | Stone, dead bone, glass |
-| Very high | Air |
-| Total | [Null Metal](Null%20Metal.md) — the only insulator; its sockets are crushed shut, so there is nowhere to hop |
+| Very high | Air — its sockets are far apart |
+| Total | [Null Metal](Null%20Metal.md) — the only insulator; it has no sockets to pass a knock along |
 
 Resistance decides two things:
 
-- **Effort.** Low-resistance objects take a charge easily, so they're easy to move with magic. High-resistance objects fight every mote pushed into them.
-- **Heat.** Motes forced through resistance dump some of their energy as heat. A stone pushed hard enough glows or cracks before it ever lifts.
+- **Effort.** Low-resistance objects take a charge easily. High-resistance objects fight every mote pushed into them.
+- **Heat.** Motes forced through resistance dump some of their energy as heat. A stone pushed hard enough glows or cracks before it ever lifts. Heat doesn't change resistance in return — a hot stone resists no more than a cold one.
+
+Resistance is only half of how easily something moves with magic; the other half is its [capacity](#sockets). See [Casting — Moving Things](Casting.md#4-moving-things).
 
 Because nothing in nature insulates, released magic floods into whatever it touches. A caster standing in water or holding an iron rail loses some of a flare to their surroundings.
+
+## Magic and Magnetism
+
+Magic behaves like static electricity, not like magnetism. Motes are single charges of one sign, and charged things push on each other whether they're moving or still. There is no magical equivalent of a magnet's two poles, no magical attraction between flowing streams, and no way for a changing flow of motes to drive motes in a nearby object without touching it or sending a charge through the air.
+
+Ordinary electricity and magnetism still exist alongside magic and work as they always do — [Magic Metal](Magic%20Metal.md) conducts both — but they're a separate force. A magnet doesn't move a charged object, and magic doesn't move a compass needle.
 
 ## Free and Trapped Motes
 
@@ -97,7 +115,7 @@ Casting through skin is blocked by [Null Metal](Null%20Metal.md#superinsulator) 
 
 ## Repulsiveness
 
-Two sources of magical energy repel each other — like charges repel, because every mote carries the same sign. [Null Metal](Null%20Metal.md) is the one exception: its sealed sockets leave it with an unbalanced opposite charge, so instead of being pushed away by magic, it's pulled toward it.
+Two sources of magical energy repel each other — like charges repel, because every mote carries the same sign. [Null Metal](Null%20Metal.md) is the one exception: it has no sockets to balance its opposite charge, so instead of being pushed away by magic, it's pulled toward it.
 
 On its own this force is faint, on the order of a pound, whether it's the repulsion between two charged objects or the pull toward something null. It's rarely strong enough to notice in the moment — but it never stops, and applied for centuries or millennia even a pound of constant push or pull is enough to keep dust from settling on an exposed surface, or to work a weak spot loose.
 

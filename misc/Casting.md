@@ -56,7 +56,7 @@ Mages aim by lining a bone up with the target like a barrel — the classic outs
 
 ### Push, pull, and hold
 
-Every mote carries the same sign, so magic only ever **pushes**. To move something, a mage charges it with motes, then repels it with the charge in their own bone.
+Every mote carries the same sign, so magic only ever **pushes**. To move something, a mage charges it with motes, then repels it with the charge in their own bone (see [Moving Things](#4-moving-things)).
 
 - **Push** — direct and cheap. Charge the target, shove it away.
 - **Pull** — a trick. A mage can't attract anything, so they charge something *behind* the target — the ground, a wall, the air itself — and let that push the target toward them. It's indirect, wasteful, and hard; a clean pull is a mark of real skill.
@@ -64,12 +64,30 @@ Every mote carries the same sign, so magic only ever **pushes**. To move somethi
 
 Null Metal can't be pushed at all — it can't take a charge. Flaring at it only pulls it closer (see [Null Metal — Unblockable](Null%20Metal.md#unblockable)).
 
-## 4. External Interaction — Resistance
+## 4. Moving Things
 
-Every object but Null Metal conducts, each with its own resistance (see [Magic — Conductors](Magic.md#conductors)), so one mechanic covers everything a mage can move:
+Every object but Null Metal conducts and has sockets, so one mechanic covers everything a mage can move.
 
-- **Low resistance** (metals, saltwater) — charges easily and moves with little effort. A thrown sword or a jet of seawater is cheap.
-- **High resistance** (stone, dead bone) — fights every mote. Most of the energy is wasted as heat, so the object glows or cracks before it lifts.
+### The three steps
+
+1. **Charge the target.** The mage drives motes through their bone and into the target's spare sockets. The air between them resists strongly, so **charging at range is expensive and charging by touch is cheap**. A long-range beam wastes energy heating the air along its path, which glows faintly.
+2. **Push.** The mage's charged bone repels the charged target, and the target goes the other way.
+3. **Recoil.** The same force pushes back on the mage's skeleton (see [Physical Limits](#5-physical-limits-and-risks)).
+
+### Resistance and capacity
+
+Each object has two separate numbers that decide how it behaves under magic (see [Magic — Sockets](Magic.md#sockets) and [Magic — Conductors](Magic.md#conductors)):
+
+- **Resistance** — how hard and how hot it is to charge. Low-resistance objects (metals, saltwater) take a charge easily. High-resistance objects (stone, dead bone) fight every mote, waste most of the energy as heat, and glow or crack before they lift.
+- **Capacity** — how many spare sockets it has for its weight, which decides how strongly it can be pushed for how heavy it is.
+
+The two are independent. An object with high resistance but good capacity is miserable to charge but flies well once charged. One with low resistance but poor capacity charges instantly and barely moves. A thrown sword or a jet of seawater is cheap on both counts.
+
+### Grounding
+
+The charge used to move things is free motes, so it drains into whatever the object is touching. A boulder sitting on the ground bleeds charge into the ground as fast as the mage pours it in — lifting it means charging faster than it drains, or rocking it loose first. **Once an object is airborne it holds its charge**, because air resists so strongly. Throwing is far cheaper than lifting.
+
+Enchantments don't drain this way, because they're trapped motes in lattice traps rather than free ones (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)).
 
 ### Heating
 
