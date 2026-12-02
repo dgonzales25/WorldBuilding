@@ -1,5 +1,7 @@
 # Overview 
-Humans grew farmed and had livestock. Many now call [Hexguard](../../moko/aethos/hexguard.md) home, a city known for the same fast, ambitious, consequences-later streak Humans are known for.
+Humans are the blueprint [Ancestor](Ancestors.md). They came from Earth, a world in another star system, and fled it alongside the [Founders](../Founders.md) they had built, as allies. On [Moko](../../moko/Moko.md) their bodies began taking up magic, and once the Founders learned that Humans process magical energy and that it can be extracted into a power source, the alliance ended. Every other Ancestor group was bred and modified from Human stock.
+
+Under the Founders, Humans grew food, farmed, and raised livestock. Many now call [Hexguard](../../moko/aethos/hexguard.md) home, a city known for the same fast, ambitious, consequences-later streak Humans are known for.
 
 ## Society Flaws
 

@@ -16,7 +16,7 @@ Every name in the world belongs to one of two strata. This is the single rule th
 
 ### Layer 1 — Founder Standard (the high register)
 
-Latinate. Used for anything the Founders themselves named or administered: worlds, continents, their stations and installations, technical vocabulary, institutions that inherited their authority, and the personal names of the classes that served them closest.
+Latinate. The Founders carried it from Earth, where the Humans who built them spoke it. Used for anything the Founders themselves named or administered: worlds, continents, their stations and installations, technical vocabulary, institutions that inherited their authority, and the personal names of the classes that served them closest.
 
 Existing examples: **Aethos**, **Dorath**, **Vael**, **Raxmar**, **Moko**, **Petra**, **Dranus Dovo**, **Umbro Augusto**, **Isaera**, **Aurora**, **Elliptism**.
 
