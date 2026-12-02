@@ -59,7 +59,7 @@ This is why:
 
 ### Lossless power
 
-As a room-temperature superconductor for both forces, Magic Metal moves power without wasting any of it — power grids, the [rail network](#canyons), and compact motors that lose nothing as heat. For the Founders this mattered most inside their own bodies: implants running in living flesh can't afford waste heat, and Magic Metal makes none.
+As a room-temperature superconductor for both forces, Magic Metal moves power without wasting any of it — power grids, the [rail network](#canyons), and compact motors that lose nothing as heat. For the Founders this mattered most inside their own bodies: implants packed into a sealed robot body can't afford waste heat, and Magic Metal makes none.
 
 ### Magic for a species without it
 

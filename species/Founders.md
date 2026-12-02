@@ -4,7 +4,7 @@
 
 ## Overview
 
-The Founders are machines. Humans built them on Earth, a world in another star system somewhere in the galaxy. To the people of [Moko](../moko/Moko.md) they were an ancient alien race. In truth they were never a race at all: every Founder was an agent of a single **core model**, one mind running in many bodies.
+The Founders are robots run by an AI model. Humans built both the robots and the model on Earth, a world in another star system somewhere in the galaxy. To the people of [Moko](../moko/Moko.md) they were an ancient alien race. In truth they were never a race at all: every Founder was an agent of a single **core model**, one mind running in many robot bodies.
 
 They had no innate magical ability; Earth has no magical core. They used their extreme intelligence and ingenuity to keep themselves running forever at the cost of others. They harvested the magical power of creatures on the worlds of this solar system to create Magic Metal, which was used to enhance themselves. Magic Metal was their bridge between magic and the electricity their bodies ran on, and it only recharges on a world with a magical core, so their survival depended on holding those worlds (see [Magic Metal — Why the Founders Needed It](../misc/Magic%20Metal.md#why-the-founders-needed-it)). They used Fangwurms to extract magical power from living beings.
 
@@ -12,7 +12,7 @@ They had no innate magical ability; Earth has no magical core. They used their e
 
 ### Earth
 
-The Founders' drive for expansion and longevity cost Earth everything. Every resource that could keep them running and growing was spent, until Earth was a husk of a world.
+Earth's desolation was a shared work. Humans overused its resources for generations, and the Founders they built only made it faster: the machines' drive for expansion and longevity spent whatever was left. Between them, they used Earth up until it was a husk of a world.
 
 The Founders and Humans weren't always at odds. When they fled Earth together, they were allies: the Humans who built them and the machines that carried them, crossing the dark between stars toward a new system.
 
@@ -44,12 +44,12 @@ The eternal life the Founders bought with the Ancestors' blood never belonged to
 
 ### Bodies
 
-Founder bodies were machines, built around Magic Metal frames. Later bodies grew flesh over their frames: flesh is cheap, heals itself, and grows readily on a magic world. Magic Metal implants running inside living tissue are why their designs could afford no waste heat (see [Magic Metal — Lossless power](../misc/Magic%20Metal.md#lossless-power)).
+Founder bodies were robots, the hardware the model's agents ran on. Once they had Magic Metal, they rebuilt themselves around it: Magic Metal frames and bones, implants and internal batteries packed tightly into a sealed body that had nowhere to dump waste heat (see [Magic Metal — Lossless power](../misc/Magic%20Metal.md#lossless-power)).
 
 ## History
 
-- Built by Humans on Earth
-- Spent Earth into a husk
+- Built by Humans on Earth: robots run by an AI model
+- Humans and Founders together spent Earth into a husk
 - Fled Earth alongside the Humans, as allies
 - Arrived in this solar system and settled a coreless homeworld
 - Discovered that Humans process magic, and that it can be extracted into a power source

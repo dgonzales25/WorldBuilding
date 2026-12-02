@@ -4,7 +4,7 @@
 
 ## Overview
 
-Long before the [Founders](../species/Founders.md) built their empire, this system was just a handful of worlds circling a single star. The Founders arrived from beyond it: machines built on Earth, a world in another star system, who had spent their homeworld into a husk and fled it alongside the [Humans](../species/ancestries/Humans.md) who made them. They settled a coreless world here, conquered what they found, and reshaped every world to feed their hunger for magical power extracted as [Magic Metal](../misc/Magic%20Metal.md). The [Virus War](../species/Founders.md#virus-war) tore that empire apart; what's left of these worlds is only now being rediscovered.
+Long before the [Founders](../species/Founders.md) built their empire, this system was just a handful of worlds circling a single star. The Founders arrived from beyond it: robots run by an AI model, built on Earth, a world in another star system. Earth's [Humans](../species/ancestries/Humans.md) and the machines they made had used that world up between them, and they fled it together. They settled a coreless world here, conquered what they found, and reshaped every world to feed their hunger for magical power extracted as [Magic Metal](../misc/Magic%20Metal.md). The [Virus War](../species/Founders.md#virus-war) tore that empire apart; what's left of these worlds is only now being rediscovered.
 
 ## Worlds
 

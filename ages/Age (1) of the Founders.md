@@ -4,8 +4,8 @@
 
 ## Overview
 
-- Built by [Humans](../species/ancestries/Humans.md) on Earth, a world in another star system
-- Spent Earth into a husk
+- Built by [Humans](../species/ancestries/Humans.md) on Earth, a world in another star system: robots run by an AI model
+- Humans and Founders together spent Earth into a husk
 - Fled Earth alongside the Humans, as allies
 - Arrived in this solar system and settled a coreless homeworld
 - Discovered that Humans process magic, and that it can be extracted into [Magic Metal](../misc/Magic%20Metal.md)
