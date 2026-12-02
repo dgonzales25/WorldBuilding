@@ -158,7 +158,7 @@ The [Founders](../species/Founders.md) had no innate magic, but they could build
 
 ## Progression
 
-Anyone can attempt any kind of magic, and nobody is required to learn them in order. But some kinds are much easier than others, and most mages learn them in roughly this sequence, from easiest to hardest:
+Every kind of magic can be learned by anyone. There's no inborn gift that opens one kind and locks out another, and nobody has to learn them in order. What makes a kind hard is the technique and the knowledge behind it. Most mages learn them in roughly this sequence, from easiest to hardest:
 
 | Kind | Difficulty | Why |
 |---|---|---|
@@ -169,9 +169,11 @@ Anyone can attempt any kind of magic, and nobody is required to learn them in or
 | Aura reading | Moderate | Stored charge radiates, and the fuller the store the stronger it radiates (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). Reading it means quieting your own flow, which takes a calm heart, until you can feel someone else's faint push against your own charge. |
 | Gas | Hard | Air has very high resistance and almost no capacity. It's miserable to charge and barely moves when pushed, so a useful gust means charging a huge volume at once. |
 | Pulling | Hard | Magic can't attract anything. A pull is a push from behind the target, and it's indirect and wasteful (see [Push, pull, and hold](#push-pull-and-hold)). |
-| Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a glowing mass, like a concentrated version of magic dust. Every mote repels every other, so the mass constantly tries to explode outward. Holding it together takes balanced pushes from every side at once, a [hold](#push-pull-and-hold) around something that's fighting back. Only a handful of mages in any generation can do it. |
+| Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a glowing mass, like a concentrated version of magic dust. Every mote repels every other, so the mass constantly tries to explode outward. Holding it together takes balanced pushes from every side at once, a [hold](#push-pull-and-hold) around something that's fighting back. Any mage could learn it, but few do: the technique is hard to work out alone, and the people who know it rarely teach it. |
 
-The difficulty follows from the physics. Solids are easy because they hold still and hold charge. Every step down the list adds something the mage has to manage at the same time: a shape that won't stay put, a living process that can't be rushed, a medium that barely takes a charge, or a force that runs the wrong way.
+The difficulty follows from the physics, not from who the mage is. Solids are easy because they hold still and hold charge. Every step down the list adds something the mage has to manage at the same time: a shape that won't stay put, a living process that can't be rushed, a medium that barely takes a charge, or a force that runs the wrong way.
+
+So the rare kinds are rare because of knowledge, not talent. A farmhand pushes rocks because pushing is obvious and everyone around them does it. Pulling, gas, and plasma each need a method that's hard to discover on your own, so they spread through teachers, schools, and closely kept traditions. A self-taught mage can be very strong and still never learn to pull, simply because no one ever showed them how.
 
 ### Healing
 
