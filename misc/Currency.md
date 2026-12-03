@@ -10,25 +10,27 @@ So wealth and power are the same thing, measured in the same unit. A rich person
 
 Seven grades, each holding one tenth the Magic Metal of the grade above. All coins are struck on roughly the same size blank, so a coin's grade can't be told by size. You tell it by the stamp, by the weight, or by its [aura](Casting.md#aura-reading).
 
-| Grade | Magic Metal | Standard name | Street name | Who struck it |
-|---|---|---|---|---|
-| 1 | 100% | **Korum** | Heart | Founders only. None can be made now. |
-| 2 | 10% | **Decum** | Tithe | Founders. Rarely re-struck from old stock. |
-| 3 | 1% | **Centum** | Hum | Founders; struck again in the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) |
-| 4 | 0.1% | **Millum** | Spark | Founders and every mint since |
-| 5 | 0.01% | **Mirum** | Glint | Founders and every mint since |
-| 6 | 0.001% | — | **Dustbit** | Post-war kingdoms |
-| 7 | 0.0001% | — | **Ashbit** | Post-war kingdoms |
+| Grade | Magic Metal | Fraction | Prefix | Standard name | Street name | Who struck it |
+|---|---|---|---|---|---|---|
+| 1 | 100% | 1 | *(base unit)* | **Korum** | Heart | Founders only. None can be made now. |
+| 2 | 10% | 10⁻¹ | deci- | **Decum** | Tithe | Founders. Rarely re-struck from old stock. |
+| 3 | 1% | 10⁻² | centi- | **Centum** | Hum | Founders; struck again in the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) |
+| 4 | 0.1% | 10⁻³ | milli- | **Millum** | Spark | Founders and every mint since |
+| 5 | 0.01% | 10⁻⁴ | deci-milli- | **Demillum** | Glint | Post-war kingdoms |
+| 6 | 0.001% | 10⁻⁵ | centi-milli- | **Cemillum** | Dustbit | Post-war kingdoms |
+| 7 | 0.0001% | 10⁻⁶ | micro- | **Mikrum** | Ashbit | Post-war kingdoms |
 
 Officially, ten of any grade equals one of the grade above. In practice it never works that way (see [Why you can break money but never build it](#why-you-can-break-money-but-never-build-it)).
 
 ### The names
 
-The top five are Founder Standard and follow the [Founder naming instinct](Language.md#the-founder-naming-instinct): they're assay results, not poetry. **Korum** is "core-metal," nothing in it but Magic Metal. **Decum** is a tenth, and the same word as a tithe, which is exactly what the [Blood Elves](../species/ancestries/Blood%20Elves.md) say it is. **Centum**, **Millum**, and **Mirum** are a hundredth, a thousandth, and a ten-thousandth, worn down by three thousand years of use.
+Every name is a metric prefix on the base unit, the **Korum**. That's the [Founder naming instinct](Language.md#the-founder-naming-instinct) at its purest: the Founders carried the measuring system from Earth along with the Standard, and named money the way they named everything, as an assay result. A coin's name *is* its purity. **Korum** is "core-metal," one whole unit with nothing in it but Magic Metal. **Decum** is a deci-Korum, a tenth, and the same word as a tithe, which is exactly what the [Blood Elves](../species/ancestries/Blood%20Elves.md) say it is. **Centum** and **Millum** are a centi- and a milli-Korum, worn down by three thousand years of use.
 
-The Founders never struck anything finer than a Mirum. The bottom two grades were invented by kingdoms in the [Age of Darkness](../ages/Age%20%283%29%20of%20Darkness.md) who had only scraps to mint with, so they have no Standard name. They got vernacular compounds instead, per the [two-layer rule](Language.md#the-two-layers): a **Dustbit** is a bit of dust, an **Ashbit** is less.
+The Founders never struck anything finer than a Millum, but their ledgers counted all the way down to the micro-Korum. Earth's system has no prefix for 10⁻⁴ or 10⁻⁵, so Founder bookkeeping stacked them: a deci-milli and a centi-milli, worn to **Demillum** and **Cemillum**. The millionth was a plain **Mikrum**. These were units of account, never coins.
 
-Street names come from how each coin feels in the hand. A Korum's aura is strong enough that anyone holding one feels it pulse, so it's a **Heart**. A Centum gives a faint **hum** against the palm. A Millum throws a **spark** when its charge is pulled, and a Mirum just catches the light, a **glint**.
+The bottom three grades were first struck by kingdoms in the [Age of Darkness](../ages/Age%20%283%29%20of%20Darkness.md) who had only scraps to mint with. They took the names from surviving Founder ledgers, because [Vaelish](Language.md#vaelish--the-prestige-dialect) administrators always reach for a Founder word when there is one. Everyone else calls them by their vernacular names, per the [two-layer rule](Language.md#the-two-layers).
+
+Street names come from how each coin feels in the hand. A Korum's aura is strong enough that anyone holding one feels it pulse, so it's a **Heart**. A Centum gives a faint **hum** against the palm. A Millum throws a **spark** when its charge is pulled, and a Demillum just catches the light, a **glint**. Below that nothing can be felt at all: a Cemillum is a **Dustbit**, a bit of dust, and a Mikrum, less still, is an **Ashbit**.
 
 Dialects shift these the usual way. Vallic has its own compounds for every grade, since Dwarves and Gnomes handle more coin metal than anyone. Dock Cant drops the grades and just says *heavy* and *light*. In [Mistspeech](Language.md#mistspeech--the-preserver) the word for coin is the old Standard word for the dead.
 
@@ -64,12 +66,12 @@ Banks exist for this reason as much as for safety: a vault full of waking money 
 
 Magic Metal [can be diluted but can't be combined](Magic%20Metal.md#forging) with Magic Metal from a different source. Every coin is struck from one source, so:
 
-- **Breaking is easy.** A Korum can be melted down and diluted into ten Decums, or ten thousand Mirums.
+- **Breaking is easy.** A Korum can be melted down and diluted into ten Decums, or ten thousand Demillums.
 - **Building is impossible.** Melt a thousand Dustbits from a thousand different heats and you get a thousand separate specks that will never join. No pile of small coins ever becomes a Korum.
 
 Every large piece of Magic Metal that will ever exist on Moko already exists, in Founder relics, canyon conduit, and the few Korums still in circulation. Each one broken into change is gone for good. The top of the scale only ever shrinks.
 
-This is why the official ten-for-one rate is a fiction. A Korum is worth far more than ten Decums, because a single unbroken piece can do things no pile of smaller ones can: be forged into a staff or a blade, seat a reactor, or simply stay a Korum. Higher grades trade at a premium that grows with every grade, and the lowest grades trade at a discount. Nobody spends good coin when bad coin will do, so Korums and Decums are hoarded and the market runs on Mirums, Dustbits, and Ashbits.
+This is why the official ten-for-one rate is a fiction. A Korum is worth far more than ten Decums, because a single unbroken piece can do things no pile of smaller ones can: be forged into a staff or a blade, seat a reactor, or simply stay a Korum. Higher grades trade at a premium that grows with every grade, and the lowest grades trade at a discount. Nobody spends good coin when bad coin will do, so Korums and Decums are hoarded and the market runs on Demillums, Dustbits, and Ashbits.
 
 The result is that wealth is old. The houses that hold Korums today are the old Vael families who got them from the Founders. New money can buy plenty, but it can't buy its way to the top grade.
 
