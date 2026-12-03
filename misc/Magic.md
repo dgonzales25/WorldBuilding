@@ -129,6 +129,22 @@ Other limits:
 - **Trapped charge comes out slower than free charge.** A store of free motes empties into a drawing hand almost at once. Trapped motes have to leave their traps first, so enchantments and potions give up their charge gradually. Magic Metal is the exception: it [superconducts](Magic%20Metal.md#superconductivity), so a drawing hand takes charge out of it as easily as the planet puts charge in.
 - **Living things resist.** A creature's blood is a store like any other, and a caster touching skin can draw on it. But the source can close the gates to its own skin, the same way a mage [hides an aura](Casting.md#reading-and-hiding), and a conscious, unwilling target is hard to draw from (see [Casting — Living targets](Casting.md#living-targets)). Someone asleep or drained is not.
 
+### Drawing from Magic Metal and electricity
+
+Magic Metal carries electricity as well as magic, and in it a flow of motes can drag electrons along (see [Magic and Electricity](#magic-and-electricity)). Drawing from it is still safe almost all the time:
+
+- **Drawing doesn't change the electrons.** Taking motes out of Magic Metal leaves its electrons exactly where they were. Nothing is left over and nothing builds up.
+- **Motes alone don't make a current.** Motes passing through Magic Metal only jostle electrons that are already wandering at random, which makes a little heat and nothing else. Turning that into a current takes a starter current already running (see [Magic Metal — Reactors](Magic%20Metal.md#reactors--magic-into-electricity)). A coin in a purse or a blade in a sheath has none.
+- **The drag stops at the skin.** The lockstep between the two flows only happens inside Magic Metal. Once the motes cross into the caster's hand, ordinary tissue scatters any drag as heat, and the caster's own nerve signals are in a different conductor, so they can't act as a starter current.
+
+**Live metal is the exception.** If the Magic Metal already has a current running through it, a caster drawing from it is doing exactly what a reactor does: the motes leaving the metal amplify the current. The harder the draw, the bigger the current.
+
+- **Drawing from running machinery shocks.** A caster who draws from a working Founder device, a wired battery fitting, or anything with current in it can be thrown off their feet, burned, or set spasming like an [over-channeling](Casting.md#5-physical-limits-and-risks) mage. The device usually burns out too.
+- **A closed loop makes it worse.** A wet hand that's also touching other metal, or Magic Metal pressed against an iron rail, gives the current a path through the caster.
+- **Stray current is a small risk.** Magic Metal that has picked up a little current from static or a nearby lightning strike can snap a spark into the hand when drawn from hard. It stings and does no harm.
+
+In the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) this is a working rule for anyone stripping Founder technology: drawing from coin is safe, drawing from machinery is not. Artificers cut the wiring and let a device sit dead before they draw on the metal inside it. The ones who learned this the hard way have scars on their palms.
+
 ## Coupling
 
 Motes can only hand their energy to something that is already happening — a reaction that's running, an object that's moving, a force already at work. Magic amplifies; it doesn't start things.
