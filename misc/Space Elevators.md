@@ -65,6 +65,22 @@ There's one on each side of the war. Vall's sits in the mountains and is treated
 
 The Void anchor was the reason the processing station was built where it was: refined Magic Metal went into the canyon conduits for the forges, or straight up the rope as batteries. Like everything else on Void, nobody who has gone looking for it has come back.
 
+### Null
+
+[Null's](../null/Null.md) eight elevators are where the ships are. Every interplanetary ship the Founders had on this side of the system docked at the stations above Null, and as far as anyone could know, they're still there.
+
+Null was the shipyard because of what it made. A ship carrying Magic Metal between worlds is a battery on a countdown the moment it leaves a magic world, and the only thing that slows that leak is a casing of [Null Metal](Null%20Metal.md#superinsulator). Hulls, battery holds and wiring were all fitted with Null Metal where Null Metal was forged, and the fleet came home to the same docks between runs. Moko was the battery and Null was the port.
+
+That's also why Null's elevators died. Null has no core output of its own, and the trickle it catches from Moko does nothing for a battery, so its elevators and stations ran entirely on charged batteries hauled over from Moko. When the [EMP](../species/Founders.md#virus-war) killed every Founder on Moko, those shipments stopped. Nothing on Null was fried: the stations, climbers and ships just ran down, one by one, with nobody coming to refill them. The ships are intact, dark, and sealed in their Null Metal hulls.
+
+That makes them the biggest prize in the system for anyone who works it out. Getting off Moko would take:
+
+1. Charged Magic Metal, which Moko is full of.
+2. A way to Null. Moko's own climbers are stranded at the top of their ropes, so this means bringing one down first.
+3. A way up one of Null's elevators, and enough batteries for the climb and to wake a ship.
+
+Whoever pulls that off has the only interplanetary travel in the system, and a ride to Cinder, Fae, or the Founders' homeworld.
+
 ### Cinder
 
 All but one of [Cinder's](../solar-system/cinder/Cinder.md) eight elevators still work. Cinder's surface is too hostile for most life and its only livable band is in the clouds, so the elevators were the natural place for [Heaven](../solar-system/cinder/Heaven.md) to build. Each rope passes straight through the cloud band, so it gave the first settlers something to anchor to, power, and a way up to the stations above. Heaven's cities grew outward from the ropes.
@@ -82,4 +98,6 @@ All of [Fae's](../solar-system/Fae.md) elevators are destroyed. Fae's chaotic co
 - Whether the "satellites" in the [Plot](../plot/Plot.md) are Moko's stations. A station at the top of an elevator never moves in the sky: it hangs over its anchor while the stars turn around it.
 - How Heaven keeps Cinder's batteries charged, and whether its angels know the ropes were Founder work.
 - What Hell's attack from below was, and what happened to the city built on that rope.
+- Who lives near Null's anchors, how many ships are docked above Null, and whether any still hold a charge.
+- Whether the station at Null-Moko L1 in the [Plot](../plot/Plot.md) was the ships' waypoint between the two worlds.
 - Whether a climber could be brought down, and who would try first: Dranus, the [Chosen of Aethos](../moko/aethos/vael.md#chosen-of-aethos), or the [Church of the Missing](../moko/Moko.md#church-of-the-missing).
