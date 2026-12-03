@@ -10,7 +10,7 @@ See the [Solar System](solar-system/Solar%20System.md) for the full write-up.
 
 - [Moko](moko/Moko.md) — tidally locked with Null
 - [Null](null/Null.md) — tidally locked with Moko, produces no magic of its own
-- [Cinder](solar-system/cinder/Cinder.md) — home of [Heaven](solar-system/cinder/Heaven.md) and [Hell](solar-system/cinder/Hell.md)
+- [Cinder](solar-system/cinder/Cinder.md) — home of [Heaven](solar-system/cinder/Heaven.md), [Hell](solar-system/cinder/Hell.md), and the [Drifters](solar-system/cinder/Drifters.md)
 - [Fae](solar-system/Fae.md)
 
 ## Timeline

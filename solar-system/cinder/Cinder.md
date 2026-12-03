@@ -4,12 +4,13 @@
 
 ## Overview
 
-Cinder is a Venus-like world: a scorched, cloud-choked surface far too hostile for most life, wrapped in a high atmospheric band that's temperate enough to live in. Its two societies never developed as one people — they've grown into rival civilizations that have never known peace.
+Cinder is a Venus-like world: a scorched, cloud-choked surface far too hostile for most life, wrapped in a high atmospheric band that's temperate enough to live in. Its two great societies never developed as one people — they've grown into rival civilizations that have never known peace. A third, smaller people, the Drifters, ride the winds between them and refuse to take a side.
 
 ## Societies
 
 - [Heaven](Heaven.md) — floating cities in the habitable clouds, ruled by a militant angelic hierarchy.
 - [Hell](Hell.md) — the surface, ruled by whichever devil or demon is strong and cunning enough to hold it.
+- [Drifters](Drifters.md) — nomads in hot air balloon airships who ride the cloud band's winds around the world and treat ambition as a vice.
 
 ## Wildlife
 
