@@ -22,3 +22,7 @@ Due to the ideology differences on how Founder artifacts should be used, there i
 ## The Canyon
 
 A single, unnaturally straight canyon — bare rock walls with a dark, unweathered seam running along its floor — cuts across Aethos, linking [Hexguard](hexguard.md), [Vael](vael.md), and [Raxmar](raxmar.md) in one continuous line (see [Magic Metal — Canyons](../../misc/Magic%20Metal.md#canyons)). It isn't unbroken — a fault about halfway between Vael and Raxmar has sheared and offset it by nearly a hundred yards — but the two halves still line up dead straight if you sight along them, which is exactly the detail Vael's Church of the Founders has spent years excavating that break to document. It doesn't hurt that a fresh break also means fresh, unmined metal — the rest of the canyon was picked clean generations ago. [Dranus Dovo](../../characters/dranus_dovo.md) has quietly funded surveys of his own. [Flergburg](flergburg.md) is the one major city not built along it — its Flerg is steered well clear of the canyon on principle, since no one is eager to find out what a creature that size would do with an unclaimed vein of Magic Metal.
+
+## The Skyroot
+
+Aethos tells of a place where the sky is tied down to the ground. Few people know it's real: two Founder [space elevators](../../misc/Space%20Elevators.md#aethos-the-skyroot) were built here. One still stands on a mountaintop in the ranges beyond [Hexguard](hexguard.md). The other was destroyed, and its rope lies across the southern jungle floor in a long black line.

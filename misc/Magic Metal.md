@@ -54,7 +54,7 @@ This is why:
 
 - **The Founders conquered the magic worlds.** Their own homeworld had no core output, so a battery there never refilled. Power had to be grown somewhere else.
 - **Moko was the prize and Null was the supplier.** Null gave [Null Metal](Null%20Metal.md) to insulate with; Moko gave the power and the place to recharge it.
-- **Batteries were shipped, not built in place.** Charged Magic Metal moved out from the magic worlds through the orbital stations; drained batteries came back to refill.
+- **Batteries were shipped, not built in place.** Charged Magic Metal rode the [space elevators](Space%20Elevators.md) up to the orbital stations and out from the magic worlds; drained batteries came back down to refill.
 - **The homeworld died after the war.** Cut off from the other worlds, the last Founders were living on batteries that could only run down (see [Founders — Virus War](../species/Founders.md#virus-war)).
 
 ### Lossless power

@@ -26,6 +26,10 @@ The creatures of Moko continued evolving in the Founders' absence. [Ancestors](.
 - [Dorath](dorath/dorath.md)
 - [Void](void/void.md)
 
+## Space Elevators
+
+Eight Founder [space elevators](../misc/Space%20Elevators.md) once tied Moko to its stations, four in the northern hemisphere and four in the southern. Their climbers have been stranded at the top since the [Virus War](../species/Founders.md#virus-war). In [Aethos](aethos/aethos.md) they survive as a myth, the Skyroot; in [Dorath](dorath/dorath.md) the anchors are known as Threadhouses, though nobody there knows what they're for.
+
 ## Religions
 
 ### Church of the Missing

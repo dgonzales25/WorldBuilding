@@ -13,3 +13,7 @@ Under the Founders, Dorath was the processing land — where the raw material fo
 ## The Canyon
 
 An arrow-straight canyon runs the length of Dorath, cutting across the border between Vall and Mysthaven (see [Magic Metal — Canyons](../../misc/Magic%20Metal.md#canyons)). Neither side has ever fully controlled it — the walls are too sheer to hold and the exposed seam along its floor offers no cover, so armies treat it as a landmark more than a battleground, and the front line has drifted back and forth across the same stretch of it for generations. A single fault break partway across offsets the canyon by close to a hundred yards, and the shallower ground at the offset is the only place either side has ever managed to cross in force. Orm, the one Mysthaven city Vallerain forces ever found before burning it, sat within sight of it.
+
+## The Threadhouses
+
+Dorath has two sealed Founder buildings with a black thread running up out of their roofs: one in the mountains of [Vall](vall.md), one lost in the mist forests of [Mysthaven](mysthaven.md). Everyone knows the Threadhouses. Nobody knows they're the anchors of [space elevators](../../misc/Space%20Elevators.md#dorath-the-threadhouses), because the climbers are all parked at the stations far above and the thread fades from sight a few hundred feet up.

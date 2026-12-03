@@ -30,7 +30,7 @@ That discovery ended the alliance. The Founders had found a way to run forever, 
 
 ### Agents
 
-Each Founder was an instance of the core model, synced to it through the orbital stations above each world. Agents started aligned: they wanted what the model wanted and did what it would do.
+Each Founder was an instance of the core model, synced to it through the orbital stations above each world, which were reached from the ground by [space elevators](../misc/Space%20Elevators.md). Agents started aligned: they wanted what the model wanted and did what it would do.
 
 ### Drift and Reset
 

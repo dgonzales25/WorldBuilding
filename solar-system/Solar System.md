@@ -9,6 +9,6 @@ Long before the [Founders](../species/Founders.md) built their empire, this syst
 ## Worlds
 
 - [Moko](../moko/Moko.md) — home to a naturally occurring magical core; the Founders found it already teeming with magical life.
-- [Null](../null/Null.md) — tidally locked with Moko, and unlike its neighbor, produces no magic of its own.
+- [Null](../null/Null.md) — tidally locked with Moko, and unlike its neighbor, produces no magic of its own. The Founders' interplanetary ships are still docked at the stations above its [space elevators](../misc/Space%20Elevators.md#null).
 - [Cinder](cinder/Cinder.md) — a Venus-like world split between two warring societies: [Heaven](cinder/Heaven.md) in the habitable clouds and [Hell](cinder/Hell.md) on the scorched surface.
 - [Fae](Fae.md) — a wistful world of fairies and wild magic.

@@ -27,3 +27,7 @@ Nobody left alive knows the actual reason, because nobody left alive knows Void 
 ## The Canyons
 
 Void is the one place on Moko where more than one of these canyons shows up — several converge here (see [Magic Metal — Canyons](../../misc/Magic%20Metal.md#canyons)), a sign this was a hub rather than just a through-route. That's no coincidence — the processing station was built right at the convergence, so refined Magic Metal could be fed into whichever conduit was headed to the right forge. With no magically sensitive predators left to avoid them, the canyons have become corridors and nesting grounds for Void's insects, which seem untroubled by the faint repulsion that keeps every other living thing off the exposed seam. Nobody's ever mined them out, either — Void's canyons are some of the only ones left on Moko with their conduit still fully intact, for anyone desperate or foolish enough to fight past the insects for it.
+
+## The Elevator
+
+The processing station also sat at the foot of one of Moko's [space elevators](../../misc/Space%20Elevators.md#void). Refined Magic Metal that wasn't fed into the canyons went straight up the rope as charged batteries, bound for the station and off-world.
