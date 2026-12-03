@@ -72,7 +72,7 @@ Put together, a Founder's eternal life was a power supply: a machine body that n
 
 
 ## Forging
-Magic metal can be combined with other non magical metals to dilute it but can not be combined with metals that have a different magic metal source. This means that large chunks of magic metal are extremely valuable since the size of pure magic metal can not be increased.
+Magic metal can be combined with other non magical metals to dilute it but can not be combined with metals that have a different magic metal source. This means that large chunks of magic metal are extremely valuable since the size of pure magic metal can not be increased. It's also why Moko's [currency](Currency.md) can be broken into change but never built back up.
 
 It takes the blood of about 400 people to make enough metal for a sword.
 

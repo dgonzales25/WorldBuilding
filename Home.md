@@ -24,6 +24,10 @@ See the [Solar System](solar-system/Solar%20System.md) for the full write-up.
 
 Eight carbon nanotube elevators per world tied the ground to the Founder stations. See [Space Elevators](misc/Space%20Elevators.md).
 
+## Currency
+
+Money is diluted [Magic Metal](misc/Magic%20Metal.md): every coin is a small battery, so wealth and power are the same thing. See [Currency](misc/Currency.md).
+
 ## Language
 
 See [Language and Naming](misc/Language.md) for the standard the [Founders](species/Founders.md) imposed, its regional dialects, and the pattern for coining new names.

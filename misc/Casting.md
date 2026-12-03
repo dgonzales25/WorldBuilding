@@ -54,6 +54,10 @@ In practice:
 
 The local flow sets the overall speed. The same mage refills faster near the poles or over fresh lava than on ordinary ground (see [Environment](#environment)), but the curve has the same shape everywhere.
 
+### Drawing from outside
+
+A caster doesn't have to wait for the planet to refill them. Holding a charged source, they can open the gates to their skin and let its charge run downhill into their blood (see [Magic — Drawing](Magic.md#drawing)). It's easy from something fuller than they are, held in the hand, and made of a good conductor, and it gets harder with every bit of distance and resistance in between. Mages who carry [coin](Currency.md) are carrying exactly this kind of source.
+
 ## 2. Mental Activation — Vascular Switching
 
 The small muscle rings that gate blood into each patch of tissue are, in most creatures, wired to nerves under conscious control. A trained caster can choose where their blood goes.
@@ -119,6 +123,48 @@ Enchantments don't drain this way, because they're trapped motes in lattice trap
 ### Heating
 
 That waste heat is usable. Forcing motes through a high-resistance object will warm it, and pushed hard enough, set kindling burning. This doesn't break the rule that magic can't make fire from nothing — the object is the source — but it is ruinously inefficient. A mage who lights a campfire this way is exhausted; one who feeds an existing flame barely tries (see [Magic — Coupling](Magic.md#coupling)).
+
+### Living targets
+
+Objects can't do anything about being charged. Living creatures can. Every creature carries charge in its blood, and anything a caster does to it, charging it to move it, [drawing](Magic.md#drawing) from it, or pushing on it, has to get past that charge first.
+
+#### Sensing
+
+A creature feels magic being worked on it. Incoming charge shoves against the charge already in its blood, the same faint push that makes an [aura](#aura-reading) readable, but aimed and much stronger. Charge being drawn out feels like the reverse: a cold, sinking pull at the skin.
+
+- **Untrained people** feel it as a prickle on the skin, the hair standing up, a sudden sense of being watched or leaned on. They may not know what it is, but they know something is happening.
+- **Trained casters** feel where it's coming from and how hard, and usually who's doing it.
+- **Animals** feel it as well as anyone and react on instinct. A horse shies, a dog turns toward the caster, a [Fangwurm](../biomes/eurytopic/fauna/Fangwurms.md) comes looking.
+
+The harder the push, the more obvious it is. A light touch might pass for nerves. Anything strong enough to move a person is impossible to miss.
+
+#### Fighting back
+
+Once a creature feels it, it can resist, and it doesn't need much skill to do it:
+
+- **Flare.** Push its own charge out through the skin against the incoming charge. Like charges repel, so a flare shoves the caster's motes back before they can settle. This is the same reflex as [parrying a thrown blade](#throwing-a-sword), aimed at the spell instead of the weapon.
+- **Close the gates.** Pull blood away from the skin, the way a mage [hides an aura](#reading-and-hiding). Charge has a harder time getting into a body that won't take it up, and drawing from it slows to a trickle.
+- **Ground it.** Charge put into a body drains into whatever the body is touching (see [Grounding](#grounding)). Someone who drops flat on wet ground, or grabs an iron rail, bleeds the caster's work away as fast as it arrives.
+
+Untrained creatures do the first two by reflex. Fear throws the same gates a mage throws on purpose (see [Vascular Switching](#2-mental-activation--vascular-switching)), so a frightened farmhand flares and clamps down without meaning to. They do it badly and tire fast, but they do it. A trained caster does it deliberately, efficiently, and for much longer.
+
+What can't fight back: anyone asleep, unconscious, drained, or in shock. Anyone who wants it, like a patient under a [healer](#healing), who has to open their gates to let the healer's charge in. Anyone in [Null Metal](Null%20Metal.md#superinsulator), who can't be charged at all, but can't flare out through it either.
+
+#### Distance
+
+Defense is cheap and offense at range is expensive, because of where each side's magic has to go.
+
+- **The defender works at zero distance.** A field around one's own body comes straight out of the bones into the skin and the air touching it. No gap to cross, no air to heat. Holding a shield right against yourself is one of the easiest things magic does.
+- **The attacker has to cross the gap.** Charging a target at range means forcing motes through air, which resists strongly and turns most of the effort into heat (see [The three steps](#the-three-steps)). Repulsion also falls off fast with distance, so a push from across a room has to start far stronger to arrive with any force at all.
+
+So the further away a caster is, the more magic it takes to do anything to a living target, and the less of it actually arrives. The defender only has to match what arrives, not what was sent. At arm's length, a stronger mage overpowers a weaker one. Across a courtyard, a weak mage holding a tight field can turn aside a much stronger one for as long as the stronger one can afford to keep wasting charge on the air.
+
+That shapes how magical fights go:
+
+- **Close the distance or throw something.** Since moving a person at range is so costly, casters charge objects in hand and throw them instead (see [Throwing a sword](#throwing-a-sword)). The object carries its charge across the gap, so the defender has to deal with a fast-moving blade instead of a slow push.
+- **Go after what they're standing on.** Charging the ground or the wall behind a target, or the steel they're wearing, is often easier than charging the target itself. Gear doesn't fight back.
+- **Wear them down.** Every flare costs the defender charge. A caster who can't break through can still make the defender spend until they run dry.
+- **Catch them unaware.** The whole defense depends on feeling it coming. A sleeping, drunk, or distracted target is as easy as an object.
 
 ## 5. Physical Limits and Risks
 
@@ -261,7 +307,7 @@ The boulder is heavy, sitting on the ground, and made of stone.
 
 **Recoil** is the real limit here. Pushing a boulder pushes the mage back just as hard, so they brace a leg behind them like someone shoving a cart. On loose gravel or ice, the mage slides backward instead of the boulder sliding forward.
 
-**Pushing a person instead:** living flesh charges easily but has low capacity, so a bare person barely moves — and a barefoot person on a wet deck drains the charge almost instantly. An armored knight is the easier target: the steel takes the charge, and the knight goes with it.
+**Pushing a person instead:** living flesh charges easily but has low capacity, so a bare person barely moves — and a barefoot person on a wet deck drains the charge almost instantly. A person also [feels it coming and fights back](#living-targets), which a boulder doesn't. An armored knight is the easier target: the steel takes the charge, and the knight goes with it.
 
 ### Jumping
 
