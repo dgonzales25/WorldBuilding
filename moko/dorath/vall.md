@@ -1,5 +1,3 @@
-[Home](../../Home.md) · [Dorath](dorath.md)
-
 # Vall - /vɔl/
 
 ## Overview

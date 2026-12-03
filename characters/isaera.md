@@ -1,5 +1,3 @@
-[Home](../Home.md) · [Characters](Characters.md)
-
 # Isaera
 
 ## Overview

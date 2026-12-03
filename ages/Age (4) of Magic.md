@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Age (4) of Magic
 
 ## Overview

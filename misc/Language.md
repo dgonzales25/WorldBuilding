@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Language and Naming
 
 ## Overview

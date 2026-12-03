@@ -1,5 +1,3 @@
-[Home](../../Home.md) · [Solar System](../../solar-system/Solar%20System.md) · [Cinder](../Cinder.md)
-
 # Hell
 
 ## Overview

@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # General Plot
 
 * Start out with main character watching stars at the South of the planet. They notice two things about things in the night sky. No one believes them. Since this is not a space age society they don't know what a satellite is.

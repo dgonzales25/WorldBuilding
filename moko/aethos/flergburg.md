@@ -1,5 +1,3 @@
-[Home](../../Home.md) · [Aethos](aethos.md)
-
 # Flergburg
 
 ## Overview

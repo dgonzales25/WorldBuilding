@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Solar System
 
 ## Overview

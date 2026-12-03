@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Age (2) of Hubris
 
 ## Start
