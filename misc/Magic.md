@@ -127,7 +127,7 @@ Other limits:
 - **Contact area matters.** More empty cells against the source means more charge crossing at once. A fingertip draws slowly; a closed fist or a palm flat on the source draws quickly.
 - **The caster can only take what they have room for.** Like [recovery](Casting.md#recovery), drawing slows as the caster fills, and stops when they're full.
 - **Trapped charge comes out slower than free charge.** A store of free motes empties into a drawing hand almost at once. Trapped motes have to leave their traps first, so enchantments and potions give up their charge gradually. Magic Metal is the exception: it [superconducts](Magic%20Metal.md#superconductivity), so a drawing hand takes charge out of it as easily as the planet puts charge in.
-- **Living things resist.** A creature's blood is a store like any other, and a caster touching skin can draw on it. But the source can close the gates to its own skin, the same way a mage [hides an aura](Casting.md#reading-and-hiding), and a conscious, unwilling target is hard to draw from. Someone asleep, drained, or untrained is not.
+- **Living things resist.** A creature's blood is a store like any other, and a caster touching skin can draw on it. But the source can close the gates to its own skin, the same way a mage [hides an aura](Casting.md#reading-and-hiding), and a conscious, unwilling target is hard to draw from (see [Casting — Living targets](Casting.md#living-targets)). Someone asleep or drained is not.
 
 ## Coupling
 
@@ -140,6 +140,8 @@ Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air h
 See [Casting](Casting.md) for the full mechanics — how blood, marrow, and bone turn stored motes into a directed spell.
 
 Because everything conducts, the hard part of magic isn't putting energy out — it's **steering** it. Released motes want to flood into everything nearby; skill is forcing them down one path to one target. That's what a **focus** does. A flare without a focus has no path, sprays in every direction, and ends up as magic dust.
+
+Living creatures make hard targets. Anything charged feels incoming charge pushing against its own, so a creature senses magic being worked on it and can flare, clamp down, or ground it to fight back. Defending close to the body is cheap and reaching across distance is expensive, so moving someone from far away takes far more magic than stopping it does (see [Casting — Living targets](Casting.md#living-targets)).
 
 Motes themselves drift slowly, but the push travels almost instantly, the same way electrons crawl through a wire while the current arrives at once. Charge stored in the blood moves at the speed of blood, but once a caster opens the path, the effect is immediate.
 
