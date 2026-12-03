@@ -15,6 +15,10 @@ Cinder is a Venus-like world: a scorched, cloud-choked surface far too hostile f
 
 - [Sky Jellies](../../biomes/eurytopic/fauna/Sky%20jellies.md) — drift through the cloud band alongside Heaven's floating cities.
 
+## Space Elevators
+
+Seven of Cinder's eight Founder [space elevators](../../misc/Space%20Elevators.md#cinder) still work. Their ropes run from anchors on the surface up through the cloud band to the stations above, which made them the natural place to build [Heaven's](Heaven.md) cities. The eighth was brought down by an attack from [Hell](Hell.md).
+
 ## The War
 
 Heaven and Hell have been at open war for as long as either side can remember. Heaven considers wiping Hell out a holy duty; Hell wants nothing more than to claim the clouds for itself. Neither side has ever won outright — Hell can't survive long at cloud altitude, and Heaven's legions can't hold ground on a surface hot enough to kill most of them.

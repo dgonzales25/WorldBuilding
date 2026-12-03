@@ -2,7 +2,7 @@
 
 A [magical universe](misc/Magic.md) with a hidden sci-fi past. Everyone is born with magical power — some can willingly tap into it, others use it passively (barbarians, fighters), and it can be trained to grow more powerful.
 
-[The Founders](species/Founders.md), robots built by Humans on distant Earth, each one an agent of a single AI core model, once ruled the solar system. Thousands of years ago they harvested people and animals to extract their magic into [Magic Metal](misc/Magic%20Metal.md) using [Fangwurms](biomes/eurytopic/fauna/Fangwurms.md), which acted as a battery to power themselves. A levitating rail network on each world, and ships running between the orbital stations above them, connected their empire until the [Virus War](species/Founders.md#virus-war) tore it apart.
+[The Founders](species/Founders.md), robots built by Humans on distant Earth, each one an agent of a single AI core model, once ruled the solar system. Thousands of years ago they harvested people and animals to extract their magic into [Magic Metal](misc/Magic%20Metal.md) using [Fangwurms](biomes/eurytopic/fauna/Fangwurms.md), which acted as a battery to power themselves. A levitating rail network on each world, [space elevators](misc/Space%20Elevators.md) of carbon nanotube rope climbing to the orbital stations above them, and ships running between those stations connected their empire until the [Virus War](species/Founders.md#virus-war) tore it apart.
 
 ## Solar System
 
@@ -19,6 +19,10 @@ See the [Solar System](solar-system/Solar%20System.md) for the full write-up.
 - [Age (2) of Hubris](ages/Age%20%282%29%20of%20Hubris.md)
 - [Age (3) of Darkness](ages/Age%20%283%29%20of%20Darkness.md)
 - [Age (4) of Magic](ages/Age%20%284%29%20of%20Magic.md)
+
+## Space Elevators
+
+Eight carbon nanotube elevators per world tied the ground to the Founder stations. See [Space Elevators](misc/Space%20Elevators.md).
 
 ## Language
 
