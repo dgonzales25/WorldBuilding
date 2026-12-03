@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Space Elevators
 
 ## Overview
@@ -83,9 +81,9 @@ Whoever pulls that off has the only interplanetary travel in the system, and a r
 
 ### Cinder
 
-All but one of [Cinder's](../solar-system/cinder/Cinder.md) eight elevators still work. Cinder's surface is too hostile for most life and its only livable band is in the clouds, so the elevators were the natural place for [Heaven](../solar-system/cinder/Heaven.md) to build. Each rope passes straight through the cloud band, so it gave the first settlers something to anchor to, power, and a way up to the stations above. Heaven's cities grew outward from the ropes.
+All but one of [Cinder's](../cinder/Cinder.md) eight elevators still work. Cinder's surface is too hostile for most life and its only livable band is in the clouds, so the elevators were the natural place for [Heaven](../cinder/heaven/heaven.md) to build. Each rope passes straight through the cloud band, so it gave the first settlers something to anchor to, power, and a way up to the stations above. Heaven's cities grew outward from the ropes.
 
-That also means every one of Heaven's cities is tied to the surface, and the anchors sit in [Hell](../solar-system/cinder/Hell.md). The one elevator that went down was destroyed by an attack from below.
+That also means every one of Heaven's cities is tied to the surface, and the anchors sit in [Hell](../cinder/hell/hell.md). The one elevator that went down was destroyed by an attack from below.
 
 ### Fae
 

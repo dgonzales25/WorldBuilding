@@ -1,5 +1,3 @@
-[Home](../../Home.md) · [Moko](../Moko.md)
-
 # Dorath - /dɔræθ/
 
 ## Overview

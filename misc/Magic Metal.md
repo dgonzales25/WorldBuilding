@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Magic Metal
 
 ## What is it

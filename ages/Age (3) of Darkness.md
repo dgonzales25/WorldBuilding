@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Age (3) of Darkness
 
 ## Overview

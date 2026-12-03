@@ -1,5 +1,3 @@
-[Home](../../../Home.md)
-
 # Flergs
 
 ## Overview

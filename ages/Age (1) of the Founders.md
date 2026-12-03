@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Age (1) of the Founders
 
 ## Overview

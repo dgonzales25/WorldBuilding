@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Characters
 
 - [Isaera](isaera.md) — High Elf leader of Vael's Church of the Founders and the Chosen of Aethos

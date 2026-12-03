@@ -1,5 +1,3 @@
-[Home](../../../Home.md)
-
 # Sky Jellies
 
 ## Overview
@@ -8,4 +6,4 @@ These are jellyfish that can fly. They use magic to convert water vapor in the a
 
 ## Origin
 
-Sky Jellies originated on [Cinder](../../../solar-system/cinder/Cinder.md), drifting through the same cloud band that [Heaven's](../../../solar-system/cinder/Heaven.md) floating cities occupy.
+Sky Jellies originated on [Cinder](../../../cinder/Cinder.md), drifting through the same cloud band that [Heaven's](../../../cinder/heaven/heaven.md) floating cities occupy. They are a constant danger to [Drifter](../../../cinder/drifters/drifters.md) airships, whose burners can set off a whole swarm.

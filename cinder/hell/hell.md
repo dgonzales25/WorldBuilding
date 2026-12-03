@@ -1,10 +1,8 @@
-[Home](../../Home.md) · [Solar System](../Solar%20System.md) · [Cinder](Cinder.md)
-
 # Hell
 
 ## Overview
 
-Hell is the scorched surface of [Cinder](Cinder.md), a world it shares uneasily with [Heaven](Heaven.md) high in the clouds above. Down here, power and cunning are the only currency that matters. Hell is ruled primarily by devils and demons, though other creatures scrape out a place in its hierarchy too — and the only way to rise is to be stronger or smarter than whoever's currently above you.
+Hell is the scorched surface of [Cinder](../Cinder.md), a world it shares uneasily with [Heaven](../heaven/heaven.md) high in the clouds above. Down here, power and cunning are the only currency that matters. Hell is ruled primarily by devils and demons, though other creatures scrape out a place in its hierarchy too — and the only way to rise is to be stronger or smarter than whoever's currently above you.
 
 ## Society
 

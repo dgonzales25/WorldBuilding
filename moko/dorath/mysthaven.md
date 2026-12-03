@@ -1,5 +1,3 @@
-[Home](Home.md)
-
 # Mysthaven
 
 ## Overview

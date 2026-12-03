@@ -1,5 +1,3 @@
-[Home](Home.md)
-
 # Vall - /vɔl/
 
 ## Overview

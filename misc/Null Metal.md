@@ -1,5 +1,3 @@
-[Home](../Home.md)
-
 # Null Metal
 
 ## What is it
