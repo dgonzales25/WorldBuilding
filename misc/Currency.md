@@ -1,0 +1,114 @@
+# Currency
+
+## Overview
+
+Money on [Moko](../moko/Moko.md) is [Magic Metal](Magic%20Metal.md) diluted into ordinary base metal. Each coin carries a fixed fraction of it, and the fraction is the denomination. A coin isn't backed by power, it *is* power: a small battery that refills itself from the planet's flow, which anyone touching it can draw on.
+
+So wealth and power are the same thing, measured in the same unit. A rich person carries more magic than a poor one, every day, whether or not they've trained a single spell.
+
+## Denominations
+
+Seven grades, each holding one tenth the Magic Metal of the grade above. All coins are struck on roughly the same size blank, so a coin's grade can't be told by size. You tell it by the stamp, by the weight, or by its [aura](Casting.md#aura-reading).
+
+| Grade | Magic Metal | Standard name | Street name | Who struck it |
+|---|---|---|---|---|
+| 1 | 100% | **Korum** | Heart | Founders only. None can be made now. |
+| 2 | 10% | **Decum** | Tithe | Founders. Rarely re-struck from old stock. |
+| 3 | 1% | **Centum** | Hum | Founders; struck again in the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) |
+| 4 | 0.1% | **Millum** | Spark | Founders and every mint since |
+| 5 | 0.01% | **Mirum** | Glint | Founders and every mint since |
+| 6 | 0.001% | — | **Dustbit** | Post-war kingdoms |
+| 7 | 0.0001% | — | **Ashbit** | Post-war kingdoms |
+
+Officially, ten of any grade equals one of the grade above. In practice it never works that way (see [Why you can break money but never build it](#why-you-can-break-money-but-never-build-it)).
+
+### The names
+
+The top five are Founder Standard and follow the [Founder naming instinct](Language.md#the-founder-naming-instinct): they're assay results, not poetry. **Korum** is "core-metal," nothing in it but Magic Metal. **Decum** is a tenth, and the same word as a tithe, which is exactly what the [Blood Elves](../species/ancestries/Blood%20Elves.md) say it is. **Centum**, **Millum**, and **Mirum** are a hundredth, a thousandth, and a ten-thousandth, worn down by three thousand years of use.
+
+The Founders never struck anything finer than a Mirum. The bottom two grades were invented by kingdoms in the [Age of Darkness](../ages/Age%20%283%29%20of%20Darkness.md) who had only scraps to mint with, so they have no Standard name. They got vernacular compounds instead, per the [two-layer rule](Language.md#the-two-layers): a **Dustbit** is a bit of dust, an **Ashbit** is less.
+
+Street names come from how each coin feels in the hand. A Korum's aura is strong enough that anyone holding one feels it pulse, so it's a **Heart**. A Centum gives a faint **hum** against the palm. A Millum throws a **spark** when its charge is pulled, and a Mirum just catches the light, a **glint**.
+
+Dialects shift these the usual way. Vallic has its own compounds for every grade, since Dwarves and Gnomes handle more coin metal than anyone. Dock Cant drops the grades and just says *heavy* and *light*. In [Mistspeech](Language.md#mistspeech--the-preserver) the word for coin is the old Standard word for the dead.
+
+## Money is a battery
+
+Magic Metal [never runs down on a world with a core](Magic%20Metal.md#a-battery-that-refills-itself). Every coin on Moko is topped up by the planet's upward flow, all day, forever. That has three consequences.
+
+### Spending power doesn't spend the coin
+
+A caster holding coin can draw its charge through the skin, the same way they'd draw from their own blood. The coin empties, then refills over the next few hours. A full purse is a second reserve that recharges overnight: spend it on a spell in the morning, spend it again in the evening.
+
+The amount is set by how much Magic Metal is in the purse. A handful of Dustbits is barely worth drawing on. A few Centums will carry a trained mage through a fight. A single Korum outlasts nearly any living caster's own reserve, and it never needs to rest.
+
+This is why mages wear their money. Coin belts, coin-sewn gloves, and rings set with a Millum are ordinary kit for anyone who casts for a living.
+
+### Wealth shows in your aura
+
+Coins radiate like any charged object, and a purse adds to the [aura](Casting.md#aura-reading) of whoever carries it. A reader can't always tell a strong mage from a rich one, and a rich person with no training at all walks into a room with the presence of a trained caster.
+
+That runs both ways:
+
+- **Thieves read auras.** A heavy purse is the easiest thing in a market to feel.
+- **The rich hide it.** A [Null Metal](Null%20Metal.md) purse blocks the coin's aura entirely, but a blank where a purse should be is a tell of its own.
+- **Coin is checked by feel.** Money-changers read coins instead of biting them. A debased coin with less Magic Metal than its stamp reads weak, and a skilled reader can grade a coin by aura alone.
+
+### Sleeping money
+
+A vault lined with Null Metal cuts its coins off from the planet's flow. They hold what they had but can't refill, and nothing outside can draw on them. Bankers call this sleeping money, and spendable coin waking money. Moving coin out of a vault "wakes" it, and for the first hour or so it reads slightly weak.
+
+Banks exist for this reason as much as for safety: a vault full of waking money would be an arsenal anyone with a key could arm themselves from.
+
+## Why you can break money but never build it
+
+Magic Metal [can be diluted but can't be combined](Magic%20Metal.md#forging) with Magic Metal from a different source. Every coin is struck from one source, so:
+
+- **Breaking is easy.** A Korum can be melted down and diluted into ten Decums, or ten thousand Mirums.
+- **Building is impossible.** Melt a thousand Dustbits from a thousand different heats and you get a thousand separate specks that will never join. No pile of small coins ever becomes a Korum.
+
+Every large piece of Magic Metal that will ever exist on Moko already exists, in Founder relics, canyon conduit, and the few Korums still in circulation. Each one broken into change is gone for good. The top of the scale only ever shrinks.
+
+This is why the official ten-for-one rate is a fiction. A Korum is worth far more than ten Decums, because a single unbroken piece can do things no pile of smaller ones can: be forged into a staff or a blade, seat a reactor, or simply stay a Korum. Higher grades trade at a premium that grows with every grade, and the lowest grades trade at a discount. Nobody spends good coin when bad coin will do, so Korums and Decums are hoarded and the market runs on Mirums, Dustbits, and Ashbits.
+
+The result is that wealth is old. The houses that hold Korums today are the old Vael families who got them from the Founders. New money can buy plenty, but it can't buy its way to the top grade.
+
+### Heats
+
+Coins struck in the same heat share a source, which means they *can* be recombined. A Founder mint run was stamped with a heat-mark, and anyone who gathers enough coins with the same mark can melt them back into one larger piece of Magic Metal.
+
+Most heats were scattered across the continent thousands of years ago. Tracking one down coin by coin is slow, expensive, and the only way left to grow a piece of Magic Metal. Collectors who do it rarely say why, and anyone seen buying up one heat-mark at a premium is assumed to be building a weapon.
+
+### Clipping and counterfeits
+
+Clipping a coin is pointless, since shavings from different coins can't be pooled. Counterfeiting means striking a coin with less Magic Metal than its stamp claims, and an aura reader catches that. The common fraud is the opposite: passing a sleeping coin that hasn't refilled as a weak one and buying it cheap.
+
+## Off-world
+
+A coin carried off Moko [starves](Magic%20Metal.md#a-battery-that-refills-itself). It keeps its Magic Metal but loses its charge, and nothing refills it. On [Null](../null/Null.md) Moko money is just metal with an IOU stamped on it. [Cinder](../cinder/Cinder.md) has no use for it at all: [Heaven](../cinder/heaven/heaven.md) trades in rank and [Hell](../cinder/hell/hell.md) in plain strength.
+
+## History
+
+### Age of the Founders
+
+The [Founders](../species/Founders.md) had no use for money themselves. They struck coin for the classes that served them: the haulage, administrative, and merchant houses of Aethos. Payment in charge was deliberate. It kept the servants who mattered stronger than the people they managed, and every coin was also a reminder of where it came from. Korums were never wages; they were issued to the highest houses as seals of service.
+
+### Age of Hubris
+
+The coins outlived the Founders. During the [Virus War](../species/Founders.md#virus-war) the [Ancestors](../species/ancestries/Ancestors.md) understood exactly what they were holding, and a fair amount of the war was paid for in Korums broken down into soldiers' wages.
+
+### Age of Darkness
+
+Knowledge of what Magic Metal was went with everything else. Coin kept circulating because it always had, and because it was warm in the hand, never tarnished, and made people feel stronger. People explained that as luck. Kingdoms short on old coin diluted what they had further and struck the first Dustbits and Ashbits. The [Church of the Missing](../moko/Moko.md#church-of-the-missing) taught that coin was a gift the Missing left behind, which is not far wrong.
+
+### Age of Magic
+
+Rediscovery made money literal again. Devices built on Founder technology, [Dranus Dovo's](../characters/dranus_dovo.md) first among them, run on Magic Metal, and the easiest Magic Metal to get is coin. Machines are fed purses, and a working device is a coin that never comes back into circulation. Old houses are watching the grades they hold climb in value, and anyone who understands what a coin is has started asking what it's made from.
+
+## Hooks
+
+- **Taxes are disarmament.** A tax collected in coin takes a little power from everyone who pays it. In [Hexguard](../moko/aethos/hexguard.md), where the wealthy hold every seat, the poor can feel the difference.
+- **Bribes are a transfer of strength.** Paying a guard off makes the guard more dangerous.
+- **A broken Korum** is a political event. Whoever breaks one is spending something that can never be made again.
+- **The heat hunt.** Someone is buying up a single Founder heat-mark at four times its face value.
+- **What it's made of.** It takes [the blood of about 400 people](Magic%20Metal.md#forging) to make a sword's worth of Magic Metal. Every Korum is somebody's family, and the Blood Elves have never stopped saying so.
