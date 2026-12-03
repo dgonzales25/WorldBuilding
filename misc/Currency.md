@@ -2,7 +2,7 @@
 
 ## Overview
 
-Money on [Moko](../moko/Moko.md) is [Magic Metal](Magic%20Metal.md) diluted into ordinary base metal. Each coin carries a fixed fraction of it, and the fraction is the denomination. A coin isn't backed by power, it *is* power: a small battery that refills itself from the planet's flow, which anyone touching it can draw on.
+Money on [Moko](../moko/Moko.md) is [Magic Metal](Magic%20Metal.md) diluted into ordinary base metal. Each coin carries a fixed fraction of it, and the fraction is the denomination. A coin isn't backed by power, it *is* power: a small battery that refills itself from the planet's flow, which anyone touching it can [draw](Magic.md#drawing) on.
 
 So wealth and power are the same thing, measured in the same unit. A rich person carries more magic than a poor one, every day, whether or not they've trained a single spell.
 
@@ -40,7 +40,7 @@ Magic Metal [never runs down on a world with a core](Magic%20Metal.md#a-battery-
 
 ### Spending power doesn't spend the coin
 
-A caster holding coin can draw its charge through the skin, the same way they'd draw from their own blood. The coin empties, then refills over the next few hours. A full purse is a second reserve that recharges overnight: spend it on a spell in the morning, spend it again in the evening.
+A caster holding coin can [draw](Magic.md#drawing) its charge through the skin. Magic Metal is the easiest thing there is to draw from: it's a perfect conductor, it's in the hand, and a coin on Moko is always full. The coin empties, then refills over the next few hours. A full purse is a second reserve that recharges overnight: spend it on a spell in the morning, spend it again in the evening.
 
 The amount is set by how much Magic Metal is in the purse. A handful of Dustbits is barely worth drawing on. A few Centums will carry a trained mage through a fight. A single Korum outlasts nearly any living caster's own reserve, and it never needs to rest.
 

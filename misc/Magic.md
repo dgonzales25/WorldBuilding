@@ -107,6 +107,28 @@ When a mote breaks free of a trap it usually gives off a flash of light. This on
 
 [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) are geodes whose crystal traps are packed far past stable. Cracking one breaks the traps all at once.
 
+## Drawing
+
+Motes flow downhill, from a fuller store toward an emptier one, the same way they rise out of the core. A caster can use that to **draw** charge out of something else and into their own blood.
+
+To draw, a caster opens the gates feeding the skin where they're touching the source (see [Casting — Vascular Switching](Casting.md#2-mental-activation--vascular-switching)) and lets the empty lattice cells in their blood catch whatever comes across, exactly as they catch the planet's flow during [recovery](Casting.md#recovery). Nothing is pulled; the caster just gives the motes somewhere emptier to go. That keeps it within the rule that magic only ever pushes.
+
+How hard it is comes down to three things:
+
+- **The difference in charge.** Drawing from something far fuller than you is easy: the charge pours in on its own. Drawing from something about as full as you is a trickle, and from something emptier than you it's impossible, because downhill runs the other way. A drained caster draws fastest, for the same reason a drained caster recovers fastest.
+- **Distance.** Touching is easy. Every gap the motes have to cross adds resistance, and air resists so strongly (see [Conductors](#conductors)) that drawing across even a hand's width of open air is hard work, and across a room is practically impossible. A caster who wants to draw at a distance needs a conductor in between: a chain, a wet rope, a staff, standing in the same pool of water.
+- **Resistance.** Everything the motes pass through on the way, the source itself included, slows them and turns some of the energy into heat. Drawing from a low-resistance source like [Magic Metal](Magic%20Metal.md), metal, or living flesh is quick and clean. Drawing from stone, glass, or dead bone is slow, and pushed hard it warms both the source and the caster's hand.
+
+Put together, the easiest draw there is is a drained caster with a piece of charged Magic Metal in their bare hand: high difference, no distance, no resistance. That is why [coin](Currency.md#money-is-a-battery) works as a spare reserve. The hardest is pulling from a faintly charged stone across open air, which is not worth trying.
+
+Other limits:
+
+- **Only spare charge can be drawn.** Ordinary matter's balancing motes are held firmly (see [Sockets](#sockets)), so a rock, a table, or the ground underfoot has nothing to give. Only something charged above neutral — an enchanted item, a charged object, Magic Metal, a living creature's blood — can be drawn from.
+- **Contact area matters.** More empty cells against the source means more charge crossing at once. A fingertip draws slowly; a closed fist or a palm flat on the source draws quickly.
+- **The caster can only take what they have room for.** Like [recovery](Casting.md#recovery), drawing slows as the caster fills, and stops when they're full.
+- **Trapped charge comes out slower than free charge.** A store of free motes empties into a drawing hand almost at once. Trapped motes have to leave their traps first, so enchantments and potions give up their charge gradually. Magic Metal is the exception: it [superconducts](Magic%20Metal.md#superconductivity), so a drawing hand pulls charge out of it as easily as the planet puts charge in.
+- **Living things resist.** A creature's blood is a store like any other, and a caster touching skin can draw on it. But the source can close the gates to its own skin, the same way a mage [hides an aura](Casting.md#reading-and-hiding), and a conscious, unwilling target is hard to draw from. Someone asleep, drained, or untrained is not.
+
 ## Coupling
 
 Motes can only hand their energy to something that is already happening — a reaction that's running, an object that's moving, a force already at work. Magic amplifies; it doesn't start things.

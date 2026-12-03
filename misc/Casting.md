@@ -54,6 +54,10 @@ In practice:
 
 The local flow sets the overall speed. The same mage refills faster near the poles or over fresh lava than on ordinary ground (see [Environment](#environment)), but the curve has the same shape everywhere.
 
+### Drawing from outside
+
+A caster doesn't have to wait for the planet to refill them. Holding a charged source, they can open the gates to their skin and let its charge run downhill into their blood (see [Magic — Drawing](Magic.md#drawing)). It's easy from something fuller than they are, held in the hand, and made of a good conductor, and it gets harder with every bit of distance and resistance in between. Mages who carry [coin](Currency.md) are carrying exactly this kind of source.
+
 ## 2. Mental Activation — Vascular Switching
 
 The small muscle rings that gate blood into each patch of tissue are, in most creatures, wired to nerves under conscious control. A trained caster can choose where their blood goes.
