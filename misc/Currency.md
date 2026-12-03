@@ -101,7 +101,7 @@ The coins outlived the Founders. During the [Virus War](../species/Founders.md#v
 
 ### Age of Darkness
 
-Knowledge of what Magic Metal was went with everything else. Coin kept circulating because it always had, and because it was warm in the hand, never tarnished, and made people feel stronger. People explained that as luck. Kingdoms short on old coin diluted what they had further and struck the first Dustbits and Ashbits. The [Church of the Missing](../moko/Moko.md#church-of-the-missing) taught that coin was a gift the Missing left behind, which is not far wrong.
+Knowledge of what Magic Metal was went with everything else. Coin kept circulating because it always had, and because it was warm in the hand, never tarnished, and made people feel stronger. People explained that as luck. Kingdoms short on old coin diluted what they had further and struck the first Demillums, Dustbits, and Ashbits. The [Church of the Missing](../moko/Moko.md#church-of-the-missing) taught that coin was a gift the Missing left behind, which is not far wrong.
 
 ### Age of Magic
 
