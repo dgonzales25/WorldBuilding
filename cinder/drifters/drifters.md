@@ -1,10 +1,10 @@
-[Home](../../Home.md) · [Solar System](../Solar%20System.md) · [Cinder](Cinder.md)
+[Home](../../Home.md) · [Solar System](../../solar-system/Solar%20System.md) · [Cinder](../Cinder.md)
 
 # Drifters
 
 ## Overview
 
-The Drifters are [Cinder](Cinder.md)'s third society: nomads who live aboard hot air balloon airships and go wherever the wind takes them. They hold no cities, claim no ground, and take no side in the war between [Heaven](Heaven.md) and [Hell](Hell.md). Their whole culture rests on one idea: go with the flow. Ambition, the drive to climb that both Heaven and Hell are built on, is the thing Drifters distrust most.
+The Drifters are [Cinder](../Cinder.md)'s third society: nomads who live aboard hot air balloon airships and go wherever the wind takes them. They hold no cities, claim no ground, and take no side in the war between [Heaven](../heaven/heaven.md) and [Hell](../hell/hell.md). Their whole culture rests on one idea: go with the flow. Ambition, the drive to climb that both Heaven and Hell are built on, is the thing Drifters distrust most.
 
 ## The Airships
 
@@ -39,5 +39,5 @@ To Heaven, this looks like a lack of devotion. To Hell, it looks like weakness. 
 
 ## Relations
 
-- **[Heaven](Heaven.md)** puts up with the Drifters as harmless and trades with them at the rope cities. Angels quietly look down on a people with no law and no hierarchy, and Heaven now and then tries to press them into scouting Hell. Drifters usually just let the wind carry them off before it comes to that.
-- **[Hell](Hell.md)** has little reach into the band and little interest in people with nothing to take, though a ship that sinks too low is fair game.
+- **[Heaven](../heaven/heaven.md)** puts up with the Drifters as harmless and trades with them at the rope cities. Angels quietly look down on a people with no law and no hierarchy, and Heaven now and then tries to press them into scouting Hell. Drifters usually just let the wind carry them off before it comes to that.
+- **[Hell](../hell/hell.md)** has little reach into the band and little interest in people with nothing to take, though a ship that sinks too low is fair game.

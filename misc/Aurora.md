@@ -13,6 +13,6 @@ Every magic-producing world radiates magical energy outward from its core (see [
 ## Worlds
 
 - [Moko](../moko/Moko.md) — icy poles make for consistently strong auroras; sailors and pole-dwellers regard them as unremarkable.
-- [Cinder](../solar-system/cinder/Cinder.md) — visible above the cloud band Heaven occupies, though the world's own light and haze wash it out for anyone on the surface.
+- [Cinder](../cinder/Cinder.md) — visible above the cloud band Heaven occupies, though the world's own light and haze wash it out for anyone on the surface.
 - [Fae](../solar-system/Fae.md) — erratic and colored in ways no other world's aurora is, in keeping with Fae's wild, rule-bending magic.
 - [Null](../null/Null.md) — none. Null has no core of its own to radiate outward; the trickle of magic it catches from Moko arrives used and doesn't reach the upper atmosphere the same way.

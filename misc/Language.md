@@ -181,8 +181,8 @@ No living dialect. [Void](../moko/void/void.md) kept its Founder place-names and
 
 The ships stopped with the Founders and each world's Standard has run isolated for three thousand years.
 
-- **[Heaven](../solar-system/cinder/Heaven.md)** preserved the Founders' rank-and-command register with obsessive fidelity — a legion maintaining a chain of command maintains the language that encodes it. Heaven's Standard is the closest thing left to what the Founders actually sounded like, fossilized in ranks, codes, and titles.
-- **[Hell](../solar-system/cinder/Hell.md)** discarded it. Where there's no law there's no need for the language of law, and Hell's speech has stripped down to what's needed to threaten, bargain, and lie.
+- **[Heaven](../cinder/heaven/heaven.md)** preserved the Founders' rank-and-command register with obsessive fidelity — a legion maintaining a chain of command maintains the language that encodes it. Heaven's Standard is the closest thing left to what the Founders actually sounded like, fossilized in ranks, codes, and titles.
+- **[Hell](../cinder/hell/hell.md)** discarded it. Where there's no law there's no need for the language of law, and Hell's speech has stripped down to what's needed to threaten, bargain, and lie.
 - **[Fae](../solar-system/Fae.md)** warps it. The vocabulary is recognizably Standard, the grammar doesn't hold still.
 
 ## Religious Naming
