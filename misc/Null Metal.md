@@ -2,27 +2,23 @@
 
 ## What is it
 
-Null metal is metal that has been formed with no natural magic lattices, so it can't hold or channel magic the way [Magic Metal](Magic%20Metal.md) does. That doesn't mean it's inert, though.
-
-Every ordinary atom carries a faint charge opposite to magic, plus sockets that hold motes to balance it out (see [Magic — Sockets](Magic.md#sockets)). Null Metal is formed under such pressure that no sockets form at all. Its atoms still carry the opposite charge, but there's nowhere for a mote to sit and cancel it — leaving it permanently charged opposite to ordinary magic. Instead of repelling magically charged matter the way everything else does, it's drawn toward it. One fact — no sockets — is behind every one of its properties below.
+Null metal is metal formed under such pressure that **its atoms have no slots at all**. Ordinary atoms have gaps in their outer electrons where a mote can sit (see [Magic — Slots](Magic.md#slots)); Null Metal's atoms are crushed so tightly together that those gaps never form. It can't hold or channel magic the way [Magic Metal](Magic%20Metal.md) does, or the way any other material can. One fact — no slots — is behind every one of its properties below.
 
 ## Properties
 
-### Attraction
+### Inert
 
-Where two magically charged things repel each other, Null Metal and anything magically charged pull toward one another instead — opposite charges attract. This pull is faint under normal conditions, on the order of a pound of force, but it never lets up.
+Null Metal can't hold a mote, so it can't be charged, lined up, or keyed. It doesn't push, doesn't pull, and isn't drawn toward magic or away from it. Lined-up matter gives off a faint push on everything near it (see [Magic — Repulsiveness](Magic.md#repulsiveness)), but that push works by lining up the neighbor's motes first, and Null Metal has none to line up. Magic simply has nothing to grab.
 
 ### Unblockable
 
-Magical defense works by flaring your own charge to trigger repulsion against an incoming charge of matching sign. That defense does nothing against Null Metal, since it isn't the same sign to begin with — a flared parry doesn't push a Null blade away, and can even strengthen the pull toward it. This is what makes it so deadly as a weapon.
+Magical defense works by flaring your own charge into an incoming weapon, winning control of its alignment, and pushing it aside (see [Casting — Throwing a sword](Casting.md#throwing-a-sword)). That defense does nothing against Null Metal. A Null blade has no motes to win and nothing to push, so a flared parry passes through it as if it weren't there. It can only be stopped by ordinary means: a shield, armor, or a blade of your own. This is what makes it so deadly as a weapon.
 
-### Ridges
-
-Because it pulls in whatever magically charged dust and sediment drifts within reach instead of repelling it, a Null Metal deposit slowly gathers material around itself rather than staying bare. Left undisturbed for centuries, this builds into a shallow, unnaturally straight mound above the deposit — nowhere near the scale of the Founders' [transit canyons](Magic%20Metal.md#canyons), just a rise a foot or so high, but distinctive enough that prospectors who know what to look for treat one as a sign of Null Metal worth digging for.
+The same fact cuts the other way: a Null blade can't be thrown with magic, or pulled back to its owner's hand. Its wielder has to rely on muscle alone.
 
 ### Superinsulator
 
-It can be made into a superinsulator for magical energy and electrical energy. With no sockets, there's nothing to pass a mote along, so magic can't pass through it at all.
+It can be made into a superinsulator for magical energy and electrical energy. With no slots, there's nothing to pass a mote along, and it swallows glints instead of passing them on, so magic stops dead at its surface.
 
 It is the **only** known magical insulator. Every other material conducts magic to some degree (see [Magic — Conductors](Magic.md#conductors)), which makes Null Metal the only way to fence magic in, route it, or keep it out:
 
@@ -33,4 +29,4 @@ It is the **only** known magical insulator. Every other material conducts magic 
 
 ## Forging
 
-This requires the metal to be formed under immense pressure, so that neither lattices nor sockets form.
+This requires the metal to be formed under immense pressure, so that no slots form.
