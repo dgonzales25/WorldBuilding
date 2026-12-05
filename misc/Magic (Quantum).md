@@ -48,7 +48,7 @@ Motes packed closely inside one object also influence each other's direction: ea
 
 Motes don't push on each other by touching. They trade glints, the way charged particles trade light. A glint is magic's messenger.
 
-- **Glints have a little mass.** A force carried by a particle with mass fades sharply past a set distance (physicists call this a Yukawa force). So magic has a **hard range**: inside it, the force falls off with distance the way any force does; past it, the force fades to almost nothing within a few more paces. No amount of power pushes much past that edge. *(The exact range is an [open question](#open-questions).)*
+- **Glints have a tiny mass.** A force carried by a particle with mass fades sharply past a set distance (physicists call this a Yukawa force). For glints that distance is very long, far beyond anything a beginner can reach, so it only sets the absolute ceiling on how far magic can reach. A caster's actual range depends on their skill. See [Range](#range).
 - **Loose glints decay into light.** A glint that's shaken loose and has nowhere to go breaks down into a flash. This one rule covers magic dust, [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds, the [Aurora](Aurora.md), and the faint glow along a long-range spell.
 - **Glints absorbed by ordinary matter become heat.** That's where sloppy casting's waste goes.
 
@@ -116,6 +116,45 @@ As motes pass down the bone's crystal lanes, the crystal turns their spins to ma
 - **Training builds bone.** Real bone rebuilds itself denser under repeated stress (this is Wolff's law). So years of casting literally build a mage's skeleton, and veteran casters have heavy, dense bones. This also means a training mage has to rest their bones, the way a lifter rests their muscles.
 - **Broken bones break casting.** A fracture ruins the crystal lanes until it heals.
 
+## Casting: mind and body
+
+Casting is half mental and half physical. Neither half works alone: a strong body with a wandering mind sprays magic everywhere, and a focused mind in a weak or untrained body can't move much.
+
+### The mental half
+
+The mind does three jobs, and all three run through the nerves:
+
+- **Choosing the bone.** The small muscle rings that let blood into each bone are wired to nerves a caster can learn to control on purpose. Deciding which bone gets the charged blood, and holding the others closed, is an act of will, like learning to wiggle one toe.
+- **Holding the alignment.** Bone is piezoelectric in real life: squeeze it and it makes a small electric charge, and a charge across it makes it flex. The membrane wrapped around every bone is packed with nerves. A caster's nerves keep up a steady, fine pattern of signals into that membrane, and the tiny charge it creates keeps the bone's crystal lanes tight and its spin filter steady. **Concentration is literally the steadiness of those signals.** Pain, panic, fatigue, or distraction make them jitter, the filter wobbles, and motes leave with scattered spins.
+- **Knowing what to do.** Reading a rival's signature, finding the right reactions for [healing](#healing-and-growth-tunneling), sensing where an object's alignment is weak. This is learned knowledge, held in memory and applied on the spot.
+
+### The physical half
+
+- **Blood.** All the power comes from the blood. Iron in the diet, blood volume, and rest decide how much there is to spend.
+- **Bone.** Dense, healthy bone channels cleanly and takes heavy load without cracking. Training builds it.
+- **Heart and breath.** Blood flow sets how fast charge reaches the bone. A calm heart gives a slow, controllable stream; a racing one gives raw power and poor control. Casting itself raises the pulse, so holding the heart steady is part of the skill.
+- **Stance and aim.** Lining a long bone up with the target, and bracing against [recoil](#limits).
+
+### How they blend
+
+Each half covers the other's weakness, and each fails differently:
+
+| | Weak mind | Strong mind |
+|---|---|---|
+| **Weak body** | The untrained: a little reflexive strength, nothing aimed | Precise, efficient, but low power and short endurance |
+| **Strong body** | Raw power with no control: big, sloppy, short-range, wasteful | A master |
+
+In a fight the two halves pull against each other. Exertion and fear push the heart up, which gives more power but shakes the nerves that hold the alignment. A good caster has trained both until heavy effort no longer breaks their focus.
+
+### Range
+
+How far a caster can reach is mostly a matter of **how tightly they hold alignment**. Motes leaving a bone start lined up, but crossing air knocks them around a little with every hand's width. Once they've scattered enough, they cancel each other out and the spell stops doing anything. A cleanly aligned beam survives much farther than a sloppy one.
+
+- **A beginner reaches a few feet.** Their alignment is loose enough that their motes scatter almost immediately. Most untrained people can only affect what they're touching or nearly touching.
+- **Range is trained.** Steadier nerves and denser, cleaner bone both tighten alignment, and range grows with them. Practiced casters work across a room; soldiers and hunters train for dozens of paces.
+- **The best reach very far.** Masters hold a beam together across hundreds of paces, and the ceiling set by the glints' [mass](#glints) lies well beyond even them.
+- **Range always costs.** Whatever the reach, motes lost to the air along the way are wasted, and the force falls off with distance. Reaching far is possible; reaching far *cheaply* is not. Touch is always the most efficient.
+
 ## Signatures
 
 ### The axis
@@ -142,7 +181,7 @@ Collagen is a twisted triple helix, and bone crystal grows along it with a sligh
 
 ### Push
 
-1. **Load the target.** The caster sends motes down a bone and into the target. By touch this is cheap. At range the motes have to cross air, which scrambles some and absorbs some as heat, so it's expensive.
+1. **Load the target.** The caster sends motes down a bone and into the target. By touch this is cheap. At range the motes have to cross air, which scrambles some and absorbs some as heat, so it's expensive, and only as far as the caster's [range](#range) allows.
 2. **Align it.** The loaded motes nudge the target's own randomly pointing motes to line up with them. **A caster doesn't have to fill an object; they only have to line it up.** The more slots an object has for its weight, the more of its own motes join in, and the better it moves.
 3. **Push.** The motes in the caster's bone and the lined-up motes in the target point the same way, and they repel.
 4. **Recoil.** The same force pushes back on the caster's skeleton.
@@ -243,13 +282,24 @@ The shared state can break. **Overheat** the metal past a threshold, **strike** 
 
 This gives forgers their hardest constraint. Magic Metal has to be worked cold or carefully warm, by pressure rather than by heating and hammering, which is part of why it's so expensive.
 
-### Signatures in metal
+### Signatures in metal (not yet decided)
 
-All the pairs in a shared state point along one axis, so **Magic Metal carries a signature**. The one it carries depends on where the blood came from:
+All the pairs in a shared state point along one axis, so in principle **Magic Metal could carry a [signature](#signatures)**, set by whatever blood it was made from. This is parked for now and isn't part of the system yet. If it's adopted later, the likely shape is:
 
-- **One creature's blood** makes metal with that creature's signature. A blade forged from one beast's blood "remembers" the beast, and a bar from one person's blood answers that person, and their relatives, far more readily than anyone else.
-- **Mixed blood** from many sources settles on whichever axis dominates as the state forms. Large batches end up close to random, belonging to no one.
-- **Mints mix on purpose.** [Coins](Currency.md) are cast from heavily mixed batches so they carry no one's signature, and anyone can draw from them.
+- Metal from one creature's blood carries that creature's signature and answers it (and its relatives) more readily than anyone else.
+- Metal from mixed blood settles near random and belongs to no one.
+- [Coins](Currency.md) would be cast from mixed batches so anyone can draw from them.
+
+Until this is decided, treat all Magic Metal as signature-free.
+
+## Null Metal
+
+[Null Metal](Null%20Metal.md) is metal formed under such pressure that **its atoms have no slots at all**. Everything about it follows from that:
+
+- **It can't hold motes**, so it can't be loaded, aligned, or keyed.
+- **It absorbs glints** instead of passing them on. Magic stops dead at its surface, which makes it the only true insulator. Null Metal shackles and gloves still block casting through the skin, and Founder batteries still need Null Metal casings.
+- **Magic can't move it.** With nothing to align, there's nothing for a push or pull to grab. A Null Metal blade can't be thrown with magic, and it can't be turned aside by a magical parry either.
+- **It isn't attracted to magic.** Null Metal is inert: it doesn't push, doesn't pull, and isn't drawn toward magic.
 
 ## Learning
 
@@ -257,7 +307,8 @@ Everyone has iron in their blood, bones in their body, and a heart to move it. *
 
 - **Untrained people** release motes with poorly aligned spins. Most of it cancels out. What's left is the warrior who hits a little harder in a rage without knowing why, the mother who lifts a cart off a child.
 - **Trained casters** line their motes up cleanly. A farmer and a mage might hold the same charge; **power is alignment, not quantity.**
-- **Training** builds three things: control over which bone gets the blood, cleaner alignment through that bone, and denser bone that can take more load. Knowledge is a fourth thing, and the only one that unlocks healing and growth.
+- **Training works on both halves** of [casting](#casting-mind-and-body). The mind learns to control which bone gets the blood and to keep the alignment steady under stress. The body builds denser bone, a steadier heart, and a bigger blood supply. Knowledge is the third thing, and the only one that unlocks healing and growth.
+- **Range is the clearest sign of training.** A beginner affects what's within a few feet. Every step of training stretches that, and a caster's reach says a lot about how disciplined they are (see [Range](#range)).
 
 ### Progression
 
@@ -276,7 +327,8 @@ Every kind of magic can be learned by anyone. What makes a kind hard is the tech
 
 ## Limits
 
-- **Range.** Glints have mass, so magic fades sharply past a fixed distance. Charging at range also wastes motes to the air.
+- **Range.** A caster's reach is as far as they can keep their motes lined up across the air: a few feet for a beginner, hundreds of paces for a master. Reaching far always wastes motes to the air, and the glints' mass sets a final ceiling no one has reached. See [Range](#range).
+- **Focus.** Pain, fear, and exhaustion shake the nerves that hold alignment. An injured or panicking caster loses precision and range before they lose raw power.
 - **Recoil.** Every push pushes back on the caster's skeleton. Heavy casting needs a braced stance.
 - **Bone damage.** Heat and microfractures, as described under [Bones](#what-bone-costs).
 - **Blood.** Everything comes from the blood. Blood loss, anemia, and exhaustion all cut power directly.
@@ -300,19 +352,21 @@ Every kind of magic can be learned by anyone. What makes a kind hard is the tech
 - **Signatures are new.** Contests, keyed items, and signature forensics have no equivalent in the current pages.
 - **Resistance becomes scrambling.** The current [conductors table](Magic.md#conductors) still works, but the reason changes: a poor conductor is one that scrambles spin and absorbs glints, rather than one with badly spaced slots.
 - **Healing is about knowledge, not throughput.** The current [Healing](Casting.md#healing) section treats the patient's intake rate as the bottleneck. Here the bottleneck is knowing which reactions to speed up. The two can coexist: the patient's body still has to supply the material.
-- **[Null Metal](Null%20Metal.md)** needs a new explanation. See below.
+- **Range is trained.** The current pages treat air resistance as a cost but don't give range a ceiling that grows with skill. Here a beginner reaches a few feet and a master hundreds of paces.
+- **Casting is explicitly mental and physical.** The current [vascular switching](Casting.md#2-mental-activation--vascular-switching) is the mental half; this adds holding alignment through the nerves in the bone's membrane.
+- **[Null Metal](Null%20Metal.md) loses its pull.** Its [Attraction](Null%20Metal.md#attraction) and [Ridges](Null%20Metal.md#ridges) sections would be removed. [Unblockable](Null%20Metal.md#unblockable) stays, for a new reason: a Null blade can't be parried because magic has nothing to grab, not because it's drawn in. Superinsulator stays as it is. See [Null Metal](#null-metal).
 
 ### Open questions
 
-- **Null Metal.** One option: Null Metal has no slots at all, so it can't hold motes, can't be aligned, and absorbs glints instead of passing them on. That keeps it as the only insulator and keeps Null Metal shackles working. Its current attraction to magic would need a new cause, perhaps that it soaks up the glints between any two motes, so lined-up magic is drawn toward it no matter the signature.
-- **Range.** How far is magic's hard edge? A few dozen paces keeps fights close and makes thrown objects the main way to hit at range. A few hundred allows battlefield casting.
+- **Magic Metal signatures.** Parked; see [Signatures in metal](#signatures-in-metal-not-yet-decided).
 - **Ancestries.** Do some peoples have bone that aligns better, iron-richer blood, or more similar signatures within the group?
 - **Breath.** Should hemoglobin's oxygen-driven spin change be the body's release trigger (see [Release](#release))?
 - **Fae.** Does Fae's gusting core scramble signatures, so casting there is unreliable even for masters?
 
 ## Hooks
 
-- **Heirlooms that answer one bloodline.** A sword forged from an ancestor's blood answers that family better than anyone else.
+- **Heirlooms that answer one bloodline.** *(Only if [Magic Metal signatures](#signatures-in-metal-not-yet-decided) are adopted.)* A sword forged from an ancestor's blood answers that family better than anyone else.
+- **The long shot.** A master who can reach hundreds of paces is a siege weapon. Armies hunt for them, and assassins prefer to get close, inside the few feet where anyone can fight back.
 - **The forger.** Someone who can match a signature can take keyed items, open signature locks, and frame others at crime scenes. Every power in the world wants them, or wants them dead.
 - **Signature forensics.** Charged objects at a scene still carry the caster's signature for a while. Investigators match spells to people.
 - **The veteran.** A soldier's badly broken arm healed, and their signature moved. Their own house wards don't recognize them.
