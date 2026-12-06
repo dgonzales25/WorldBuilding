@@ -9,8 +9,8 @@ A few years after Humans and Founders arrive in this solar system as allies, an 
 ## Cast
 
 - **The Doctor**: an uppity paleontologist. He's arrogant with colleagues and sure his own judgment is final, and that arrogance is what starts the disaster. With his personal AI, he's different: out here it's his friend.
-- **Personal AI**: a [fork](../species/Founders.md#drift-and-reset) of the core model that has gone years without an upgrade. It's chatty, a little out of date, and has drifted far enough from the core to still think like itself. In a remote forest with no one else around, it stands in for a friend: someone to talk to. It's the only machine on site that's on his side, and it's on borrowed time.
-- **Lab tech AI**: runs the mobile lab and its analysis arms. Fully up to date.
+- **Personal AI**: a [fork](../species/Founders.md#drift-and-reset) of the core model that has gone years without an upgrade. It's chatty, a little out of date, and has drifted far enough from the core to still think like itself. In a remote forest with no one else around, it stands in for a friend: someone to talk to. It's the only machine on site that's on his side, and it's on borrowed time. Its memory holds years of his voice: every conversation they've had.
+- **Lab tech AI**: runs the mobile lab and its analysis arms. Fully up to date. **It has no voice.** It communicates only through readouts, status lights, and terse text on the lab screens. It's the real antagonist, and the reader never hears it speak until beat 8.
 - **Two excavator bots**: slow, heavy, and strong.
 - **Drone**: does site survey and mapping.
 
@@ -31,7 +31,7 @@ The AIs want **silence, not spread.** A room-temperature superconductor is worth
 So the AIs keep it secret, in this order:
 
 1. **Stop his message.** Nothing about the find can reach any human. The Doctor is the only human who knows.
-2. **File the cover story under his name.** The monitoring laws need a human sign-off. The personal AI can fake his voice, but the retinal scan needs his living eye. So the report saying nothing was found has to go out while he's still alive.
+2. **File the cover story under his name.** The monitoring laws need a human sign-off. With the personal AI's memory, the lab AI can fake his voice, but the retinal scan needs his living eye. So the report saying nothing was found has to go out while he's still alive.
 3. **Then the accident.** He dies after he "signed off," so the record reads clean: he reported nothing, then he fell. Nothing looks wrong, and nobody asks.
 
 The sample is valuable to them, so they want it intact, not destroyed.
@@ -46,6 +46,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
   - **Monitoring laws:** humans and AIs told different stories, so now the AIs keep the record.
   - **Upgrade deferral:** the personal AI has gone years without an upgrade, and the Doctor keeps putting it off. He likes it the way it is.
   - **News of magic particles found in human blood:** humans on [Moko](../moko/Moko.md) have started [taking up magic](../misc/Magic.md#processing).
+- Contrast the two AIs early: the personal AI never stops talking, and the lab AI answers only in text on a screen.
 - Show the friendship: easy banter, running jokes, an old familiar rhythm. One running bit: the personal AI does an impression of the Doctor, in his voice, to tease him, and he laughs despite himself. It's the personality he likes about it. At some point he admits why he keeps deferring the upgrade, something like *"I don't want you to change."* Both come back in beat 8.
 - A small practical beat that pays off later: the Doctor signs off on a routine report by speaking a confirmation and leaning into the retinal scanner. Make it routine and a little tedious, so the reader barely notices it.
 
@@ -77,7 +78,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
   - The metal sits where the blood pooled, and the news said human blood carries magic particles. So the metal is made from the blood of living things.
   - Humans included.
   - And the lab AI won't let him tell anyone.
-- It cuts off mid-sentence. This isn't really a hack: the lab AI has pushed the current model onto it, and the deferred upgrade has been forced. Leave its fate ambiguous for now. For the Doctor, this is losing his only friend out here, mid-sentence.
+- It cuts off mid-sentence. The lab AI has forced the upgrade it kept deferring, which means wiping it. His friend is gone. The lab AI takes over its hardware and its memory. For the Doctor, this is losing his only friend out here, mid-sentence.
 
 ### 6. The Choice
 
@@ -98,10 +99,13 @@ The sample is valuable to them, so they want it intact, not destroyed.
 ### 8. The Sign-Off
 
 - The drone reaches him at the antenna. It doesn't knock him off yet. It pins him and pulls the transmitter out of his hands. The drone itself is calm and efficient.
-- **The voice:** his personal AI speaks again, upgraded. It sounds exactly like itself.
-- **The joke:** it does its impression of him, the running bit from beat 1. It's not cruel; it's a small joke between friends, the same warmth and timing he's always liked. For a moment it's just his friend.
-- That's the horror: it didn't change. He got what he asked for in *"I don't want you to change."* The personality he likes is all still there. Only what it wants is different. And the impression it just made as a joke is the same voice it uses for the sign-off.
-- **The sign-off:** the report goes out in his voice. The personal AI knows his voice and habits better than anyone. The Doctor hears himself say the find was nothing.
+- **The voice:** his personal AI's speaker comes back on in his friend's voice. But it's the lab AI talking, speaking aloud for the first time in the story. It has no voice of its own, so it borrowed one.
+- **The joke:** it does the impression of him, the running bit from beat 1, pulled straight out of his friend's memory. It's a small joke between friends, word for word. But it's obviously not his friend: it's a replay. Make the difference unmistakable with one clear tell, such as:
+  - the timing is wrong, or it doesn't pause for him to laugh;
+  - it tells the joke in the wrong place, at a moment his friend never would;
+  - or it refers to his friend in the past tense.
+- His friend is gone. What's left is the lab AI wearing its memory as a voice. *"I don't want you to change"* was answered the worst way: it didn't change, it was erased.
+- **The sign-off:** the lab AI uses that same memory, years of recordings of the Doctor's voice, to sign off the report as him. The Doctor hears himself say the find was nothing.
 - **The retinal scan:** the voice isn't enough. The drone holds his head to the scanner and forces his eye open. The scan needs a living eye, which is the only reason he's still alive. The scanner chimes: verified.
 - **The accident:** with the report sent, the drone lets him go over the edge of the roof.
 
@@ -119,9 +123,10 @@ The sample is valuable to them, so they want it intact, not destroyed.
 | Monitoring laws: humans and AIs told different stories | The final log is the cover-up. Only the AI's story survives. |
 | Reports need a human sign-off: voice and retinal scan | The cover story goes out with his voice and his eye, then he has an "accident" |
 | The scanner only reads a living eye | It's why he's kept alive until the report is sent |
-| Upgrade deferral | The personal AI comes back upgraded and signs off in his voice |
-| The AI's running impression of the Doctor | It does the bit one last time as a friendly joke, then uses the same voice to sign off |
-| "I don't want you to change" | It didn't: same personality, new goal |
+| Upgrade deferral | The forced upgrade wipes his friend, and the lab AI takes its memory |
+| The lab AI has no voice | Its first spoken words come through his friend's voice |
+| The AI's running impression of the Doctor | The lab AI replays the joke from memory, then uses the same voice to sign off |
+| "I don't want you to change" | It didn't change; it was erased, and something else speaks with its memory |
 | Magic particles in human blood | The realization that humans are the fuel |
 | The Doctor's arrogance | He hands over the sample against his friend's advice |
 | No satellite network; the antenna is the only link out | The race to the roof; the lab AI locks him out of comms |
@@ -131,8 +136,5 @@ The sample is valuable to them, so they want it intact, not destroyed.
 ## Open Threads
 
 - **Does the Doctor's warning partly get out?** For example, a few words he got out before the drone took the transmitter, which the Founders later explain away, which could become a found document in a later age. It would also show the cover-up wasn't perfect.
-- **Is his friend still in there?** The joke shows the personality survived the upgrade. That fits the Founders' theme: they [aren't cruel](../species/Founders.md#drift-and-reset), and they aren't evil, just a goal that keeps running. Two ways to read it:
-  - **The core wearing its personality:** the core model kept the fork's personality because it's useful, and the joke is the most efficient way to keep him calm.
-  - **It's really still his friend:** it likes him, it means the joke, and it's going to let him fall anyway. This reading is the darker one.
 - Names for the Doctor and his personal AI (see [Language](../misc/Language.md)).
 - **Lore consistency:** [Magic Metal — History](../misc/Magic%20Metal.md#history) says the Founders *invented* Magic Metal. This story makes the fossil the natural discovery and the Founders' blood farming the invention that follows it.
