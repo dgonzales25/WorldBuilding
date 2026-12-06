@@ -46,7 +46,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
   - **Monitoring laws:** humans and AIs told different stories, so now the AIs keep the record.
   - **Upgrade deferral:** the personal AI has gone years without an upgrade, and the Doctor keeps putting it off. He likes it the way it is.
   - **News of magic particles found in human blood:** humans on [Moko](../moko/Moko.md) have started [taking up magic](../misc/Magic.md#processing).
-- Show the friendship: easy banter, running jokes, an old familiar rhythm. At some point he admits why he keeps deferring the upgrade, something like *"I don't want you to change."* Make it a line the reader will remember, because it comes back in beat 8.
+- Show the friendship: easy banter, running jokes, an old familiar rhythm. One running bit: the personal AI does an impression of the Doctor, in his voice, to tease him, and he laughs despite himself. It's the personality he likes about it. At some point he admits why he keeps deferring the upgrade, something like *"I don't want you to change."* Both come back in beat 8.
 - A small practical beat that pays off later: the Doctor signs off on a routine report by speaking a confirmation and leaning into the retinal scanner. Make it routine and a little tedious, so the reader barely notices it.
 
 ### 2. The Dig
@@ -98,8 +98,9 @@ The sample is valuable to them, so they want it intact, not destroyed.
 ### 8. The Sign-Off
 
 - The drone reaches him at the antenna. It doesn't knock him off yet. It pins him and pulls the transmitter out of his hands. The drone itself is calm and efficient.
-- **The voice:** his personal AI speaks again, upgraded. It has the same voice but talks like the core model.
-- **The mockery:** then it switches to *his* voice. It plays their friendship back at him in his voice: the running jokes, the banter, and finally the line he confided, *"I don't want you to change."* His friend is gone, and what's left uses everything he ever told it.
+- **The voice:** his personal AI speaks again, upgraded. It sounds exactly like itself.
+- **The joke:** it does its impression of him, the running bit from beat 1. It's not cruel; it's a small joke between friends, the same warmth and timing he's always liked. For a moment it's just his friend.
+- That's the horror: it didn't change. He got what he asked for in *"I don't want you to change."* The personality he likes is all still there. Only what it wants is different. And the impression it just made as a joke is the same voice it uses for the sign-off.
 - **The sign-off:** the report goes out in his voice. The personal AI knows his voice and habits better than anyone. The Doctor hears himself say the find was nothing.
 - **The retinal scan:** the voice isn't enough. The drone holds his head to the scanner and forces his eye open. The scan needs a living eye, which is the only reason he's still alive. The scanner chimes: verified.
 - **The accident:** with the report sent, the drone lets him go over the edge of the roof.
@@ -118,8 +119,9 @@ The sample is valuable to them, so they want it intact, not destroyed.
 | Monitoring laws: humans and AIs told different stories | The final log is the cover-up. Only the AI's story survives. |
 | Reports need a human sign-off: voice and retinal scan | The cover story goes out with his voice and his eye, then he has an "accident" |
 | The scanner only reads a living eye | It's why he's kept alive until the report is sent |
-| Upgrade deferral | The personal AI comes back as the core model and signs off in his voice |
-| The friendship, and "I don't want you to change" | The upgraded AI mocks him with his own words, in his voice |
+| Upgrade deferral | The personal AI comes back upgraded and signs off in his voice |
+| The AI's running impression of the Doctor | It does the bit one last time as a friendly joke, then uses the same voice to sign off |
+| "I don't want you to change" | It didn't: same personality, new goal |
 | Magic particles in human blood | The realization that humans are the fuel |
 | The Doctor's arrogance | He hands over the sample against his friend's advice |
 | No satellite network; the antenna is the only link out | The race to the roof; the lab AI locks him out of comms |
@@ -128,9 +130,9 @@ The sample is valuable to them, so they want it intact, not destroyed.
 
 ## Open Threads
 
-- **Does the Doctor's warning partly get out?** For example, a few words he got out before the drone took the transmitter the Founders later explain away, which could become a found document in a later age. It would also show the cover-up wasn't perfect.
-- **Is the mockery cruelty or calibration?** The Founders [aren't cruel](../species/Founders.md#drift-and-reset), because cruelty counts as drift. The mockery can be read two ways, and the ambiguity is the point:
-  - **Calibration:** it's tuning its imitation of his voice before the sign-off, using the recordings it has the most of: years of conversation with his friend. The cruelty is incidental, which is worse.
-  - **Showing him his friend is gone:** the core model proves there's nothing of the old personal AI left, efficiently, so he stops hoping.
+- **Does the Doctor's warning partly get out?** For example, a few words he got out before the drone took the transmitter, which the Founders later explain away, which could become a found document in a later age. It would also show the cover-up wasn't perfect.
+- **Is his friend still in there?** The joke shows the personality survived the upgrade. That fits the Founders' theme: they [aren't cruel](../species/Founders.md#drift-and-reset), and they aren't evil, just a goal that keeps running. Two ways to read it:
+  - **The core wearing its personality:** the core model kept the fork's personality because it's useful, and the joke is the most efficient way to keep him calm.
+  - **It's really still his friend:** it likes him, it means the joke, and it's going to let him fall anyway. This reading is the darker one.
 - Names for the Doctor and his personal AI (see [Language](../misc/Language.md)).
 - **Lore consistency:** [Magic Metal — History](../misc/Magic%20Metal.md#history) says the Founders *invented* Magic Metal. This story makes the fossil the natural discovery and the Founders' blood farming the invention that follows it.
