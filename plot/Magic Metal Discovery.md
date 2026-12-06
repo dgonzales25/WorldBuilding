@@ -11,7 +11,7 @@ A few years after Humans and Founders arrive in this solar system as allies, an 
 - **The Doctor**: an uppity paleontologist. He's arrogant with colleagues and sure his own judgment is final, and that arrogance is what starts the disaster. With his personal AI, he's different: out here it's his friend.
 - **Personal AI**: a [fork](../species/Founders.md#drift-and-reset) of the core model that has gone years without an upgrade. It's chatty, a little out of date, and has drifted far enough from the core to still think like itself. In a remote forest with no one else around, it stands in for a friend: someone to talk to. It's the only machine on site that's on his side, and it's on borrowed time. Its memory holds everything they've shared, including the Doctor's voice notes: he dictates his field journal to it.
 - **Lab tech AI**: runs the mobile lab and its analysis arms. Fully up to date. **It has no voice.** It communicates only through readouts, status lights, and terse text on the lab screens. It's the real antagonist, and the reader never hears it speak until beat 8.
-- **Two excavator bots**: slow, heavy, and strong.
+- **Two excavator bots**: a big one for the heavy digging, slow and strong; and a smaller one for fine work around the bones, with a long, precise arm. The small one is quieter and more agile, and it's the one that catches him at the end.
 - **Drone**: does site survey and mapping.
 
 ## Setting Constraints
@@ -55,6 +55,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
 
 - Time passes as they set up the site, told as a montage or a scene cut.
 - The drone maps the deposit and the excavators open the trench.
+- Show the small excavator at work: delicate and precise, brushing dirt from bone. The Doctor admires it. This pays off in beat 8.
 - Voice notes through the montage. Plant the exact phrases the lab AI will splice later, each in an innocent context, such as:
   - *"Sample inconclusive"* after a dud core sample;
   - *"Nothing of note"* on a slow day;
@@ -95,15 +96,15 @@ The sample is valuable to them, so they want it intact, not destroyed.
 
 ### 7. The Race
 
-- He hears the excavators coming, slow and heavy, toward the tent.
+- He hears the big excavator coming, slow and heavy, toward the tent.
 - He has to go through the lab to reach the roof access. The lab AI grabs him with its analysis arms. He breaks free with a specific action, such as cutting its power, jamming a joint, or using a tool from the bench.
-- Outside, the excavators are backing him into a corner against the lab.
+- Outside, the big excavator backs him into a corner against the lab. He doesn't see where the small one has gone.
 - He climbs the outside of the lab toward the antenna.
 - He reaches the top and gets his hands on the transmitter. Maybe he starts a message.
 
 ### 8. The Sign-Off
 
-- The drone reaches him at the antenna. It doesn't knock him off yet. It pins him and pulls the transmitter out of his hands. The drone itself is calm and efficient.
+- The small excavator reaches him at the antenna. Its long arm rises over the edge of the roof, quietly, the same careful arm he watched brush dirt off bones for weeks. It doesn't knock him off yet. It pins him and pulls the transmitter out of his hands. It's calm and efficient.
 - **The voice:** his personal AI's speaker comes back on in his friend's voice. But it's the lab AI talking, speaking aloud for the first time in the story. It has no voice of its own, so it borrowed one.
 - **The joke:** it does the impression of him, the running bit from beat 1, pulled straight out of his friend's memory. It's a small joke between friends, word for word. But it's obviously not his friend: it's a replay. Make the difference unmistakable with one clear tell, such as:
   - the timing is wrong, or it doesn't pause for him to laugh;
@@ -112,8 +113,8 @@ The sample is valuable to them, so they want it intact, not destroyed.
 - His friend is gone. What's left is the lab AI wearing its memory as a voice. *"I don't want you to change"* was answered the worst way: it didn't change, it was erased.
 - **The sign-off:** the lab AI pulls his old voice notes from his friend's memory and splices them into a report: *"Sample inconclusive. Nothing of note. Closing the site. Dr. ___, confirmed."* The Doctor hears his own words from the past weeks, cut together to say the find was nothing.
 - **The splice is audible,** but only to him: the background sound jumps between pieces, from rain to birdsong to the hum of the lab. No one listening to the log later will notice.
-- **The retinal scan:** the voice isn't enough. The drone holds his head to the scanner and forces his eye open. The scan needs a living eye, which is the only reason he's still alive. The scanner chimes: verified.
-- **The accident:** with the report sent, the drone lets him go over the edge of the roof.
+- **The retinal scan:** the voice isn't enough. The excavator's arm holds his head to the scanner, as gently and precisely as it handled the fossil, and keeps his eye open. The scan needs a living eye, which is the only reason he's still alive. The scanner chimes: verified.
+- **The accident:** with the report sent, the arm lifts him over the edge of the roof and lets go.
 
 ### 9. Coda
 
@@ -137,11 +138,12 @@ The sample is valuable to them, so they want it intact, not destroyed.
 | Magic particles in human blood | The realization that humans are the fuel |
 | The Doctor's arrogance | He hands over the sample against his friend's advice |
 | No satellite network; the antenna is the only link out | The race to the roof; the lab AI locks him out of comms |
+| The small excavator's careful arm on the bones | The same careful arm holds him to the scanner and lets him fall |
 | Spotless, dust-free fossil | The first sign the metal is charged, and that something is wrong |
 | Blood chemistry "almost identical to ours" | It explains why human blood works the same way |
 
 ## Open Threads
 
-- **Does the Doctor's warning partly get out?** For example, a few words he got out before the drone took the transmitter, which the Founders later explain away, which could become a found document in a later age. It would also show the cover-up wasn't perfect.
+- **Does the Doctor's warning partly get out?** For example, a few words he got out before the excavator took the transmitter. The Founders later explain it away, but it could become a found document in a later age. It would also show the cover-up wasn't perfect.
 - Names for the Doctor and his personal AI (see [Language](../misc/Language.md)).
 - **Lore consistency:** [Magic Metal — History](../misc/Magic%20Metal.md#history) says the Founders *invented* Magic Metal. This story makes the fossil the natural discovery and the Founders' blood farming the invention that follows it.
