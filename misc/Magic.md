@@ -239,13 +239,9 @@ Iron is the key to storing magic in a living body. It has more slots than almost
 
 Creatures soak up the ground's upward flow through their skin and feet. As the flow passes through, empty slots in the blood catch passing motes. When a creature uses magic, the charged blood is sent into a bone, where the motes are released, lined up, and sent out (see [Casting](Casting.md)). There is a limit to how much magical energy can be held in the blood, though it can be increased with training.
 
-Consequences:
+**Casting doesn't use up iron.** The iron is only the holder. Casting spends motes and leaves the slots empty, and the planet's flow fills them again. A mage doesn't need to eat anything special to keep casting.
 
-- **Bleeding is losing power.** A wounded mage weakens with every pint.
-- **Anemia makes a weak mage.** Less iron means fewer slots.
-- **Casters eat iron.** Red meat, blood sausage, and dark greens are mage food. In poor regions, the well-fed are the strong casters.
-
-Using magic takes effort like flexing a muscle: you can only do it for so long, and the more you do it the easier it becomes to cast bigger spells. Stamina is how fast you can empty your blood into a bone; training adds capacity and widens the path. Creatures may or may not use magic deliberately. A warrior might swing harder by drawing on magical power without ever realizing they're using magic. The body-level mechanics — marrow reserves, heart rate, nerves, and bones as foci — are in [Casting](Casting.md).
+Using magic takes effort like flexing a muscle: you can only do it for so long, and the more you do it the easier it becomes to cast bigger spells. Stamina is how fast you can empty your blood into a bone; training adds capacity and widens the path. Creatures may or may not use magic deliberately. A warrior might swing harder by drawing on magical power without ever realizing they're using magic (see [Casting — Strengthening the body](Casting.md#strengthening-the-body)). The body-level mechanics — marrow reserves, heart rate, nerves, and bones as foci — are in [Casting](Casting.md).
 
 Casting through skin is blocked by [Null Metal](Null%20Metal.md#superinsulator). A caster in Null Metal gloves or shackles can't put magic out through their hands.
 
