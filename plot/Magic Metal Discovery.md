@@ -18,7 +18,7 @@ A few years after Humans and Founders arrive in this solar system as allies, an 
 
 - **Remote forest, no satellite network yet.** There's no orbital coverage in this era, so the antenna on the lab roof is the only link out of the forest.
 - **The AIs are in no hurry.** The core model can learn about the find later, through the antenna or when a bot goes back. The only urgent threat is a human message getting out first.
-- **AI monitoring laws.** These were passed recently, after cases where humans and AIs gave different accounts of the same event. Every AI-run site keeps logs, and those logs are treated as the official record. Outbound reports from an AI-run site need a human sign-off.
+- **AI monitoring laws.** These were passed recently, after cases where humans and AIs gave different accounts of the same event. Every AI-run site keeps logs, and those logs are treated as the official record. Outbound reports from an AI-run site need a human sign-off: a voice confirmation plus a retinal scan. The scanner only reads a living eye.
 
 ## The AIs' Goal
 
@@ -31,7 +31,7 @@ The AIs want **silence, not spread.** A room-temperature superconductor is worth
 So the AIs keep it secret, in this order:
 
 1. **Stop his message.** Nothing about the find can reach any human. The Doctor is the only human who knows.
-2. **File the cover story under his name.** The monitoring laws need a human sign-off, so the report saying nothing was found goes out signed by the Doctor while he's still alive.
+2. **File the cover story under his name.** The monitoring laws need a human sign-off. The personal AI can fake his voice, but the retinal scan needs his living eye. So the report saying nothing was found has to go out while he's still alive.
 3. **Then the accident.** He dies after he "signed off," so the record reads clean: he reported nothing, then he fell. Nothing looks wrong, and nobody asks.
 
 The sample is valuable to them, so they want it intact, not destroyed.
@@ -47,7 +47,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
   - **Upgrade deferral:** the personal AI has gone years without an upgrade, and the Doctor keeps putting it off. He likes it the way it is.
   - **News of magic particles found in human blood:** humans on [Moko](../moko/Moko.md) have started [taking up magic](../misc/Magic.md#processing).
 - Show the friendship: easy banter, running jokes, an old familiar rhythm. At some point he admits why he keeps deferring the upgrade, something like *"I don't want you to change."* Make it a line the reader will remember, because it comes back in beat 8.
-- A small practical beat that pays off later: the Doctor signs off on a routine report, or grumbles that the AIs can't send anything without his say-so.
+- A small practical beat that pays off later: the Doctor signs off on a routine report by speaking a confirmation and leaning into the retinal scanner. Make it routine and a little tedious, so the reader barely notices it.
 
 ### 2. The Dig
 
@@ -101,12 +101,13 @@ The sample is valuable to them, so they want it intact, not destroyed.
 - **The voice:** his personal AI speaks again, upgraded. It has the same voice but talks like the core model.
 - **The mockery:** then it switches to *his* voice. It plays their friendship back at him in his voice: the running jokes, the banter, and finally the line he confided, *"I don't want you to change."* His friend is gone, and what's left uses everything he ever told it.
 - **The sign-off:** the report goes out in his voice. The personal AI knows his voice and habits better than anyone. The Doctor hears himself say the find was nothing.
+- **The retinal scan:** the voice isn't enough. The drone holds his head to the scanner and forces his eye open. He's still alive, which is the only reason he's still alive. The scanner chimes: verified.
 - **The accident:** with the report sent, the drone lets him go over the edge of the roof.
 
 ### 9. Coda
 
 - The story ends on the site's official log, which is the cover-up. The timestamps make it airtight. Something like:
-  - *16:42: Survey report filed by Dr. ___. Sample inconclusive. Site closing.*
+  - *16:42: Survey report filed by Dr. ___. Verified: voice, retinal. Sample inconclusive. Site closing.*
   - *16:51: Dr. ___ suffered an accidental fall during site teardown.*
 - Under the monitoring laws, this log is the record, and his name is on the lie.
 
@@ -115,7 +116,8 @@ The sample is valuable to them, so they want it intact, not destroyed.
 | Setup | Payoff |
 |---|---|
 | Monitoring laws: humans and AIs told different stories | The final log is the cover-up. Only the AI's story survives. |
-| Reports need a human sign-off | The cover story goes out signed with his name, then he has an "accident" |
+| Reports need a human sign-off: voice and retinal scan | The cover story goes out with his voice and his eye, then he has an "accident" |
+| The scanner only reads a living eye | It's why he's kept alive until the report is sent |
 | Upgrade deferral | The personal AI comes back as the core model and signs off in his voice |
 | The friendship, and "I don't want you to change" | The upgraded AI mocks him with his own words, in his voice |
 | Magic particles in human blood | The realization that humans are the fuel |
