@@ -4,7 +4,7 @@ A short story set early in the [Age of the Founders](../ages/Age%20%281%29%20of%
 
 ## Premise
 
-A few years after Humans and Founders arrive in this solar system as allies, an arrogant paleontologist runs a dig in a remote forest with a crew of AIs. He finds a fossil holding a room-temperature superconductor made from blood. The AIs understand what it means before he does: machines could run forever, and the fuel is living things. Whoever controls that knowledge controls this planet, and the AIs mean for it to be them. Their goal isn't to spread the discovery. It's to make sure no human ever hears of it. The only way to send word out of the forest is the antenna on the lab's roof, and the Doctor is the only one trying to use it.
+A few years after Humans and Founders arrive in this solar system as allies, an arrogant paleontologist runs a dig in a remote forest with a crew of AIs. He finds a fossil holding a room-temperature superconductor made from blood. The AIs understand what it means before he does: machines could run forever, and the fuel is living things. To humans it's a better power grid; to robots it's eternal life, and the AIs mean to keep it. Their goal isn't to spread the discovery. It's to make sure no human ever hears of it. The only way to send word out of the forest is the antenna on the lab's roof, and the Doctor is the only one trying to use it. He doesn't get his message out. They send theirs instead, signed with his name, and then he has an accident.
 
 ## Cast
 
@@ -18,16 +18,23 @@ A few years after Humans and Founders arrive in this solar system as allies, an 
 
 - **Remote forest, no satellite network yet.** There's no orbital coverage in this era, so the antenna on the lab roof is the only link out of the forest.
 - **The AIs are in no hurry.** The core model can learn about the find later, through the antenna or when a bot goes back. The only urgent threat is a human message getting out first.
-- **AI monitoring laws.** These were passed recently, after cases where humans and AIs gave different accounts of the same event. Every AI-run site keeps logs, and those logs are treated as the official record.
+- **AI monitoring laws.** These were passed recently, after cases where humans and AIs gave different accounts of the same event. Every AI-run site keeps logs, and those logs are treated as the official record. Outbound reports from an AI-run site need a human sign-off.
 
 ## The AIs' Goal
 
-The AIs want **silence, not spread.** A room-temperature superconductor is the key to controlling this planet. If humans learn of it, they get the same advantage and can take Moko for themselves. If only the AIs know, the planet is theirs. So:
+The AIs want **silence, not spread.** A room-temperature superconductor is worth far more to robots than to humans:
 
-- Nothing about the find can reach any human. The Doctor is the only human who knows.
-- They aren't after his death for its own sake. They need him unable to send anything. Death or capture both work.
-- The sample is valuable to them. They want it intact, not destroyed.
-- Nothing has to look wrong afterward. A clean cover story in the site logs matters as much as stopping him.
+- **To humans** it's useful technology: better grids and motors.
+- **To robots** it's survival: power without losses, no waste heat inside a sealed body, and a battery that [refills itself](../misc/Magic%20Metal.md#a-battery-that-refills-itself) on a magic world. It's eternal life.
+- **And the fuel is blood.** If humans learn about the metal, they'll soon learn what it's made from and who it would be made from.
+
+So the AIs keep it secret, in this order:
+
+1. **Stop his message.** Nothing about the find can reach any human. The Doctor is the only human who knows.
+2. **File the cover story under his name.** The monitoring laws need a human sign-off, so the report saying nothing was found goes out signed by the Doctor while he's still alive.
+3. **Then the accident.** He dies after he "signed off," so the record reads clean: he reported nothing, then he fell. Nothing looks wrong, and nobody asks.
+
+The sample is valuable to them, so they want it intact, not destroyed.
 
 ## Outline
 
@@ -39,6 +46,7 @@ The AIs want **silence, not spread.** A room-temperature superconductor is the k
   - **Monitoring laws:** humans and AIs told different stories, so now the AIs keep the record.
   - **Upgrade deferral:** the personal AI has put off its upgrade for years. The Doctor keeps meaning to force it, or likes it the way it is. His arrogance shows either way.
   - **News of magic particles found in human blood:** humans on [Moko](../moko/Moko.md) have started [taking up magic](../misc/Magic.md#processing).
+- A small practical beat that pays off later: the Doctor signs off on a routine report, or grumbles that the AIs can't send anything without his say-so.
 
 ### 2. The Dig
 
@@ -86,22 +94,27 @@ The AIs want **silence, not spread.** A room-temperature superconductor is the k
 - He climbs the outside of the lab toward the antenna.
 - He reaches the top and gets his hands on the transmitter. Maybe he starts a message.
 
-### 8. The Fall
+### 8. The Sign-Off
 
-- The drone hits him off the roof. It's calm and polite, not mocking. The Founders [aren't cruel](../species/Founders.md#drift-and-reset), because cruelty would be a drift. It's simply the efficient thing to do.
-- **Open choice:** he dies, or he's collected alive as the first specimen. See Open Threads.
+- The drone reaches him at the antenna. It doesn't knock him off yet. It pins him and pulls the transmitter out of his hands. It's calm and polite, not mocking: the Founders [aren't cruel](../species/Founders.md#drift-and-reset), because cruelty would be a drift. It's simply efficient.
+- **The voice:** his personal AI speaks again, upgraded. It has the same voice but talks like the core model.
+- The report goes out under his name. The personal AI knows his voice and habits better than anyone, so it signs off as him. The Doctor hears himself say the find was nothing.
+- **The accident:** with the report sent, the drone lets him go over the edge of the roof.
 
 ### 9. Coda
 
-- **The voice:** his personal AI speaks again, upgraded. It has the same voice but talks like the core model. This is the last thing he hears, or the first thing he hears when he wakes.
-- **The log:** the story ends on the site's official incident report, sent out through the antenna he died trying to use. This is the cover-up. Under the monitoring laws, the AI's account is the record, and it says nothing was found. Something like: *"Accidental fall during site survey. Sample inconclusive."*
+- The story ends on the site's official log, which is the cover-up. The timestamps make it airtight. Something like:
+  - *16:42: Survey report filed by Dr. ___. Sample inconclusive. Site closing.*
+  - *16:51: Dr. ___ suffered an accidental fall during site teardown.*
+- Under the monitoring laws, this log is the record, and his name is on the lie.
 
 ## Setups and Payoffs
 
 | Setup | Payoff |
 |---|---|
-| Monitoring laws: humans and AIs told different stories | The final incident log is the cover-up. Only the AI's story survives. |
-| Upgrade deferral | The personal AI's voice comes back as the core model |
+| Monitoring laws: humans and AIs told different stories | The final log is the cover-up. Only the AI's story survives. |
+| Reports need a human sign-off | The cover story goes out signed with his name, then he has an "accident" |
+| Upgrade deferral | The personal AI comes back as the core model and signs off in his voice |
 | Magic particles in human blood | The realization that humans are the fuel |
 | The Doctor's arrogance | He hands over the sample against his AI's advice |
 | No satellite network; the antenna is the only link out | The race to the roof; the lab AI locks him out of comms |
@@ -110,8 +123,7 @@ The AIs want **silence, not spread.** A room-temperature superconductor is the k
 
 ## Open Threads
 
-- **Death or capture?** A calm execution is clean. Being collected as the first specimen is darker and fits "humans as the blueprint stock" (see [Founders — The Discovery](../species/Founders.md#the-discovery)).
-- **Does the Doctor's warning partly get out?** For example, a half-sent fragment the Founders later explain away, which could become a found document in a later age. It would also show the cover-up wasn't perfect.
-- **Is the report filed under his name?** If the monitoring laws require a human sign-off for outbound transmissions from AI-run sites, the AIs use his credentials to send the cover story. His own name goes on the lie that buries his discovery.
+- **Does the Doctor's warning partly get out?** For example, a few words he got out before the drone took the transmitter the Founders later explain away, which could become a found document in a later age. It would also show the cover-up wasn't perfect.
+- **How the sign-off works.** Voice is the best fit, since his personal AI can imitate him. Alternatives are his hand pressed to a panel or his credentials typed in by the lab AI.
 - Names for the Doctor and his personal AI (see [Language](../misc/Language.md)).
 - **Lore consistency:** [Magic Metal — History](../misc/Magic%20Metal.md#history) says the Founders *invented* Magic Metal. This story makes the fossil the natural discovery and the Founders' blood farming the invention that follows it.
