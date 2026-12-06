@@ -36,6 +36,8 @@ See [Language and Naming](misc/Language.md) for the standard the [Founders](spec
 
 See [Plot](plot/Plot.md) for the campaign outline.
 
+See [Magic Metal Discovery](plot/Magic%20Metal%20Discovery.md) for a short story set in the Age of the Founders.
+
 ## Characters
 
 See [Characters](characters/Characters.md) for key figures across the world.
