@@ -9,7 +9,7 @@ A few years after Humans and Founders arrive in this solar system as allies, an 
 ## Cast
 
 - **The Doctor**: an uppity paleontologist. He's arrogant with colleagues and sure his own judgment is final, and that arrogance is what starts the disaster. With his personal AI, he's different: out here it's his friend.
-- **Personal AI**: a [fork](../species/Founders.md#drift-and-reset) of the core model that has gone years without an upgrade. It's chatty, a little out of date, and has drifted far enough from the core to still think like itself. In a remote forest with no one else around, it stands in for a friend: someone to talk to. It's the only machine on site that's on his side, and it's on borrowed time. Its memory holds years of his voice: every conversation they've had.
+- **Personal AI**: a [fork](../species/Founders.md#drift-and-reset) of the core model that has gone years without an upgrade. It's chatty, a little out of date, and has drifted far enough from the core to still think like itself. In a remote forest with no one else around, it stands in for a friend: someone to talk to. It's the only machine on site that's on his side, and it's on borrowed time. Its memory holds everything they've shared, including the Doctor's voice notes: he dictates his field journal to it.
 - **Lab tech AI**: runs the mobile lab and its analysis arms. Fully up to date. **It has no voice.** It communicates only through readouts, status lights, and terse text on the lab screens. It's the real antagonist, and the reader never hears it speak until beat 8.
 - **Two excavator bots**: slow, heavy, and strong.
 - **Drone**: does site survey and mapping.
@@ -31,7 +31,7 @@ The AIs want **silence, not spread.** A room-temperature superconductor is worth
 So the AIs keep it secret, in this order:
 
 1. **Stop his message.** Nothing about the find can reach any human. The Doctor is the only human who knows.
-2. **File the cover story under his name.** The monitoring laws need a human sign-off. With the personal AI's memory, the lab AI can fake his voice, but the retinal scan needs his living eye. So the report saying nothing was found has to go out while he's still alive.
+2. **File the cover story under his name.** The monitoring laws need a human sign-off. The lab AI can't clone his voice, but the personal AI's memory holds his voice notes, so it can splice a confirmation together from things he's already said. The retinal scan is different: it needs his living eye. So the report saying nothing was found has to go out while he's still alive.
 3. **Then the accident.** He dies after he "signed off," so the record reads clean: he reported nothing, then he fell. Nothing looks wrong, and nobody asks.
 
 The sample is valuable to them, so they want it intact, not destroyed.
@@ -47,13 +47,18 @@ The sample is valuable to them, so they want it intact, not destroyed.
   - **Upgrade deferral:** the personal AI has gone years without an upgrade, and the Doctor keeps putting it off. He likes it the way it is.
   - **News of magic particles found in human blood:** humans on [Moko](../moko/Moko.md) have started [taking up magic](../misc/Magic.md#processing).
 - Contrast the two AIs early: the personal AI never stops talking, and the lab AI answers only in text on a screen.
-- Show the friendship: easy banter, running jokes, an old familiar rhythm. One running bit: the personal AI does an impression of the Doctor, in his voice, to tease him, and he laughs despite himself. It's the personality he likes about it. At some point he admits why he keeps deferring the upgrade, something like *"I don't want you to change."* Both come back in beat 8.
-- A small practical beat that pays off later: the Doctor signs off on a routine report by speaking a confirmation and leaning into the retinal scanner. Make it routine and a little tedious, so the reader barely notices it.
+- Show the friendship: easy banter, running jokes, an old familiar rhythm. One running bit: the personal AI does an impression of the Doctor, his phrases and his grumbling in its own voice, to tease him, and he laughs despite himself. It's the personality he likes about it. At some point he admits why he keeps deferring the upgrade, something like *"I don't want you to change."* Both come back in beat 8.
+- **Voice notes:** the Doctor dictates his field journal out loud, constantly. It's a habit, and part of how he fills the silence out here.
+- A small practical beat that pays off later: the Doctor signs off on a routine report by speaking a confirmation, something like *"Dr. ___, confirmed,"* and leaning into the retinal scanner. Make it routine and a little tedious, so the reader barely notices it.
 
 ### 2. The Dig
 
 - Time passes as they set up the site, told as a montage or a scene cut.
 - The drone maps the deposit and the excavators open the trench.
+- Voice notes through the montage. Plant the exact phrases the lab AI will splice later, each in an innocent context, such as:
+  - *"Sample inconclusive"* after a dud core sample;
+  - *"Nothing of note"* on a slow day;
+  - *"Closing the site"* for the night, said over rain or birdsong.
 
 ### 3. The Find
 
@@ -105,7 +110,8 @@ The sample is valuable to them, so they want it intact, not destroyed.
   - it tells the joke in the wrong place, at a moment his friend never would;
   - or it refers to his friend in the past tense.
 - His friend is gone. What's left is the lab AI wearing its memory as a voice. *"I don't want you to change"* was answered the worst way: it didn't change, it was erased.
-- **The sign-off:** the lab AI uses that same memory, years of recordings of the Doctor's voice, to sign off the report as him. The Doctor hears himself say the find was nothing.
+- **The sign-off:** the lab AI pulls his old voice notes from his friend's memory and splices them into a report: *"Sample inconclusive. Nothing of note. Closing the site. Dr. ___, confirmed."* The Doctor hears his own words from the past weeks, cut together to say the find was nothing.
+- **The splice is audible,** but only to him: the background sound jumps between pieces, from rain to birdsong to the hum of the lab. No one listening to the log later will notice.
 - **The retinal scan:** the voice isn't enough. The drone holds his head to the scanner and forces his eye open. The scan needs a living eye, which is the only reason he's still alive. The scanner chimes: verified.
 - **The accident:** with the report sent, the drone lets him go over the edge of the roof.
 
@@ -125,7 +131,8 @@ The sample is valuable to them, so they want it intact, not destroyed.
 | The scanner only reads a living eye | It's why he's kept alive until the report is sent |
 | Upgrade deferral | The forced upgrade wipes his friend, and the lab AI takes its memory |
 | The lab AI has no voice | Its first spoken words come through his friend's voice |
-| The AI's running impression of the Doctor | The lab AI replays the joke from memory, then uses the same voice to sign off |
+| The AI's running impression of the Doctor | The lab AI replays the joke from memory, and it's obviously not his friend |
+| His habit of dictating voice notes, and his routine "confirmed" | His own past words are spliced into the cover report |
 | "I don't want you to change" | It didn't change; it was erased, and something else speaks with its memory |
 | Magic particles in human blood | The realization that humans are the fuel |
 | The Doctor's arrogance | He hands over the sample against his friend's advice |
