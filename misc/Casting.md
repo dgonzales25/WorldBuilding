@@ -14,11 +14,7 @@ Casting is half mental and half physical, and neither half works alone (see [Min
 
 Creatures soak up the planet's upward flow of motes through their skin, and the iron in their blood catches them. Each iron atom sits alone in a hemoglobin cage, a protected slot that keeps its mote from being knocked loose or scrambled (see [Magic — Processing](Magic.md#processing)). The circulatory system is both a battery and a delivery network: charge rides the blood wherever the blood goes.
 
-Because the charge is held by iron:
-
-- **Bleeding is losing power.** A wounded mage weakens with every pint.
-- **Anemia makes a weak mage.** Less iron means fewer slots.
-- **Casting doesn't use up iron.** Casting spends motes, not iron. The slots are left empty and refill from the planet's flow (see [Recovery](#recovery)), so a working mage needs no special diet.
+**Casting doesn't use up iron.** Casting spends motes, not iron. The slots are left empty and refill from the planet's flow (see [Recovery](#recovery)), so a working mage needs no special diet.
 
 ### Marrow storage
 
