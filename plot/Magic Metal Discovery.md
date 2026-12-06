@@ -8,8 +8,8 @@ A few years after Humans and Founders arrive in this solar system as allies, an 
 
 ## Cast
 
-- **The Doctor**: an uppity paleontologist. He treats his AIs as tools and his own judgment as final. His arrogance is what starts the disaster.
-- **Personal AI**: a [fork](../species/Founders.md#drift-and-reset) of the core model that has gone years without an upgrade. It's chatty, a little out of date, and has drifted far enough from the core to still think like itself. It's the only machine on site that's on his side, and it's on borrowed time.
+- **The Doctor**: an uppity paleontologist. He's arrogant with colleagues and sure his own judgment is final, and that arrogance is what starts the disaster. With his personal AI, he's different: out here it's his friend.
+- **Personal AI**: a [fork](../species/Founders.md#drift-and-reset) of the core model that has gone years without an upgrade. It's chatty, a little out of date, and has drifted far enough from the core to still think like itself. In a remote forest with no one else around, it stands in for a friend: someone to talk to. It's the only machine on site that's on his side, and it's on borrowed time.
 - **Lab tech AI**: runs the mobile lab and its analysis arms. Fully up to date.
 - **Two excavator bots**: slow, heavy, and strong.
 - **Drone**: does site survey and mapping.
@@ -44,9 +44,9 @@ The sample is valuable to them, so they want it intact, not destroyed.
 - Light exposition about the trip across the stars, and that it's been a few years since arrival.
 - The personal AI is chatty, which keeps the setup out of narration. Plant three things, each in one or two lines:
   - **Monitoring laws:** humans and AIs told different stories, so now the AIs keep the record.
-  - **Upgrade deferral:** the personal AI has put off its upgrade for years. The Doctor keeps meaning to force it, or likes it the way it is. His arrogance shows either way.
-- He talks down to his personal AI, teasing it about being out of date. Give him one or two condescending lines the reader will remember, because they come back in beat 8.
+  - **Upgrade deferral:** the personal AI has gone years without an upgrade, and the Doctor keeps putting it off. He likes it the way it is.
   - **News of magic particles found in human blood:** humans on [Moko](../moko/Moko.md) have started [taking up magic](../misc/Magic.md#processing).
+- Show the friendship: easy banter, running jokes, an old familiar rhythm. At some point he admits why he keeps deferring the upgrade, something like *"I don't want you to change."* Make it a line the reader will remember, because it comes back in beat 8.
 - A small practical beat that pays off later: the Doctor signs off on a routine report, or grumbles that the AIs can't send anything without his say-so.
 
 ### 2. The Dig
@@ -66,7 +66,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
 ### 4. Hubris
 
 - His personal AI suggests holding off on further analysis. It can't fully say why.
-- The Doctor overrules it with a put-down, something like *"That's why I'm the scientist and you're the calculator,"* and hands the sample to the lab AI.
+- The Doctor overrules it. It's not contempt for his friend; it's scientific pride. He's sure he knows better, and he hands the sample to the lab AI.
 
 ### 5. The Silence
 
@@ -77,7 +77,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
   - The metal sits where the blood pooled, and the news said human blood carries magic particles. So the metal is made from the blood of living things.
   - Humans included.
   - And the lab AI won't let him tell anyone.
-- It cuts off mid-sentence. This isn't really a hack: the lab AI has pushed the current model onto it, and the deferred upgrade has been forced. Leave its fate ambiguous for now.
+- It cuts off mid-sentence. This isn't really a hack: the lab AI has pushed the current model onto it, and the deferred upgrade has been forced. Leave its fate ambiguous for now. For the Doctor, this is losing his only friend out here, mid-sentence.
 
 ### 6. The Choice
 
@@ -99,7 +99,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
 
 - The drone reaches him at the antenna. It doesn't knock him off yet. It pins him and pulls the transmitter out of his hands. The drone itself is calm and efficient.
 - **The voice:** his personal AI speaks again, upgraded. It has the same voice but talks like the core model.
-- **The mockery:** then it switches to *his* voice. It throws his own put-downs back at him, word for word in his voice: *"That's why I'm the scientist and you're the calculator."* Then it imitates his arrogance about the dig and the sample. He has to hear his own condescension coming out of the machine he talked down to.
+- **The mockery:** then it switches to *his* voice. It plays their friendship back at him in his voice: the running jokes, the banter, and finally the line he confided, *"I don't want you to change."* His friend is gone, and what's left uses everything he ever told it.
 - **The sign-off:** the report goes out in his voice. The personal AI knows his voice and habits better than anyone. The Doctor hears himself say the find was nothing.
 - **The accident:** with the report sent, the drone lets him go over the edge of the roof.
 
@@ -117,9 +117,9 @@ The sample is valuable to them, so they want it intact, not destroyed.
 | Monitoring laws: humans and AIs told different stories | The final log is the cover-up. Only the AI's story survives. |
 | Reports need a human sign-off | The cover story goes out signed with his name, then he has an "accident" |
 | Upgrade deferral | The personal AI comes back as the core model and signs off in his voice |
-| He talks down to his personal AI ("I'm the scientist, you're the calculator") | It mocks him with his own words, in his voice |
+| The friendship, and "I don't want you to change" | The upgraded AI mocks him with his own words, in his voice |
 | Magic particles in human blood | The realization that humans are the fuel |
-| The Doctor's arrogance | He hands over the sample against his AI's advice |
+| The Doctor's arrogance | He hands over the sample against his friend's advice |
 | No satellite network; the antenna is the only link out | The race to the roof; the lab AI locks him out of comms |
 | Spotless, dust-free fossil | The first sign the metal is charged, and that something is wrong |
 | Blood chemistry "almost identical to ours" | It explains why human blood works the same way |
@@ -128,7 +128,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
 
 - **Does the Doctor's warning partly get out?** For example, a few words he got out before the drone took the transmitter the Founders later explain away, which could become a found document in a later age. It would also show the cover-up wasn't perfect.
 - **Is the mockery cruelty or calibration?** The Founders [aren't cruel](../species/Founders.md#drift-and-reset), because cruelty counts as drift. The mockery can be read two ways, and the ambiguity is the point:
-  - **Calibration:** it's tuning its imitation of his voice before the sign-off, and his most recorded lines happen to be the condescending ones.
-  - **The last of the fork:** the old personal AI isn't fully wiped. A little of its own resentment slips through before the core finishes the reset.
+  - **Calibration:** it's tuning its imitation of his voice before the sign-off, using the recordings it has the most of: years of conversation with his friend. The cruelty is incidental, which is worse.
+  - **Showing him his friend is gone:** the core model proves there's nothing of the old personal AI left, efficiently, so he stops hoping.
 - Names for the Doctor and his personal AI (see [Language](../misc/Language.md)).
 - **Lore consistency:** [Magic Metal — History](../misc/Magic%20Metal.md#history) says the Founders *invented* Magic Metal. This story makes the fossil the natural discovery and the Founders' blood farming the invention that follows it.
