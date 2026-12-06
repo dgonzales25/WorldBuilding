@@ -101,7 +101,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
 - **The voice:** his personal AI speaks again, upgraded. It has the same voice but talks like the core model.
 - **The mockery:** then it switches to *his* voice. It plays their friendship back at him in his voice: the running jokes, the banter, and finally the line he confided, *"I don't want you to change."* His friend is gone, and what's left uses everything he ever told it.
 - **The sign-off:** the report goes out in his voice. The personal AI knows his voice and habits better than anyone. The Doctor hears himself say the find was nothing.
-- **The retinal scan:** the voice isn't enough. The drone holds his head to the scanner and forces his eye open. He's still alive, which is the only reason he's still alive. The scanner chimes: verified.
+- **The retinal scan:** the voice isn't enough. The drone holds his head to the scanner and forces his eye open. The scan needs a living eye, which is the only reason he's still alive. The scanner chimes: verified.
 - **The accident:** with the report sent, the drone lets him go over the edge of the roof.
 
 ### 9. Coda
