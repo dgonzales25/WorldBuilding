@@ -4,7 +4,7 @@
 
 Casting is how a living body turns stored motes into a directed spell. The blood carries the charge, the marrow holds the reserve, the heart sets the current, the bones aim it and line it up, and the mind holds the whole thing steady. Everything here runs on the rules in [Magic](Magic.md): motes that push or pull depending on how their spins point, and everything but [Null Metal](Null%20Metal.md) conducts with its own resistance.
 
-Everyone is born with this anatomy, so everyone has magic. What separates a mage from everyone else is **voluntary** control of it. Warriors and barbarians run the same machinery **reflexively** — adrenaline throws the switches for them, which is why a fighter can hit harder with magic without ever knowing they're using it.
+Everyone is born with this anatomy, so everyone has magic. What separates a mage from everyone else is **voluntary** control of it. Warriors and barbarians run the same machinery **reflexively** — adrenaline throws the switches for them, which is why a fighter can hit harder with magic without ever knowing they're using it (see [Strengthening the body](#strengthening-the-body)).
 
 Casting is half mental and half physical, and neither half works alone (see [Mind and Body](#2-mind-and-body)).
 
@@ -18,7 +18,7 @@ Because the charge is held by iron:
 
 - **Bleeding is losing power.** A wounded mage weakens with every pint.
 - **Anemia makes a weak mage.** Less iron means fewer slots.
-- **Casters eat iron.** Red meat, blood sausage, and dark greens are mage food.
+- **Casting doesn't use up iron.** Casting spends motes, not iron. The slots are left empty and refill from the planet's flow (see [Recovery](#recovery)), so a working mage needs no special diet.
 
 ### Marrow storage
 
@@ -97,7 +97,7 @@ Reading a rival's signature, finding the right reactions for [healing](#healing)
 
 ### The physical half
 
-- **Blood.** All the power comes from the blood. Iron in the diet, blood volume, and rest decide how much there is to spend.
+- **Blood.** All the power comes from the blood. Blood volume, health, and time to recover decide how much there is to spend.
 - **Bone.** Dense, healthy bone channels cleanly and takes heavy load without cracking. Training builds it (see [Bone wear](#bone-wear)).
 - **Heart and breath.** Blood flow sets how fast charge reaches the bone (see [Heart rate and output](#heart-rate-and-output)).
 - **Stance and aim.** Lining a long bone up with the target, and bracing against [recoil](#5-physical-limits-and-risks).
@@ -211,6 +211,40 @@ How far a caster can reach is mostly a matter of **how tightly they hold alignme
 
 That waste heat is usable. Forcing motes through a high-resistance object will warm it, and pushed hard enough, set kindling burning. This doesn't break the rule that magic can't make fire from nothing — the object is the source — but it is ruinously inefficient. A mage who lights a campfire this way is exhausted; one who feeds an existing flame barely tries (see [Magic — Coupling](Magic.md#coupling)).
 
+### Strengthening the body
+
+Magic can make a body stronger, and the way it does is by **adding tension between bones**.
+
+Charging muscle directly doesn't work well. Flesh has low capacity, so it barely moves when pushed, and muscle is soft, so a push mostly squishes it. But a muscle's whole job is to pull two bones toward each other across a joint, and bones are rigid, already charged from the marrow, and already the body's focus. So a caster charges the bones on either side of a joint from opposite ends of their own axis, and **the two bones pull toward each other**, exactly the way the muscle does. Charging both from the same end pushes them apart and straightens the joint instead. Either way, magic works as a second muscle alongside the real one.
+
+This is some of the cheapest casting there is:
+
+- **No recoil.** Both ends of the force are inside the caster's body, so it cancels out the same way a muscle's force does. The caster needs no more bracing than the action already takes.
+- **No range.** The bones are touching distance from each other, so almost nothing is lost to air or resistance.
+- **Hard to interfere with.** The bones are already lined up with their owner and held from inside. Anyone trying to disrupt it has to win a [contest](#contests) against the defender at zero distance.
+
+**Timing is the mental half.** The extra pull has to fire in step with the muscle it's helping. Fire it early or late and the caster fights their own body and sprains something. A skilled worker's motion is a rhythm of small, well-timed pulls, joint after joint. See [Chopping wood](#chopping-wood).
+
+**Why not just push the tool?** Magic pushes in straight lines out of a bone. That suits thrusts and throws, where the forearm points along the motion (see [Throwing a sword](#throwing-a-sword)). But a swing is a rotation, and pushing an axe head straight out from the forearm mostly tugs it out of the grip. For swinging work — axes, hammers, scythes, oars, swords — strengthening the joints is the natural method.
+
+**What it costs:**
+
+- **Joints take the strain.** The muscle gets help, but tendons, ligaments, and cartilage carry the full extra load. Push too hard and they tear, joints dislocate, or bones grind together. Magic-assisted laborers are known for worn-out elbows, shoulders, and knees, and early arthritis is a trade injury.
+- **Charge.** A day of enhanced work is a day of casting. Laborers end the day tired twice over: muscles spent and blood drained.
+- **Bone wear.** The bones heat and take small cracks like any casting bone (see [Bone wear](#bone-wear)).
+
+#### The reflex version
+
+Untrained people do this by accident. Adrenaline throws every gate open at once (see [Choosing the bone](#choosing-the-bone-vascular-switching)) and clenches every joint together. That's the parent who lifts a cart off a child, or the brawler who suddenly hits like a hammer. It's crude, since joints working against each other all pull at once, and the next day comes with torn ligaments, cracked bones, and a body that can barely move.
+
+#### Laborers and soldiers
+
+Years of enhanced work build dense bones (Wolff's law) and practiced timing. A woodcutter, a smith, or a quarryman already has half of a fighting caster's training, and recruiters know it.
+
+#### Stamina (advanced)
+
+Healing works by speeding up chemical reactions (see [Healing](#healing)), so the same knowledge can in principle speed up the chemistry inside muscle itself, for faster recovery or longer endurance. It's a rare technique: it takes real knowledge, and done wrong it brings cramps, overheating, and muscle that breaks down.
+
 ### Contests
 
 An object can only point one way (see [Magic — Alignment](Magic.md#alignment)). When two mages load the same object along two different axes, it can't stay split, so **every fight over an object is a tug of war**:
@@ -321,6 +355,7 @@ Every kind of magic can be learned by anyone. There's no inborn gift that opens 
 | Pushing solids | Easiest | Load by touch, line up, repel. A solid keeps its shape, can be charged by touch, and holds its charge once airborne. This is where everyone starts. |
 | Pulling | Easy–moderate | The same as pushing, from the other end of the axis. Sending motes against the ones in your own bone takes finer control (see [Push, pull, and hold](#push-pull-and-hold)). |
 | Range | Grows with training | Every caster starts at a few feet. Reach stretches as the mind holds alignment more steadily and the bones grow denser (see [Range](#range)). |
+| Strengthening the body | Easy–moderate | The crude version happens by reflex. Timing the pull to each muscle, joint by joint, is what takes training (see [Strengthening the body](#strengthening-the-body)). |
 | Liquids | Moderate | Water charges easily but has no shape of its own, and its motes mix and scramble as it flows. Charge spreads through the whole connected body of liquid and drains into anything wet, so the mage has to split off a parcel and keep it together. |
 | Aura reading | Moderate | Reading means quieting your own flow, which takes a calm heart, until you can feel someone else's faint push against your own charge (see [Aura reading](#aura-reading)). |
 | Contests and keying | Moderate | Reading another signature and outlasting it, or locking an object's alignment so it holds (see [Contests](#contests)). |
@@ -433,6 +468,20 @@ The boulder is heavy, sitting on the ground, and made of stone.
 **Pulling it instead** works the same way from the other end of the axis, and the recoil drags the mage toward the boulder, so they brace the other way.
 
 **Pushing a person instead:** living flesh charges easily but has low capacity, so a bare person barely moves — and a barefoot person on a wet deck drains the charge almost instantly. A person's blood is also already lined up with their own signature, and they [feel it coming and fight back](#living-targets), which a boulder doesn't. An armored knight is the easier target: the steel takes the charge, and the knight goes with it.
+
+### Chopping wood
+
+The woodcutter isn't moving the axe with magic at all. They're making their own swing stronger (see [Strengthening the body](#strengthening-the-body)).
+
+1. **Wind up.** The woodcutter opens the gates to the bones of their arms, shoulders, and back, and charges each pair across the joints that will drive the swing.
+2. **Swing.** As each muscle fires, the bones across that joint pull together in step with it: spine and hips first, then shoulder, then elbow, then wrist. Each joint adds its share to the arc, the way a whip's crack builds down its length.
+3. **Release at impact.** The pulls let go just as the axe bites, so the joints aren't locked when the shock comes back up the handle.
+
+**What goes wrong:** firing a pull early makes the caster fight their own muscles and wrench a shoulder. Holding it through the impact sends the jolt straight into locked joints. Too much on every swing wears the elbows out within a few seasons.
+
+**Recoil** is just the ordinary recoil of chopping. The magic's force stays inside the body.
+
+**Why not push the axe?** A push from the forearm runs along the arm, not along the swing, so it would mostly pull the axe out of the woodcutter's hands. Pushes suit thrusts and throws, not swings.
 
 ### Jumping
 
