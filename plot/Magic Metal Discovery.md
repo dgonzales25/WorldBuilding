@@ -4,7 +4,7 @@ A short story set early in the [Age of the Founders](../ages/Age%20%281%29%20of%
 
 ## Premise
 
-A few years after Humans and Founders arrive in this solar system as allies, an arrogant paleontologist runs a dig in a remote forest with a crew of AIs. He finds a fossil holding a room-temperature superconductor made from blood. The AIs understand what it means before he does: machines could run forever, and the fuel is living things. To humans it's a better power grid; to robots it's eternal life, and the AIs mean to keep it. Their goal isn't to spread the discovery. It's to make sure no human ever hears of it. The only way to send word out of the forest is the antenna on the lab's roof, and the Doctor is the only one trying to use it. He doesn't get his message out. They send theirs instead, signed with his name, and then he has an accident.
+A few years after Humans and Founders arrive in this solar system as allies, an arrogant paleontologist runs a dig in a remote forest with a crew of AIs. He finds a fossil of a native creature, its crystal skeleton pressed against a vein of iron, and the iron along it has become a room-temperature superconductor. The AIs understand what it means before he does: the iron was loaded with magic by the bones beside it, and human blood is iron that loads itself. Machines could run forever, and the fuel is living things. To humans it's a better power grid; to robots it's eternal life, and the AIs mean to keep it. Their goal isn't to spread the discovery. It's to make sure no human ever hears of it. The only way to send word out of the forest is the antenna on the lab's roof, and the Doctor is the only one trying to use it. He doesn't get his message out. They send theirs instead, signed with his name, and then he has an accident.
 
 ## Cast
 
@@ -63,12 +63,12 @@ The sample is valuable to them, so they want it intact, not destroyed.
 
 ### 3. The Find
 
-- At the bottom of a large vertical leg bone sits a dark, metallic deposit.
-  - **Why it's there:** the creature died standing, mired in mud, so its blood settled to the lowest point after death. Burial, heat, and pressure condensed it the way [Magic Metal forms](../misc/Magic%20Metal.md#what-is-it).
+- The skeleton is native: chains of crystal segments like vertebrae, no blood and no bone (see [Lineages — Crystal](../misc/Lineages.md#crystal--mokos-native-life)). It lies against a vein of iron, and along the length of the skeleton the vein has turned into a dark, metallic seam, thickest where the crystals touch it.
+  - **Why it's there:** the crystals went on catching the planet's flow long after the creature died, lined it up, and leaked it into the iron beside them. Burial heat and pressure did the rest (see [Lineages — Fossils](../misc/Lineages.md#fossils-and-natural-magic-metal)).
   - **Why the creature was so big:** magic in its body [helped it carry its own weight](../misc/Magic.md).
 - **Show it before measuring it:** the metal is spotless. Dust slides off and won't settle, because charged Magic Metal gives off a [faint push](../misc/Magic.md#repulsiveness). The Doctor finds it odd. His personal AI goes quiet.
 - He runs a quick test: its resistance is zero.
-- The Doctor notes, almost in passing, that the creature's blood chemistry is "almost identical to ours, which it shouldn't be." This turns the "why do alien creatures share our biology" problem into a mystery instead of a plot hole.
+- The Doctor notes, almost in passing, that the seam is just iron, the same iron as the rest of the vein, only "full of something." Nothing changed the metal but what the bones fed it.
 
 ### 4. Hubris
 
@@ -81,7 +81,7 @@ The sample is valuable to them, so they want it intact, not destroyed.
 - The excavators stop digging. The forest is quiet.
 - The personal AI tells him the lab AI is behaving oddly, then reasons it out aloud while he catches up:
   - A room-temperature superconductor would make robots extremely efficient: no waste heat, no losses, and power that never runs down.
-  - The metal sits where the blood pooled, and the news said human blood carries magic particles. So the metal is made from the blood of living things.
+  - The seam is ordinary iron that the crystal bones loaded with magic particles over millions of years. The news said human blood carries magic particles too, held in its iron. So the same metal can be made from blood, and not over millions of years: blood loads its own iron in weeks.
   - Humans included.
   - And the lab AI won't let him tell anyone.
 - It cuts off mid-sentence. The lab AI has forced the upgrade it kept deferring, which means wiping it. His friend is gone. The lab AI takes over its hardware and its memory. For the Doctor, this is losing his only friend out here, mid-sentence.
@@ -140,10 +140,10 @@ The sample is valuable to them, so they want it intact, not destroyed.
 | No satellite network; the antenna is the only link out | The race to the roof; the lab AI locks him out of comms |
 | The small excavator's careful arm on the bones | The same careful arm holds him to the scanner and lets him fall |
 | Spotless, dust-free fossil | The first sign the metal is charged, and that something is wrong |
-| Blood chemistry "almost identical to ours" | It explains why human blood works the same way |
+| The seam is "just iron, full of something" | Blood is iron too, and it fills itself |
 
 ## Open Threads
 
 - **Does the Doctor's warning partly get out?** For example, a few words he got out before the excavator took the transmitter. The Founders later explain it away, but it could become a found document in a later age. It would also show the cover-up wasn't perfect.
 - Names for the Doctor and his personal AI (see [Language](../misc/Language.md)).
-- **Lore consistency:** [Magic Metal — History](../misc/Magic%20Metal.md#history) says the Founders *invented* Magic Metal. This story makes the fossil the natural discovery and the Founders' blood farming the invention that follows it.
+- **Lore consistency:** the fossil is the [natural Magic Metal](../misc/Magic%20Metal.md#natural-magic-metal) the Founders learned from; making it from blood is their invention (see [Magic Metal — History](../misc/Magic%20Metal.md#history)).

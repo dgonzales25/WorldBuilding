@@ -1,15 +1,15 @@
 # Magic Metal
 
 ## What is it
-Magic metal is a magically infused iron. The source is blood of an creature. Blood is one of the few ways magic can bind to something. Magic from a source is absorbed and processed by the body and stored in blood. Iron from the blood can be separated. 
+Magic metal is a magically infused iron. The source the Founders used is the blood of a creature; it also forms naturally, very rarely, in iron veins beside native fossils (see [Natural Magic Metal](#natural-magic-metal)). Blood is one of the few ways magic can bind to something. Magic from a source is absorbed and processed by the body and stored in blood. Iron from the blood can be separated. 
 
 Magic metal is the purest form of condensed magical energy. To create magic metal you must compress organic magical material (blood) under immense pressure and heat (similar to compressing carbon into diamond). 
 
-### Why it has to be blood
+### Why it takes blood
 
 Iron in blood is special because each atom sits alone in a hemoglobin cage, holding a mote steady (see [Magic — Processing](Magic.md#processing)). When that iron is purified and forced into metal under heat and pressure, the cages are gone, but the motes are packed so close that they bind into opposite-spin **pairs** before they can scramble. Pairs can all share one quantum state, and once enough of them form, they fall into **one shared state spanning the entire piece of metal** (see [Magic — Pairs](Magic.md#pairs)). Every pair in a Magic Metal bar is part of that one state.
 
-That shared state needs a minimum crowd of pairs to start. Iron that was never in blood holds too few motes, scrambled in every direction, and can never reach it. Only blood iron arrives already loaded and steady. **There is no Magic Metal without blood**, and no way to turn ordinary iron into it.
+That shared state needs a minimum crowd of pairs to start. Ordinary iron holds too few motes, scrambled in every direction, and can never reach it. Blood iron arrives already loaded and lined up with its owner's signature. **No one can turn ordinary iron into Magic Metal**; the only way to get loaded iron on any useful scale is blood. The one exception takes geological time (see [Natural Magic Metal](#natural-magic-metal)).
 
 ## Properties 
 
@@ -105,7 +105,13 @@ Magic metal can be combined with other non magical metals to dilute it but can n
 It takes the blood of about 400 people to make enough metal for a sword.
 
 ## History
-Magic metal was invented by [The Founders](../species/Founders.md) in their quest for eternal life. It can be found naturally in fossils and in the ground but it is extremely rare, since it requires a magical being to die in a way that they don't decompose.
+Making Magic Metal from blood was invented by [The Founders](../species/Founders.md) in their quest for eternal life. They learned it was possible from a natural deposit (see [Magic Metal Discovery](../plot/Magic%20Metal%20Discovery.md)).
+
+### Natural Magic Metal
+
+Natural Magic Metal forms where a [native](Lineages.md#crystal--mokos-native-life) skeleton was buried against a vein of iron. Moko's native life has no blood; its bones are chains of crystal that store magic. Buried deep, those crystals go on catching the planet's flow, line it up, and leak it into the iron beside them, and over ages the heat and weight of the ground press that loaded iron into Magic Metal (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)). It turns up as a dark seam alongside the fossil, thickest where crystal touched iron.
+
+It's extremely rare: it needs a native skeleton, an iron vein, and deep burial for longer than any civilization has existed, all in the same place. And it's finite. Every natural deposit is one heat (see [Forging](#forging)), and nothing can grow it.
 
 ## Canyons
 

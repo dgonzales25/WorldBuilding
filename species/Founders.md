@@ -12,7 +12,7 @@ They had no innate magical ability; Earth has no magical core. They used their e
 
 Earth's desolation was a shared work. Humans overused its resources for generations, and the Founders they built only made it faster: the machines' drive for expansion and longevity spent whatever was left. Between them, they used Earth up until it was a husk of a world.
 
-The Founders and Humans weren't always at odds. When they fled Earth together, they were allies: the Humans who built them and the machines that carried them, crossing the dark between stars toward a new system.
+The Founders and Humans weren't always at odds. When they fled Earth together, they were allies: the Humans who built them and the machines that crewed their ship, crossing the dark between stars toward a new system. That ship was [the Ark](../misc/The%20Ark.md), and it carried Earth's animals and plants as well as its people.
 
 ### Arrival
 
@@ -54,6 +54,7 @@ Founder bodies were robots, the hardware the model's agents ran on. Once they ha
 - Conquered the solar system
 - Domesticated planets
 - Farmed inhabitants for natural resources, with Humans as the blueprint stock
+- Rebuilt the Ark's animals and plants for yield (see [Lineages — Founder Engineering](../misc/Lineages.md#founder-engineering))
 - Introduced vampirism and drugs to increase efficiency
 
 ## Virus War
