@@ -2,7 +2,7 @@
 
 ## Overview
 
-How a living thing holds magic depends on where its line came from. [Magic](Magic.md) and [Casting](Casting.md) describe one way of doing it, blood and bone, and that way belongs to the life that came from Earth on [the Ark](The%20Ark.md). **Every creature with blood descends from the Ark.** Moko's native life had billions of years in the planet's flow before the Ark arrived and never grew blood at all; it holds its magic in crystal. Earth's plants came on the same ship as the animals but never had blood either, and hold almost nothing unless someone changed them.
+How a living thing holds magic depends on where its line came from. [Magic](Magic.md) and [Casting](Casting.md) describe one way of doing it, blood and bone, and that way belongs to the life that came from Earth on [the Ark](The%20Ark.md). **Every creature with blood descends from the Ark.** Moko's native life had billions of years in the planet's flow before the Ark arrived and never grew blood at all; it holds its magic in a skeleton of crystal. Earth's plants came on the same ship as the animals but never had blood either, and hold almost nothing unless someone changed them.
 
 The particle rules are the same for everyone (see [Magic](Magic.md)): motes rise from the core, sit in slots, push or pull by how their spins point, and only do anything once something lines them up. What differs between lineages is the same four questions every caster answers:
 
@@ -11,15 +11,15 @@ The particle rules are the same for everyone (see [Magic](Magic.md)): motes rise
 3. **The focus** — what lines released motes up and points them.
 4. **The control** — what decides when and how hard.
 
-| | **Blood** | **Sap** | **Stone** | **Borrowed** |
+| | **Blood** | **Sap** | **Crystal** | **Borrowed** |
 |---|---|---|---|---|
 | **Who** | Ark animals with blood: [Ancestors](../species/ancestries/Ancestors.md), livestock, birds, fish | Ark plants | Moko's native plants and animals | [Null's](../null/Null.md) life |
-| **Store** | Iron caged in hemoglobin, circulating | Plant hemoglobin, trace in most plants, rich in engineered ones | A crystal grown inside the body | None of its own |
-| **Intake** | Skin | Roots | Skin, carried to the stone by body fluid | Contact and eating |
-| **Focus** | Bone | Wood grain, thorns | The stone itself, or crystal spines | Varies |
-| **Control** | Nerves and heartbeat; trained or reflex | Slow electrical reflex only | Muscle squeezing the stone | Varies |
-| **Signature** | Collagen twist; drifts, can jump | Grain angle; shared by clones | Crystal axis; fixed for life | — |
-| **In one word** | Pump | Spring | Squeeze | Borrow |
+| **Store** | Iron caged in hemoglobin, circulating | Plant hemoglobin, trace in most plants, rich in engineered ones | A skeleton of small crystal segments | None of its own |
+| **Intake** | Skin | Roots | Skin, carried to the crystals by water | Contact and eating |
+| **Focus** | Bone | Wood grain, thorns | The same crystals | Varies |
+| **Control** | Nerves and heartbeat; trained or reflex | Slow electrical reflex only | Muscles straining the crystals | Varies |
+| **Signature** | Collagen twist; drifts, can jump | Grain angle; shared by clones | Crystal axis, shared by the whole skeleton; fixed for life | — |
+| **In one word** | Pump | Spring | Flex | Borrow |
 
 ## Blood is Earth's
 
@@ -95,62 +95,81 @@ Drawing from a living creature is a [contest](Casting.md#living-targets), and pl
 
 Blood is worth all that trouble because it's the best store in the world, already made. A plant that makes its own hemoglobin does it slowly; a drop of blood arrives with the iron caged, the slots full, and plenty of iron and nitrogen besides (dried blood is a real fertilizer). The charge points along a stranger's signature, so the plant has to turn it through its grain, wasting some as heat. **A fed blood plant runs warm**, and frost melts first around one that has eaten.
 
-## Stone — Moko's Native Life
+## Crystal — Moko's Native Life
 
 ### No blood, ever
 
-Moko's own life evolved over billions of years in the planet's flow and never found the iron cage. It holds magic the other way the world allows: in crystal (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). When the [Founders](../species/Founders.md) arrived and found Moko [teeming with magical creatures](../moko/Moko.md#pre-virus-war), this is what they found, and it was no use to them: **stone can't be made into [Magic Metal](Magic%20Metal.md).** Their eternal life had to wait for Human blood.
+Moko's own life evolved over billions of years in the planet's flow and never found the iron cage. It holds magic in crystal instead (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). When the [Founders](../species/Founders.md) arrived and found Moko [teeming with magical creatures](../moko/Moko.md#pre-virus-war), this is what they found. A living native can't be bled for [Magic Metal](Magic%20Metal.md), so their eternal life had to wait for Human blood.
 
-### Store — the stone
+### Crystal bones
 
-Every native creature grows a **stone**: a crystal inside its body, laid down layer by layer the way a pearl is. The crystal holds metal atoms apart in protected pockets, each one a trap for a mote. A [Jet Shell's](../biomes/coast/fauna/Jet%20Shells.md) pearl is a stone. So is the bright grain inside each [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seed.
+A native's skeleton is built from **small crystals shaped like vertebrae**, linked in chains. Spines, limbs, ribs, and jaws are all chains of these segments, with flesh grown around them. Every crystal holds metal atoms apart in protected pockets, each one a trap for a mote.
 
-- **Ounce for ounce, stone holds less than blood.** Its pockets aren't iron, and hold fewer slots each.
-- **But it never stops growing.** A stone gains a layer every season of its owner's life, so old natives carry enormous reserves. The biggest stones belong to the oldest animals.
-- **It holds very well.** Crystal traps are tightly sealed, so a full stone leaks slowly.
+**The same crystals store the magic and aim it.** They're a native's heart and its bones at once: they hold the power, they hold the body up, and they're the channel the power leaves through. Blood creatures split those jobs between blood, marrow, and bone. Natives don't.
 
-### Intake
+- **Ounce for ounce, crystal holds less than blood.** Its pockets aren't iron and hold fewer slots each.
+- **But the whole skeleton is the store, and it keeps growing.** Each segment thickens a little every season, so old natives carry heavy skeletons and enormous reserves.
+- **It holds very well.** Crystal traps are tightly sealed, so a full skeleton leaks slowly.
 
-Native creatures soak up the flow through their skin like anything else. Their body fluid is salty and conducts well, but it has no cages, so it can only carry motes as free charge, which would leak away quickly. The fluid hands that charge to the stone, which traps it.
+[Jet Shell](../biomes/coast/fauna/Jet%20Shells.md) pearls and the bright grain in each [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seed are the same crystal, grown into other shapes.
 
-**Stones fill slowly.** One store, deep in the body, with one surface to fill through, refills much more slowly than blood spread through every vein. Natives spend carefully and rest long.
+### Water instead of blood
 
-### Casting — the squeeze
+Natives move things around their bodies in **water**: a thin, salty fluid that does the job blood does, carrying food, waste, and charge, moved through the body by muscle. It conducts well, but it has no cages, so it can only carry motes as free charge, which leaks away quickly. **Water is a courier, not a store.** It takes charge from the skin, where the planet's flow comes in, to the crystals, which trap it, and it shifts charge from a full crystal to an empty one when the body needs to rebalance.
 
-A stone gives up its motes when it's strained. Press on the crystal and some of its pockets open; press harder and more open; crack it and every pocket opens at once, which is what a [Phoenix Egg](../biomes/desert/geo/Phoenix%20eggs.md) does. **Native creatures wrap their stones in muscle, and clenching it is casting.** A light squeeze is a trickle; a hard clench is a flare. A Jet Shell clamping down dumps its whole pearl into one jet.
+That's the big difference from blood. Blood holds its charge the whole time it travels. A native's charge only travels when it has to, and loses some on the way.
 
-**Natives flicker when they cast.** Every pocket that opens throws off a glint, and loose glints decay into light (see [Magic — Glints](Magic.md#glints)). Stones usually sit close under thin tissue, so the light shows through. Native wildlife gives itself away by its flashes at night, and a plain of Glowgrass going off is the same thing, a thousand times over.
+**Natives fill slowly.** The flow has to come in through the skin, ride the water, and settle into crystal, and every step loses a little. Natives spend carefully and rest long.
 
-### Focus — the stone is the barrel
+### Casting — the flex
 
-A stone is a single crystal, which makes it a perfect channel. **The battery is also the barrel.**
+A crystal gives up its motes when it's strained. Pull on it a little and some of its pockets open; pull harder and more open; crack it and every pocket opens at once, which is what a [Phoenix Egg](../biomes/desert/geo/Phoenix%20eggs.md) does. **A native's muscles are anchored to its crystal bones, so flexing is casting.** A light pull on a limb is a trickle out of that limb's crystals; a hard clench is a flare. A Jet Shell clamping down dumps its whole pearl into one jet.
 
-- **Long stones fire beams; round ones throw fields.** A predator with a stone shaped like a spearhead aims by pointing its body. A pearl throws its charge every way at once.
-- **Some natives grow crystal spines** off the stone to carry charge out to a mouth, a claw, or a sting.
-- **No switching.** A blood caster can shift charge from one bone to another in a heartbeat. A native fires from where its stone is, every time.
+The flip side is that hard exertion always loosens a little charge. A native running for its life is leaking magic from every joint.
+
+**Natives flicker when they cast.** Every pocket that opens throws off a glint, and loose glints decay into light (see [Magic — Glints](Magic.md#glints)). The crystals sit close under thin flesh, so the light shows through. Native wildlife gives itself away by its flashes at night, and a plain of Glowgrass going off is the same thing, a thousand times over.
+
+### Focus — every bone is loaded
+
+A chain of crystal segments grown in line works like a single long channel, the way a long bone does for blood creatures (see [Casting — Bones as Foci](Casting.md#3-projection-and-aiming--bones-as-foci)).
+
+- **Limb and spine chains fire beams. Ribs and plates throw fields.** The same rule as bone geometry.
+- **No routing.** A blood caster has to send charged blood into the bone it wants to fire. A native's charge is already sitting in the bone, so it fires instantly from whichever limb is pointed at the target.
+- **Each limb has its own reserve.** A native that has emptied its forelimb can still fire from its tail, but refilling that forelimb means waiting for the water to move charge over from somewhere else.
 
 ### Signature — fixed for life
 
-A stone's signature is the axis of its crystal. Every new layer grows on the last one and follows it, so **a native's signature barely moves over its whole life.** It can't jump the way a broken bone shifts a person's, because there's no bone to break. A cracked stone dumps instead, and a creature whose stone cracks often dies of it.
+Each new segment, and each new layer on an old one, grows seeded from the crystal next to it and follows its axis. So **the whole skeleton shares one signature, and it barely moves over a native's whole life.** A broken segment regrows seeded from its neighbors and comes back on the same axis, so a native's signature can't jump the way a badly broken bone shifts a person's. The break itself is still bad: a cracked segment dumps its charge into the flesh around it in one painful flash.
 
-The layers can be read. A cut stone shows its growth rings, and someone who knows stones can tell its owner's age from them.
+The layers can be read. A cut segment shows its growth rings, and someone who knows natives can tell an animal's age from them.
 
 ### Aura — quiet
 
-Because stones leak so slowly, **natives give off faint auras for their size.** A blood creature is the loudest thing around; a native carrying twice the charge can pass almost unnoticed. Hunters from the Ark lineage find native prey hard to sense. Native hunters find Ark prey easy.
+Because crystal leaks so slowly, **natives give off faint auras for their size.** A blood creature is the loudest thing around; a native carrying twice the charge can pass almost unnoticed. Hunters from the Ark lineage find native prey hard to sense. Native hunters find Ark prey easy.
 
 ### After death
 
-Stones outlast the bodies around them. They sit in the ground for years, still charged, slowly leaking, and they glow faintly when cracked. People can [draw](Magic.md#drawing) from one, though slowly, as with any trapped store. Riverbeds below old hunting grounds collect them.
+Crystal bones outlast the bodies around them. They sit in the ground for years, still charged, slowly leaking, and they glow faintly when cracked. People can [draw](Magic.md#drawing) from them, though slowly, as with any trapped store. Riverbeds below old hunting grounds collect them.
 
-None of it is iron, and crystal can't form the pairs Magic Metal needs (see [Magic — Pairs](Magic.md#pairs)). Crushing a stone doesn't make metal; it just dumps the charge.
+### Fossils and natural Magic Metal
+
+Buried deep enough for long enough, a native skeleton can make [Magic Metal](Magic%20Metal.md#natural-magic-metal) without any blood at all, if it comes to rest against a **vein of iron**.
+
+1. **The crystals keep catching the flow.** Deep underground the planet's flow runs denser than at the surface (see [Magic — Source](Magic.md#source)), and a buried skeleton's crystals keep trapping it, as they did in life.
+2. **The crystals line it up.** Motes that pass through crystal come out pointing along its axis, the same way bone [filters spin](Casting.md#bone-as-a-spin-filter).
+3. **The iron catches what leaks.** Trapped motes always leak (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). In ordinary rock they scatter and are lost. Against iron, which has more slots than almost anything and conducts cleanly, they land in the iron still lined up.
+4. **The ground does the forging.** Burial heat and the weight of the rock above press the loaded iron together until its motes bind into pairs (see [Magic — Pairs](Magic.md#pairs)).
+
+Over ages, the skeleton works like a funnel: it collects the planet's scrambled flow, lines it up, and pours it into the iron beside it. Plain iron in the same rock never gets there, because what it catches on its own points every which way. What's left is a seam of Magic Metal running alongside the fossil, thickest where the crystals touched the vein. This is what the Doctor finds in [Magic Metal Discovery](../plot/Magic%20Metal%20Discovery.md).
+
+It's rare, it took longer than any civilization has existed, and nobody can make more of it. That's why the Founders turned to blood: iron that a living body loads for them in weeks.
 
 ### Native plants
 
-Native plants follow the same plan. They draw the flow up through their roots and lay down fine grains of stone through their tissues, the way real grasses lay down grains of silica. Those grains are their store and their focus, and the sharp ones are their weapons:
+Native plants are built the same way. Chains of the same small crystals run through their stems and roots as a frame, water is drawn up around them, and the crystals are their store and their focus. The sharp ones are their weapons:
 
-- **Seeds carry a grain.** A strained seed flashes as it fires, which is all a [Glowgrass](../biomes/plains/Flora/Glowgrass.md) chain reaction is.
-- **Edges are made of it.** Real grasses can cut skin with the silica along their leaf edges. On Moko those edges are stone, and [Blade Grass](../biomes/eurytopic/flora/Blade%20Grass.md) uses them to open a creature up and draw on it.
+- **Seeds carry a crystal.** A strained seed flashes as it fires, which is all a [Glowgrass](../biomes/plains/Flora/Glowgrass.md) chain reaction is.
+- **Edges are made of it.** Real grasses can cut skin with the silica along their leaf edges. On Moko those edges are crystal, and [Blade Grass](../biomes/eurytopic/flora/Blade%20Grass.md) uses them to open a creature up and draw on it.
 
 ## Where Lineages Meet
 
@@ -165,7 +184,7 @@ Farmers can tell them apart without knowing why:
 
 ### Eating
 
-[Ancestors](../species/ancestries/Ancestors.md) eat native life ([Glowgrass](../biomes/plains/Flora/Glowgrass.md) is ground into flour). The grains of stone pass through undigested.
+[Ancestors](../species/ancestries/Ancestors.md) eat native life ([Glowgrass](../biomes/plains/Flora/Glowgrass.md) is ground into flour). The crystals pass through undigested; native meat is cut off the bone like any other.
 
 ### Fangwurms
 
@@ -202,10 +221,10 @@ A proposed sorting of the species written so far.
 | [Sharks](../biomes/coast/fauna/Sharks.md) | Blood | Earth fish. |
 | [Blood Wings](../biomes/swamp/fauna/Blood%20wings.md) | Ark insect, likely engineered | No blood of their own; grow on the charge of what they drink. |
 | [Splitters](../biomes/coast/fauna/Splitters.md) | Ark worm, likely engineered | Leeches carry a little hemoglobin; the cloning looks like Founder work. |
-| [Jet Shells](../biomes/coast/fauna/Jet%20Shells.md) | Stone | The pearl is a stone. They look like shellfish but aren't Earth's. |
-| [Glowgrass](../biomes/plains/Flora/Glowgrass.md) | Stone | Seeds carry stone grains and flash as they fire. |
-| [Blade Grass](../biomes/eurytopic/flora/Blade%20Grass.md) | Stone | Stone edges; draws from wounds. Predates the Ark, and took to blood when it came. |
-| [Trapjaws](../biomes/forest/flora/Trapjaws.md) | Stone | A snap trap that spreads by seeds left in the wound. Nothing about it needs blood. |
+| [Jet Shells](../biomes/coast/fauna/Jet%20Shells.md) | Crystal | The pearl is native crystal. They look like shellfish but aren't Earth's. |
+| [Glowgrass](../biomes/plains/Flora/Glowgrass.md) | Crystal | Seeds carry a crystal and flash as they fire. |
+| [Blade Grass](../biomes/eurytopic/flora/Blade%20Grass.md) | Crystal | Crystal edges; draws from wounds. Predates the Ark, and took to blood when it came. |
+| [Trapjaws](../biomes/forest/flora/Trapjaws.md) | Crystal | A snap trap that spreads by seeds left in the wound. Nothing about it needs blood. |
 | [Vampire Vine](../biomes/jungle/flora/Vampire%20Vine.md) | Sap (redsap) | Drinks blood. Boundary planting. |
 | [Barb Mines](../biomes/swamp/flora/Barb%20Mines.md) | Sap (redsap) | Seeds grow on the blood they catch. Boundary planting. |
 | [Claw Flowers](../biomes/forest/flora/Claw%20Flowers.md) | Sap (redsap) | Grows on blood. A boundary hedge that turned out to make good tea. |
@@ -217,15 +236,9 @@ A proposed sorting of the species written so far.
 
 ## Open Questions
 
-- **The fossil.** The [Magic Metal Discovery](../plot/Magic%20Metal%20Discovery.md) story finds a fossil holding Magic Metal made from blood a few years after arrival, with blood chemistry "almost identical to ours," and [Magic Metal — History](Magic%20Metal.md#history) and [Casting — Marrow storage](Casting.md#marrow-storage) both say natural Magic Metal turns up in fossils. If every creature with blood came on the Ark, there are no deep fossils with blood in them. This needs a decision (see the options below).
-- **What a stone is made of.** Which mineral, and which metal sits in its pockets.
-- **Phoenix Eggs.** Are [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) the fossil stones of very large, very old natives, packed tighter by the ground over ages?
+- **What the crystal is made of.** Which mineral, and which metal sits in its pockets.
+- **Phoenix Eggs.** Are [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) fossil crystals from very large, very old natives that never touched iron, packed tighter by the ground over ages until they were unstable?
+- **Fossil signatures.** Natural Magic Metal was loaded by one skeleton along one axis. If Magic Metal [signatures](Magic%20Metal.md#signatures-not-yet-decided) are ever adopted, does a fossil seam answer a dead native's signature that no living thing shares?
 - **Native minds.** Are any natives intelligent enough to cast on purpose rather than by instinct?
 - **Eating.** How much nourishment do Ancestors get from native food, and can natives digest Ark life?
 - **Native names.** Native species get plain vernacular names like everything else (see [Language — Vernacular Compounding](Language.md#vernacular-compounding)), but does anyone on Moko know which life is native and which came on the Ark?
-
-### Options for the fossil
-
-1. **Something came before the Ark.** The fossil is real and old, which means Earth life, or something like it, reached Moko long before the Ark did. Keeps the story as written and adds a mystery to the hidden past.
-2. **The fossil isn't old.** It's an Ark animal from the first years after arrival, buried and crushed by something violent like a volcanic flow or a landslide into a hot spring. Keeps "blood is Earth's" strict, but the Doctor is no longer really doing paleontology.
-3. **No natural Magic Metal.** Drop the fossil from the story and the fossil lines from Magic Metal and Casting, and make Magic Metal purely a Founder invention, which is what [Magic Metal — History](Magic%20Metal.md#history) said in the first place. The story would need a new discovery to start from.

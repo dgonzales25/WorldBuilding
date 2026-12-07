@@ -33,4 +33,4 @@ The Founders didn't just farm what the Ark brought; they rebuilt it. The [Ancest
 - Where the Ark is now: still in orbit, broken up to build the first stations, or gone.
 - Whether a seed bank or gene library from the Ark survives, the way a stored copy of the core model might.
 - Whether anyone on Moko remembers the Ark, even as a myth. The [Church of the Missing](../moko/Moko.md#church-of-the-missing) would want to know.
-- Whether the Ark was the only ship. See [Lineages — The fossil](Lineages.md#options-for-the-fossil).
+- Whether the Ark was the only ship.

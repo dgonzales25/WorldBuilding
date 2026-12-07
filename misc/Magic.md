@@ -8,7 +8,7 @@ Six behaviors define magic, and each one comes out of the particle rules below:
 
 1. **Magic is stored in blood**, held by the iron in it (see [Processing](#processing) and [Casting — Blood and Marrow](Casting.md#1-the-energy-source--blood-and-marrow)).
 2. **Bones direct it**, aiming it and setting its spin (see [Casting — Bones as Foci](Casting.md#3-projection-and-aiming--bones-as-foci)).
-3. **[Magic Metal](Magic%20Metal.md) is iron purified from blood** with its magic still in it, turned into metal (see [Pairs](#pairs)).
+3. **[Magic Metal](Magic%20Metal.md) is iron purified from blood** with its magic still in it, turned into metal (see [Pairs](#pairs)). It also forms, rarely, where a native fossil lies against an iron vein.
 4. **Magic moves matter.** Pushing and pulling come first; with enough knowledge, so do harder things like healing and plant growth (see [Spin](#spin) and [Coupling](#coupling)).
 5. **Magic Metal superconducts** both magic and electricity (see [Magic and Electricity](#magic-and-electricity)).
 6. **Everyone has magic, but using it is trained and learned.** Casting takes both a disciplined mind and a trained body (see [Casting — Mind and Body](Casting.md#2-mind-and-body)).
@@ -74,7 +74,7 @@ Motes don't push on each other by touching. They trade glints, the way charged p
 
 Two motes with exactly opposite spins can bind into a pair if they're forced close enough together. Pairs follow different rules than single motes: **any number of pairs can share the same quantum state**, which single motes can't do. When enough pairs crowd together, they fall into one shared state that spans the whole object and moves as one.
 
-That only happens under the conditions that make [Magic Metal](Magic%20Metal.md): iron straight from blood, still loaded with motes, forced into metal under heat and huge pressure. Iron that never passed through blood holds too few motes to start a shared state, so **there is no Magic Metal without blood**.
+That only happens under the conditions that make [Magic Metal](Magic%20Metal.md): iron loaded with lined-up motes far past what the planet's flow gives it, forced into metal under heat and huge pressure. Ordinary iron catches only the flow's scrambled motes, too few and pointing every which way to start a shared state. **There is no Magic Metal without loaded iron**, and nature loads iron only two ways: blood, which does it in weeks, and a native skeleton fossilized against an iron vein, which takes ages (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)).
 
 ## Source
 

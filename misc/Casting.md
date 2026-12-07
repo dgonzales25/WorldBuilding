@@ -22,7 +22,7 @@ Red bone marrow is where blood cells are made, and it's where the body keeps its
 
 Because blood cells are born inside the bone, **they leave the marrow already lined up with the bone's own axis**, the caster's [signature](#signatures). Blood keeps flowing back through the bones for the rest of its life, so charge that came in from outside is slowly turned into line too.
 
-Marrow is also why charged bone outlasts the body around it. The bones of magical creatures, buried and crushed instead of left to decompose, are the raw material for naturally occurring [Magic Metal](Magic%20Metal.md#history) — which is why it turns up in fossils.
+Marrow is also why charged bone outlasts the body around it. Naturally occurring [Magic Metal](Magic%20Metal.md#natural-magic-metal) doesn't come from blood creatures, though: they've only been on Moko a few thousand years. It comes from Moko's [native life](Lineages.md#fossils-and-natural-magic-metal), whose crystal bones can load an iron vein over geological time.
 
 ### Heart rate and output
 
