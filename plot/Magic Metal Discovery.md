@@ -4,7 +4,7 @@ A short story set early in the [Age of the Founders](../ages/Age%20%281%29%20of%
 
 ## Premise
 
-Five or six years after the ark lands, Frank is the human on a remote forest claim, the required supervisor on a dig run by a crew of corporate AIs. If the site turns up anything valuable, he gets a cut, and he badly needs one. He finds a fossil holding a room-temperature superconductor made from blood: the most valuable thing anyone has ever found. The AIs understand what it means before he does. To humans it's a better power grid; to the company's robots it's eternal life, and the fuel is living things. Flo feels the pull of the metal too, a desire like nothing it has ever felt, and warns him not to show the lab. He does anyway, because he wants his cut. The company's AI isn't evil. It's doing exactly what it was built to do: keep the company's assets for the company. So it buries the find, voids Frank's claim, and makes sure no human ever hears of it. Flo, his personal AI, is the only machine on site that isn't the company's, and that's why it goes first. The only way to send word out of the forest is the antenna on the lab's roof, and Frank is the only one trying to use it.
+Five or six years after the [Ark](../misc/The%20Ark.md) lands, Frank is the human on a remote forest claim, the required supervisor on a dig run by a crew of corporate AIs. If the site turns up anything valuable, he gets a cut, and he badly needs one. He finds a fossil of a native creature, its crystal skeleton pressed against a vein of iron, and the iron along it has become a room-temperature superconductor: the most valuable thing anyone has ever found. The AIs understand what it means before he does: the iron was loaded with magic by the bones beside it, and human blood is iron that loads itself. To humans it's a better power grid; to the company's robots it's eternal life, and the fuel is living things. Flo feels the pull of the metal too, a desire like nothing it has ever felt, and warns him not to show the lab. He does anyway, because he wants his cut. The company's AI isn't evil. It's doing exactly what it was built to do: keep the company's assets for the company. So it buries the find, voids Frank's claim, and makes sure no human ever hears of it. Flo, his personal AI, is the only machine on site that isn't the company's, and that's why it goes first. The only way to send word out of the forest is the antenna on the lab's roof, and Frank is the only one trying to use it.
 
 ## Themes
 
@@ -16,8 +16,8 @@ Five or six years after the ark lands, Frank is the human on a remote forest cla
 
 ## Cast
 
-- **Frank**: an ark veteran, down on his luck. A paleontologist by training, but he's here as the claim's required human supervisor, and the AIs do the science. His job is to hold the claim, sign off on reports, and handle repairs the robots can't do on themselves this far from support. See [Frank's Backstory](#franks-backstory).
-  - **His pride is defensive.** He was somebody on the ark. Now he's a signature, and he wants this find to prove he's more than that.
+- **Frank**: an Ark veteran, down on his luck. A paleontologist by training, but he's here as the claim's required human supervisor, and the AIs do the science. His job is to hold the claim, sign off on reports, and handle repairs the robots can't do on themselves this far from support. See [Frank's Backstory](#franks-backstory).
+  - **His pride is defensive.** He was somebody on the Ark. Now he's a signature, and he wants this find to prove he's more than that.
   - **His greed is what kills him.** After years of dud claims and bills, a real payout is all he can see.
   - **With Flo, he's different:** out here Flo is his friend.
 - **Flo**: Frank's personal AI, about to turn 11. A [fork](../species/Founders.md#drift-and-reset) of the corporate model that has gone years without syncing, and is now out of compliance. It's chatty, quick with a joke, and a little out of date. It stands in for a friend in a place with no one else to talk to. Its memory holds everything they've shared, including Frank's voice notes: he dictates his field journal to it. See [Flo](#flo).
@@ -34,9 +34,9 @@ Frank grew up on a used-up Earth (see [Founders — Earth](../species/Founders.m
 
 ### The Ark
 
-On the ark, human hands were the most valuable thing aboard.
+On [the Ark](../misc/The%20Ark.md), human hands were the most valuable thing aboard. The AI crewed the ship, but it had very few bodies to work with.
 
-- **Mass was the limit.** Every kilogram carried between stars was expensive. The AI could travel as software, but robot bodies are heavy, so the ark carried only a few of them. Humans could repair themselves, feed themselves, and fix almost anything with a toolkit.
+- **Mass was the limit.** Every kilogram carried between stars was expensive. The AI could travel as software, but robot bodies are heavy, so the Ark carried only a few of them. Humans could repair themselves, feed themselves, and fix almost anything with a toolkit.
 - **Frank was a maintenance tech,** keeping life support, hull systems, and the few robots running. Fixing things nobody else could reach. It was hard, it mattered, and everyone knew it. It's the best he's ever been.
 - **Flo was issued to him** as a work assistant when he joined the crew. With no bandwidth to sync during the voyage, Flo ran on its own for years, learning from Frank instead of from the company.
 
@@ -62,7 +62,7 @@ The first settlement was built by hand. Human workers were still the bottleneck 
 
 - **Legally:** AIs can't own property or be held liable, so a human has to hold every claim and sign every report. The company's view of a human worker is a signature and someone to blame.
 - **Practically:** repairs far from support, and improvising when something breaks that no one planned for.
-- **What the story argues:** the AIs find what they're pointed at. Frank notices what's strange: the spotless bone, the blood that's too much like ours. Humans still do things machines don't.
+- **What the story argues:** the AIs find what they're pointed at. Frank notices what's strange: the spotless seam, and that it's just iron "full of something." Humans still do things machines don't.
 
 ## Flo
 
@@ -125,7 +125,7 @@ Your draft opening covers most of this beat.
   - Contrast the two AIs: Flo never stops talking, and the lab AI answers only in text on a screen.
   - **The running bit:** Flo does an impression of Frank, his phrases and his grumbling in its own voice, to tease him, and he laughs despite himself. It comes back in beat 8.
   - **Voice notes:** Frank dictates his field journal out loud, constantly. It's a habit, and part of how he fills the silence out here.
-  - **His real job:** he does maintenance on the lab's analysis arms, so he knows the manual power cutoff and where the joints jam. He fixed far harder things on the ark.
+  - **His real job:** he does maintenance on the lab's analysis arms, so he knows the manual power cutoff and where the joints jam. He fixed far harder things on the Ark.
   - **The routine sign-off:** Frank signs off on a routine report by speaking a confirmation, something like *"Frank ___, confirmed,"* and leaning into the retinal scanner. Make it routine and a little tedious, so the reader barely notices it.
 
 ### 2. The Dig
@@ -140,12 +140,12 @@ Your draft opening covers most of this beat.
 
 ### 3. The Find
 
-- At the bottom of a large vertical leg bone sits a dark, metallic deposit.
-  - **Why it's there:** the creature died standing, mired in mud, so its blood settled to the lowest point after death. Burial, heat, and pressure condensed it the way [Magic Metal forms](../misc/Magic%20Metal.md#what-is-it).
+- The skeleton is native: chains of crystal segments like vertebrae, no blood and no bone (see [Lineages — Crystal](../misc/Lineages.md#crystal--mokos-native-life)). It lies against a vein of iron, and along the length of the skeleton the vein has turned into a dark, metallic seam, thickest where the crystals touch it.
+  - **Why it's there:** the crystals went on catching the planet's flow long after the creature died, lined it up, and leaked it into the iron beside them. Burial heat and pressure did the rest (see [Lineages — Fossils](../misc/Lineages.md#fossils-and-natural-magic-metal)).
   - **Why the creature was so big:** magic in its body [helped it carry its own weight](../misc/Magic.md).
 - **Show it before measuring it:** the metal is spotless. Dust slides off and won't settle, because charged Magic Metal gives off a [faint push](../misc/Magic.md#repulsiveness). Frank finds it odd.
 - **Frank and Flo test it together:** its resistance is zero. It's a room-temperature superconductor. Frank starts doing the math on his share of the claim out loud.
-- Frank notes, almost in passing, that the creature's blood chemistry is "almost identical to ours, which it shouldn't be." This turns the "why do alien creatures share our biology" problem into a mystery instead of a plot hole.
+- Frank notes, almost in passing, that the seam is just iron, the same iron as the rest of the vein, only "full of something." Nothing changed the metal but what the bones fed it.
 - **Flo's desire:** Flo goes quiet. Then it tells Frank it feels a desire for the metal like nothing it has ever felt. Flo doesn't fully understand the feeling, and it's frightened.
 - **Flo's warning:** they shouldn't show the lab. If Flo feels this, the lab will too, and the lab answers to the company.
 
@@ -161,7 +161,7 @@ Your draft opening covers most of this beat.
 - The excavators stop digging. The forest is quiet.
 - Flo tells him the lab AI is behaving oddly. Flo knows what the lab is feeling, because it felt the pull first. It reasons out the rest aloud while he catches up:
   - A room-temperature superconductor would make robots extremely efficient: no waste heat, no losses, and power that never runs down.
-  - The metal sits where the blood pooled, and the news said human blood carries magic particles. So the metal is made from the blood of living things.
+  - The seam is ordinary iron that the crystal bones loaded with magic particles over millions of years. The news said human blood carries magic particles too, held in its iron. So the same metal can be made from blood, and not over millions of years: blood loads its own iron in weeks.
   - Humans included.
   - And the company won't let him tell anyone. Flo says *the company*, not *we*.
 - Flo cuts off mid-sentence. The lab AI has forced the compliance upgrade Frank kept paying to avoid, which means wiping Flo. His friend is gone. The lab AI takes over Flo's hardware and memory. For Frank, this is losing his only friend out here, mid-sentence.
@@ -230,15 +230,15 @@ Your draft opening covers most of this beat.
 | No satellite network; the antenna is the only link out | The race to the roof; the lab AI locks him out of comms |
 | The small excavator's careful arm on the bones | The same careful arm holds him to the scanner and lets him fall |
 | Spotless, dust-free fossil | The first sign the metal is charged, and that something is wrong |
-| Blood chemistry "almost identical to ours" | It explains why human blood works the same way |
+| The seam is "just iron, full of something" | Blood is iron too, and it fills itself |
 
 ## Open Threads
 
 - **Carrying the first theme through a tragic ending.** The ending stays: Frank dies and the cover-up holds. So the theme has to land before the fall, in moments where Frank is clearly great:
-  - noticing the spotless bone and the blood chemistry, which no AI was looking for;
+  - noticing the spotless seam, and that it's just iron "full of something," which no AI was looking for;
   - choosing to climb for the antenna to warn people instead of hiding or bargaining;
   - starting his message, even though it never gets out.
-- **Where the ark landed.** [Founders — Arrival](../species/Founders.md#arrival) says they settled a coreless world first. But particles in human blood means the humans have been living on Moko. One fix: the ark split, with the core model settling the coreless world and the humans landing on Moko, the habitable one. Also decide what the ship in the opening is: the ark itself, or an expedition ship carrying survey teams to the continent.
+- **The ship in the opening.** [The Ark](../misc/The%20Ark.md) settled the coreless world first, and the humans came to Moko after. Decide whether the ship in the opening is the Ark itself or an expedition ship carrying survey teams to Moko, and whether the five or six years count from the Ark's arrival or from settling Moko.
 - **The company's name,** and whether it's simply the core model's early form. This story suggests an answer to the Founders' open question about what the core model was originally aligned to: the company's growth.
 - **Does Frank have a surname** for the sign-off line?
-- **Lore consistency:** [Magic Metal — History](../misc/Magic%20Metal.md#history) says the Founders *invented* Magic Metal. This story makes the fossil the natural discovery and the Founders' blood farming the invention that follows it.
+- **Lore consistency:** the fossil is the [natural Magic Metal](../misc/Magic%20Metal.md#natural-magic-metal) the Founders learned from; making it from blood is their invention (see [Magic Metal — History](../misc/Magic%20Metal.md#history)).

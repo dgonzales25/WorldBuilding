@@ -20,6 +20,10 @@ See the [Solar System](solar-system/Solar%20System.md) for the full write-up.
 - [Age (3) of Darkness](ages/Age%20%283%29%20of%20Darkness.md)
 - [Age (4) of Magic](ages/Age%20%284%29%20of%20Magic.md)
 
+## Flora and Fauna
+
+Every creature with blood descends from [the Ark](misc/The%20Ark.md), the ship that brought Humans, animals, and plants from Earth. Moko's native life holds its magic in crystal instead. See [Lineages](misc/Lineages.md) for how each kind of life holds magic, and a list of species by lineage.
+
 ## Space Elevators
 
 Eight carbon nanotube elevators per world tied the ground to the Founder stations. See [Space Elevators](misc/Space%20Elevators.md).

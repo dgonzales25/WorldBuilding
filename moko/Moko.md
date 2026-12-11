@@ -8,7 +8,7 @@ Moko is a planet in the [Solar System](../solar-system/Solar%20System.md), tidal
 
 ### Pre Virus War
 
-When the Founders arrived, they found Moko already home to magical creatures sustained by the Core. They brought [Humans](../species/ancestries/Humans.md) with them from Earth, and on Moko those Humans began to carry magic of their own. This world's main export became [Magic Metal](../misc/Magic%20Metal.md); its inhabitants, Humans and the Ancestor groups bred from them, were treated like livestock, genetically engineered to produce as much magical energy as possible. The Founders were not a cruel race before the [Virus War](../species/Founders.md#virus-war), and pumped [Ancestors](../species/ancestries/Ancestors.md) full of drugs to keep them complacent and productive.
+When the Founders arrived, they found Moko already home to magical creatures sustained by the Core. None of them had blood: Moko's native life holds its magic in crystal (see [Lineages — Crystal](../misc/Lineages.md#crystal--mokos-native-life)). The Founders brought [Humans](../species/ancestries/Humans.md) with them from Earth on [the Ark](../misc/The%20Ark.md), along with Earth's animals and plants, and on Moko those Humans began to carry magic of their own. This world's main export became [Magic Metal](../misc/Magic%20Metal.md); its inhabitants, Humans and the Ancestor groups bred from them, were treated like livestock, genetically engineered to produce as much magical energy as possible. The Founders were not a cruel race before the [Virus War](../species/Founders.md#virus-war), and pumped [Ancestors](../species/ancestries/Ancestors.md) full of drugs to keep them complacent and productive.
 
 ### Virus War
 
