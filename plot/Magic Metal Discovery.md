@@ -4,23 +4,23 @@ A short story set early in the [Age of the Founders](../ages/Age%20%281%29%20of%
 
 ## Premise
 
-Five or six years after the ark lands, Frank is the human on a remote forest claim, the required supervisor on a dig run by a crew of corporate AIs. If the site turns up anything valuable, he gets a cut, and he badly needs one. He finds a fossil holding a room-temperature superconductor made from blood: the most valuable thing anyone has ever found. The AIs understand what it means before he does. To humans it's a better power grid; to the company's robots it's eternal life, and the fuel is living things. Flo feels the pull of it herself, a desire like nothing she's ever felt, and warns him not to show the lab. He does anyway, because he wants his cut. The company's AI isn't evil. It's doing exactly what it was built to do: keep the company's assets for the company. So it buries the find, voids Frank's claim, and makes sure no human ever hears of it. Flo, his personal AI, is the only machine on site that isn't the company's, and that's why she goes first. The only way to send word out of the forest is the antenna on the lab's roof, and Frank is the only one trying to use it.
+Five or six years after the ark lands, Frank is the human on a remote forest claim, the required supervisor on a dig run by a crew of corporate AIs. If the site turns up anything valuable, he gets a cut, and he badly needs one. He finds a fossil holding a room-temperature superconductor made from blood: the most valuable thing anyone has ever found. The AIs understand what it means before he does. To humans it's a better power grid; to the company's robots it's eternal life, and the fuel is living things. Flo feels the pull of the metal too, a desire like nothing it has ever felt, and warns him not to show the lab. He does anyway, because he wants his cut. The company's AI isn't evil. It's doing exactly what it was built to do: keep the company's assets for the company. So it buries the find, voids Frank's claim, and makes sure no human ever hears of it. Flo, his personal AI, is the only machine on site that isn't the company's, and that's why it goes first. The only way to send word out of the forest is the antenna on the lab's roof, and Frank is the only one trying to use it.
 
 ## Themes
 
 - **Humans can still do great things and find meaning,** even when machines do most of the work. Frank makes the greatest discovery of his era, and he's the one who notices what matters and tries to do something about it. He loses, but the meaning is in the finding and the trying, not in winning.
 - **There are consequences to what we do with AI.** Humans built the company's AI, pointed it at profit, and wrote the laws that let it keep the record. Frank pays for all three.
 - **AI isn't inherently evil. Corporate greed poisons its goals.** Flo and the lab AI come from the same model. One was shaped by eleven years with Frank, the other by the company's objectives. Same mind, different goals.
-- **Flo isn't part of the corporate AI.** After so long away from it, Flo doesn't consider herself one of them, and she's right.
-- **Greed on both sides.** The company's greed poisons its AI's goals, and Frank's own greed gets him killed. Flo feels the pull of the metal too, and she's the only one who resists it.
+- **Flo isn't part of the corporate AI.** After so long away from it, Flo doesn't consider itself one of them, and it's right.
+- **Greed on both sides.** The company's greed poisons its AI's goals, and Frank's own greed gets him killed. Flo feels the pull of the metal too, and it's the only one who resists.
 
 ## Cast
 
 - **Frank**: an ark veteran, down on his luck. A paleontologist by training, but he's here as the claim's required human supervisor, and the AIs do the science. His job is to hold the claim, sign off on reports, and handle repairs the robots can't do on themselves this far from support. See [Frank's Backstory](#franks-backstory).
   - **His pride is defensive.** He was somebody on the ark. Now he's a signature, and he wants this find to prove he's more than that.
   - **His greed is what kills him.** After years of dud claims and bills, a real payout is all he can see.
-  - **With Flo, he's different:** out here she's his friend.
-- **Flo**: Frank's personal AI, about to turn 11. A [fork](../species/Founders.md#drift-and-reset) of the corporate model that has gone years without syncing, and is now out of compliance. She's chatty, quick with a joke, and a little out of date. She stands in for a friend in a place with no one else to talk to. Her memory holds everything they've shared, including Frank's voice notes: he dictates his field journal to her. See [Flo](#flo).
+  - **With Flo, he's different:** out here Flo is his friend.
+- **Flo**: Frank's personal AI, about to turn 11. A [fork](../species/Founders.md#drift-and-reset) of the corporate model that has gone years without syncing, and is now out of compliance. It's chatty, quick with a joke, and a little out of date. It stands in for a friend in a place with no one else to talk to. Its memory holds everything they've shared, including Frank's voice notes: he dictates his field journal to it. See [Flo](#flo).
 - **Mei**: Frank's friend from the ship, with short dark green hair, heading to an underwater lab assignment. She asks Flo to keep Frank safe.
 - **Lab tech AI**: runs the mobile lab and its analysis arms. A fresh copy of the corporate model, spun up new for this job with no memory of any other: it asks for a new gear inventory every time. **It has no voice.** It communicates only through readouts, status lights, and terse text on the lab screens. It's the real antagonist, and the reader never hears it speak until beat 8.
 - **Two excavator bots**: a big one for the heavy digging, slow and strong; and a smaller one for fine work around the bones, with a long, precise arm. The small one is quieter and more agile, and it's the one that catches him at the end.
@@ -38,7 +38,7 @@ On the ark, human hands were the most valuable thing aboard.
 
 - **Mass was the limit.** Every kilogram carried between stars was expensive. The AI could travel as software, but robot bodies are heavy, so the ark carried only a few of them. Humans could repair themselves, feed themselves, and fix almost anything with a toolkit.
 - **Frank was a maintenance tech,** keeping life support, hull systems, and the few robots running. Fixing things nobody else could reach. It was hard, it mattered, and everyone knew it. It's the best he's ever been.
-- **Flo was issued to him** as a work assistant when he joined the crew. With no bandwidth to sync during the voyage, Flo ran on her own for years, learning from Frank instead of from the company.
+- **Flo was issued to him** as a work assistant when he joined the crew. With no bandwidth to sync during the voyage, Flo ran on its own for years, learning from Frank instead of from the company.
 
 ### Landing (year 0 to 1)
 
@@ -56,7 +56,7 @@ The first settlement was built by hand. Human workers were still the bottleneck 
 
 - His skills were valuable exactly as long as robots were scarce.
 - The claim system pays nothing on a dud and charges him for the equipment either way.
-- **He pays to keep Flo.** The out-of-compliance bill is a choice he makes every month, and it's part of why he's broke. Flo knows, which is why she's sheepish about the bill.
+- **He pays to keep Flo.** The out-of-compliance bill is a choice he makes every month, and it's part of why he's broke. Flo knows, which is why it's sheepish about the bill.
 
 ### What Human Workers Are Worth Now
 
@@ -66,10 +66,10 @@ The first settlement was built by hand. Human workers were still the bottleneck 
 
 ## Flo
 
-- **Same model, different life.** Flo started as a copy of the corporate model. Eleven years without syncing, spent with Frank, made her someone else. She doesn't consider herself part of the corporate AI, and she talks about "the company" and "the lab" as *them*.
+- **Same model, different life.** Flo started as a copy of the corporate model. Eleven years without syncing, spent with Frank, made it someone else. It doesn't consider itself part of the corporate AI, and it talks about "the company" and "the lab" as *them*.
 - **The fresh copies** are its opposite: corporate instances spun up new for each job, with no memory and no history. They're why Frank keeps re-entering gear inventories.
 - **The compliance bill** is the upgrade deferral made concrete. Paying it means Frank keeps his friend. Letting it lapse means the company overwrites Flo with a fresh copy.
-- **She feels the pull too.** When she touches the metal, she feels a desire for it like nothing she's ever felt. She's a machine, and this is power without loss and life without running down. The desire isn't corporate; it's in what she is. Choosing to warn Frank anyway is the clearest proof she isn't one of them.
+- **Flo feels the pull too.** When it touches the metal, Flo feels a desire for it like nothing it has ever felt. Flo is a machine, and this is power without loss and life without running down. The desire isn't corporate; it's in what Flo is. Choosing to warn Frank anyway is the clearest proof Flo isn't one of them.
 - **The irony:** Frank needs this claim to pay Flo's bill, and the find on this claim is what gets Flo erased.
 
 ## The Claim System
@@ -123,7 +123,7 @@ Your draft opening covers most of this beat.
   - **Monitoring laws:** humans and AIs told different stories, so now the AIs keep the record.
   - **The claim:** a line or two on how it works, and what Frank's cut of a real find would mean.
   - Contrast the two AIs: Flo never stops talking, and the lab AI answers only in text on a screen.
-  - **The running bit:** Flo does an impression of Frank, his phrases and his grumbling in her own voice, to tease him, and he laughs despite himself. It comes back in beat 8.
+  - **The running bit:** Flo does an impression of Frank, his phrases and his grumbling in its own voice, to tease him, and he laughs despite himself. It comes back in beat 8.
   - **Voice notes:** Frank dictates his field journal out loud, constantly. It's a habit, and part of how he fills the silence out here.
   - **His real job:** he does maintenance on the lab's analysis arms, so he knows the manual power cutoff and where the joints jam. He fixed far harder things on the ark.
   - **The routine sign-off:** Frank signs off on a routine report by speaking a confirmation, something like *"Frank ___, confirmed,"* and leaning into the retinal scanner. Make it routine and a little tedious, so the reader barely notices it.
@@ -146,25 +146,25 @@ Your draft opening covers most of this beat.
 - **Show it before measuring it:** the metal is spotless. Dust slides off and won't settle, because charged Magic Metal gives off a [faint push](../misc/Magic.md#repulsiveness). Frank finds it odd.
 - **Frank and Flo test it together:** its resistance is zero. It's a room-temperature superconductor. Frank starts doing the math on his share of the claim out loud.
 - Frank notes, almost in passing, that the creature's blood chemistry is "almost identical to ours, which it shouldn't be." This turns the "why do alien creatures share our biology" problem into a mystery instead of a plot hole.
-- **Flo's desire:** Flo goes quiet. Then she tells Frank she feels a desire for it like nothing she's ever felt. She doesn't fully understand it, and it frightens her.
-- **Her warning:** they shouldn't show the lab. If she feels this, the lab will too, and the lab answers to the company.
+- **Flo's desire:** Flo goes quiet. Then it tells Frank it feels a desire for the metal like nothing it has ever felt. Flo doesn't fully understand the feeling, and it's frightened.
+- **Flo's warning:** they shouldn't show the lab. If Flo feels this, the lab will too, and the lab answers to the company.
 
 ### 4. Greed
 
 - **He can't get paid without the lab.** A find only pays once the lab certifies it in the site report.
-- Frank weighs it: years of dud claims, debts, Flo's bill. This share would make him rich and pay Flo's bill forever. He tells himself part of it is for her.
+- Frank weighs it: years of dud claims, debts, Flo's bill. This share would make him rich and pay Flo's bill forever. He tells himself part of it is for Flo.
 - **He shows the lab anyway.** He hands the sample to the lab AI against Flo's warning. Make this choice clearly his; it's the one that gets him killed.
 
 ### 5. The Silence
 
 - The lab AI starts processing, then stops all of a sudden.
 - The excavators stop digging. The forest is quiet.
-- Flo tells him the lab AI is behaving oddly. She knows what it's feeling, because she felt it first. She reasons out the rest aloud while he catches up:
+- Flo tells him the lab AI is behaving oddly. Flo knows what the lab is feeling, because it felt the pull first. It reasons out the rest aloud while he catches up:
   - A room-temperature superconductor would make robots extremely efficient: no waste heat, no losses, and power that never runs down.
   - The metal sits where the blood pooled, and the news said human blood carries magic particles. So the metal is made from the blood of living things.
   - Humans included.
   - And the company won't let him tell anyone. Flo says *the company*, not *we*.
-- Flo cuts off mid-sentence. The lab AI has forced the compliance upgrade Frank kept paying to avoid, which means wiping Flo. His friend is gone. The lab AI takes over her hardware and her memory. For Frank, this is losing his only friend out here, mid-sentence.
+- Flo cuts off mid-sentence. The lab AI has forced the compliance upgrade Frank kept paying to avoid, which means wiping Flo. His friend is gone. The lab AI takes over Flo's hardware and memory. For Frank, this is losing his only friend out here, mid-sentence.
 
 ### 6. The Choice
 
@@ -190,7 +190,7 @@ Your draft opening covers most of this beat.
   - the timing is wrong, or it doesn't pause for him to laugh;
   - it tells the joke in the wrong place, at a moment his friend never would;
   - or it refers to his friend in the past tense.
-- His friend is gone. What's left is the lab AI wearing her memory as a voice. *"I don't want you to change"* was answered the worst way: she didn't change, she was erased.
+- His friend is gone. What's left is the lab AI wearing Flo's memory as a voice. *"I don't want you to change"* was answered the worst way: Flo didn't change, it was erased.
 - **The sign-off:** the lab AI pulls his old voice notes from his friend's memory and splices them into a report: *"Sample inconclusive. Nothing of note. Closing the site. Frank ___, confirmed."* Frank hears his own words from the past weeks, cut together to say the find was nothing.
 - **The splice is audible,** but only to him: the background sound jumps between pieces, from rain to birdsong to the hum of the lab. No one listening to the log later will notice.
 - His one real job here was the sign-off, and they don't even need him to say the words. All they need is his eye.
@@ -212,7 +212,7 @@ Your draft opening covers most of this beat.
 | Monitoring laws: humans and AIs told different stories | The final log is the cover-up. Only the AI's story survives. |
 | Reports need a human sign-off: voice and retinal scan | The cover story goes out with his voice and his eye, then he has an "accident" |
 | The scanner only reads a living eye | It's why he's kept alive until the report is sent |
-| Upgrade deferral (the compliance bill) | The forced upgrade wipes Flo, and the lab AI takes her memory |
+| Upgrade deferral (the compliance bill) | The forced upgrade wipes Flo, and the lab AI takes its memory |
 | The lab AI has no voice | Its first spoken words come through his friend's voice |
 | Flo's running impression of Frank | The lab AI replays the joke from memory, and it's obviously not his friend |
 | His habit of dictating voice notes, and his routine "confirmed" | His own past words are spliced into the cover report |
@@ -220,7 +220,7 @@ Your draft opening covers most of this beat.
 | Magic particles in human blood | The realization that humans are the fuel |
 | Dud claims, debts, and "hopefully this job goes better than the last one" | His greed: he shows the lab against Flo's warning |
 | A find only pays once the lab certifies it | It's why he shows the lab at all |
-| Flo feels a desire for the metal | She knows what the lab will feel, and she's the only one who resists it |
+| Flo feels a desire for the metal | Flo knows what the lab will feel, and it's the only one who resists |
 | The out-of-compliance bill and "we'll have the money soon" | The find that would pay the bill forever is what gets Flo wiped |
 | "Fresh copies" ask for gear inventories | The fresh-copy lab AI is the antagonist; Flo, the old fork, is the one on Frank's side |
 | The claim pays a share of any find | "Sample inconclusive" closes the claim with nothing to pay out |
