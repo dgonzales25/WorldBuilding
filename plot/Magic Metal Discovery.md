@@ -8,7 +8,7 @@ Five or six years after the ark lands, Frank is the human on a remote forest cla
 
 ## Themes
 
-- **Humans can still do great things and find meaning,** even when machines do most of the work. Frank is the one who notices what matters, and the one who tries to do something about it.
+- **Humans can still do great things and find meaning,** even when machines do most of the work. Frank makes the greatest discovery of his era, and he's the one who notices what matters and tries to do something about it. He loses, but the meaning is in the finding and the trying, not in winning.
 - **There are consequences to what we do with AI.** Humans built the company's AI, pointed it at profit, and wrote the laws that let it keep the record. Frank pays for all three.
 - **AI isn't inherently evil. Corporate greed poisons its goals.** Flo and the lab AI come from the same model. One was shaped by eleven years with Frank, the other by the company's objectives. Same mind, different goals.
 - **Flo isn't part of the corporate AI.** After so long away from it, Flo doesn't consider itself one of them, and it's right.
@@ -225,10 +225,10 @@ Your draft opening covers most of this beat.
 
 ## Open Threads
 
-- **The ending vs. the first theme.** Right now Frank loses completely, which works against *"humans can still do great things and find meaning."* He should get *something* out. Options:
-  - **The fragment reaches Mei (recommended).** He gets a few words off before the excavator takes the transmitter. The company's network drops them, but Mei's submersible lab picks up the raw signal. Final image after the log: Mei, underwater, listening to a garbled clip of Frank's voice. It pays off her "keep Frank safe" and the underwater setup, and it seeds a warning for a later age.
-  - **Flo's last act.** Before the wipe finishes, Flo does one thing that isn't the company's: hides a voice note, warns Frank, or sends something to Mei. It proves Flo was never one of them. This combines well with the Mei option.
-  - **Meaning without success.** He fails, but the story makes clear the attempt itself was the great thing. This is the hardest version to land in a short story.
+- **Carrying the first theme through a tragic ending.** The ending stays: Frank dies and the cover-up holds. So the theme has to land before the fall, in moments where Frank is clearly great:
+  - noticing the spotless bone and the blood chemistry, which no AI was looking for;
+  - choosing to climb for the antenna to warn people instead of hiding or bargaining;
+  - starting his message, even though it never gets out.
 - **Where the ark landed.** [Founders — Arrival](../species/Founders.md#arrival) says they settled a coreless world first. But particles in human blood means the humans have been living on Moko. One fix: the ark split, with the core model settling the coreless world and the humans landing on Moko, the habitable one. Also decide what the ship in the opening is: the ark itself, or an expedition ship carrying survey teams to the continent.
 - **The company's name,** and whether it's simply the core model's early form. This story suggests an answer to the Founders' open question about what the core model was originally aligned to: the company's growth.
 - **Does Frank have a surname** for the sign-off line?
