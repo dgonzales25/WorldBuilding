@@ -2,7 +2,7 @@
 
 ## Overview
 
-Magic in this world is energy carried by a small family of particles. The main one is the **mote**: it carries magical energy the way an electron carries electrical energy. Everything else on this page follows from how motes are made, how they spin, how they push and pull on each other, and where they get stuck.
+Magic in this world is energy carried by a [small family of particles](#the-mote-family). The main one is the **mote**: it carries magical energy the way an electron carries electrical energy. Everything else on this page follows from how motes are made, how they spin, how they push and pull on each other, and where they get stuck.
 
 Six behaviors define magic, and each one comes out of the particle rules below:
 
@@ -22,6 +22,16 @@ There is no creating material from nothing. Magic can only speed up or strengthe
 | **Mote** | A matter particle with spin, like an electron | Carries and stores magic energy. Made only in a planet's core. |
 | **Glint** | A force-carrier particle, like a photon | Motes push and pull on each other by trading glints. A loose glint decays into light. |
 | **Pair** | Two motes with the same spin, bound together | Found only in [Magic Metal](Magic%20Metal.md). Pairs are what let it superconduct. |
+
+## The Mote Family
+
+Motes, glints, and pairs aren't a strange corner of ordinary physics. They're a family of their own, alongside the electrons, quarks, and light of everyday matter. Real physicists search for families like this and call them a **hidden sector**: particles with their own force that touch ordinary matter only weakly. Five things make this one a family:
+
+- **Its own count.** Every mote carries one unit of **mote number**, and the total never changes, the way the total electric charge never does. That's the rule behind [motes never being created or destroyed above ground](#motes). The count breaks only under the heat and pressure of a churning planetary core, the one place motes are made (see [Source](#source)). Real physics has the same kind of rule: the number of protons and neutrons in the universe stays fixed everywhere except under extreme conditions, like those just after the Big Bang. A still or solid core never reaches those conditions, which is why [Null](../null/Null.md) makes none.
+- **Its own force.** Glints carry a force that only motes feel directly. That's why a magnet doesn't move a lined-up object and magic doesn't move a compass (see [Magic and Magnetism](#magic-and-magnetism)). In real-physics terms, a glint is a light spin-1 particle that couples to spin instead of charge (physicists call this an axial-vector boson): exactly the kind of carrier whose trade gives the [spin rule](#spin).
+- **A stable lightest member.** The mote is the lightest particle that carries mote number, so it has nothing lighter to turn into and can never decay. An electron is stable for exactly the same reason. Motes only move; they never wear out.
+- **A weak link to ordinary matter.** Without one, motes would pass straight through everything, the way real neutrinos pass through the whole planet. The link is weak but real (physicists call it a **portal**), and everything magic does to matter goes through it: motes settling into [slots](#slots) in an atom's outer electrons, the drag between motes and electrons (see [Magic and Electricity](#magic-and-electricity)), and loose glints [decaying into light](#glints). Because the link is weak, magic and electricity stay separate forces that only meet inside the atoms they share.
+- **Its own composites.** A [pair](#pairs) is two motes bound together, the way quarks bind into protons. Motes are fermions, like electrons: no two can share a state. Two together make a boson, which can, so pairs can crowd into the one shared state that makes Magic Metal.
 
 ## Motes
 
@@ -283,4 +293,6 @@ Spent magic refills fastest when a creature is nearly empty and slows as it fill
 - **Ancestries.** Do some peoples have bone that aligns better, iron-richer blood, or signatures that sit close together within the group?
 - **Breath.** Real hemoglobin iron changes its spin state when it picks up oxygen. If that change frees a mote, breathing becomes part of casting: fast breathing loosens motes and leads toward a flare, slow breathing gives control.
 - **Fae.** Does Fae's gusting core scramble alignment, so that casting there is unreliable even for masters?
+- **Antimotes.** Every real particle has an antiparticle. If the core makes motes by breaking the count rather than in mote–antimote pairs, antimotes don't need to exist at all. If they do, a mote meeting one would destroy both in a burst of glints, which would make them rare and dangerous lore.
+- **Heavier motes.** Real families repeat in heavier copies: the electron has the muon and the tau. A heavier, unstable mote could be made in a core and decay long before reaching the surface. Fae's surges or Founder experiments could be where one turns up.
 - **Cold.** Real magnets lose their alignment above a certain temperature and regain it when cooled. If ordinary matter is simply too warm to line itself up, very cold objects might align on their own. Does this happen on [Null](../null/Null.md)?
