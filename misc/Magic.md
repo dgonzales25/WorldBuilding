@@ -77,8 +77,25 @@ These rules are what make two casters fighting over the same object a contest (s
 Motes don't push on each other by touching. They trade glints, the way charged particles trade light. A glint is magic's messenger.
 
 - **Glints have a tiny mass.** A force carried by a particle with mass fades sharply past a certain distance (physicists call this a Yukawa force). For glints that distance is very long, far past anything a beginner can reach, so it only sets the absolute ceiling on magic's reach. A caster's actual range depends on their skill (see [Casting — Range](Casting.md#range)).
-- **Loose glints decay into light.** A glint shaken loose with nowhere to go breaks down into a flash. This one rule covers magic dust, [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds, the [Aurora](Aurora.md), and the faint glow along a long-range spell.
+- **Loose glints decay into light.** A glint shaken loose with nowhere to go breaks down into a flash of three particles of light (see [Why three](#why-three)). This one rule covers magic dust, [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds, the [Aurora](Aurora.md), and the faint glow along a long-range spell.
 - **Glints absorbed by ordinary matter become heat.** That's where sloppy casting's waste goes.
+
+### Why three
+
+A glint can't break down into fewer than three particles of light (photons):
+
+- **Not one.** A glint at rest has energy but no momentum, and a single photon always carries momentum. It can't take the energy away on its own.
+- **Not two.** A glint has a spin of 1, and real physics forbids anything with a spin of 1 from decaying into exactly two photons (physicists call this the Landau–Yang theorem). Two photons from a particle at rest have to fly off in exactly opposite directions, and there's no way to share out a spin of 1 between them.
+- **Three works.** Three photons don't have to fly back to back. They can leave at any angles and split the energy any way, which leaves room to carry the spin off cleanly.
+
+The same thing happens in real physics. Positronium, an electron and its antiparticle orbiting each other, decays into two photons when their spins point opposite ways. When they point the same way, it has a spin of 1 and has to decay into three, and it lasts about a thousand times longer.
+
+Light is the only way out. A spin-1 particle could also break down into an electron and its antiparticle, but only if it weighed more than the two of them, and glints are far too light.
+
+Two things follow:
+
+- **Glints linger.** Decaying into three is slow, so a loose glint travels a long way before it flashes. That's why a long-range spell leaves a glow strung out along its whole path, and why glints reach high enough into the sky to make the [Aurora](Aurora.md).
+- **The colors come from what glints hit.** The three photons split the energy differently every time, so a glint's own flash is a soft, whitish smear, not one clean color. Colored magic light comes from the matter glints strike, which glows in its own colors, just as a real aurora's greens and reds come from the oxygen in the air rather than from whatever hits it. [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds glow green because of their own chemistry, each world's aurora is colored by its own air, and [Fae's](../solar-system/Fae.md) is colored strangely because its air and surges are strange.
 
 ## Pairs
 
