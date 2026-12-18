@@ -8,7 +8,7 @@ Null metal is metal formed under such pressure that **its atoms have no slots at
 
 ### Inert
 
-Null Metal can't hold a mote, so it can't be charged, lined up, or keyed. It doesn't push, doesn't pull, and isn't drawn toward magic or away from it. Lined-up matter gives off a faint push on everything near it (see [Magic — Repulsiveness](Magic.md#repulsiveness)), but that push works by lining up the neighbor's motes first, and Null Metal has none to line up. Magic simply has nothing to grab.
+Null Metal can't hold a mote, so it can't be charged, lined up, or keyed. It doesn't push, doesn't pull, and isn't drawn toward magic or away from it. Lined-up matter gives off a faint pull on everything near it (see [Magic — Cling](Magic.md#cling)), but that pull works by lining up the neighbor's motes first, and Null Metal has none to line up. Magic simply has nothing to grab.
 
 ### Unblockable
 

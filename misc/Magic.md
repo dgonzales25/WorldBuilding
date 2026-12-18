@@ -21,7 +21,7 @@ There is no creating material from nothing. Magic can only speed up or strengthe
 |---|---|---|
 | **Mote** | A matter particle with spin, like an electron | Carries and stores magic energy. Made only in a planet's core. |
 | **Glint** | A force-carrier particle, like a photon | Motes push and pull on each other by trading glints. A loose glint decays into light. |
-| **Pair** | Two motes with opposite spins, bound together | Found only in [Magic Metal](Magic%20Metal.md). Pairs are what let it superconduct. |
+| **Pair** | Two motes with the same spin, bound together | Found only in [Magic Metal](Magic%20Metal.md). Pairs are what let it superconduct. |
 
 ## Motes
 
@@ -41,18 +41,18 @@ How many slots an object has for its weight is its **capacity**: how many of its
 
 Every mote spins, and its spin points in a direction. As with real quantum particles, that direction can be any way at all in three dimensions. **The force between two motes depends on the angle between their spins:**
 
-- **Pointing the same way:** they push apart, as hard as two motes can.
-- **Pointing opposite ways:** they pull together, just as hard.
+- **Pointing the same way:** they pull together, as hard as two motes can.
+- **Pointing opposite ways:** they push apart, just as hard.
 - **At right angles:** they don't affect each other at all.
 - **In between:** a partial push or pull, depending on the angle.
 
-This mirrors the real rule for how neighboring spins in a material affect each other (physicists call it exchange). It's the one force behind every effect magic has on matter.
+This mirrors the real rule for how neighboring spins in a magnet affect each other (physicists call it exchange): spins pointing the same way are the comfortable arrangement. It's also the direction real physics gives for a force carried by a particle like a [glint](#glints). It's the one force behind every effect magic has on matter.
 
 **Why everyday matter is inert:** the motes in a rock, a table, or a body of water point in random directions. Every push is cancelled by a pull somewhere else, and nothing happens. **Magic is the act of lining spins up.**
 
 ### Alignment
 
-Motes packed together inside one object nudge each other to point the same way, the same thing that lets a real magnet keep its direction. In ordinary matter, heat and jostling keep scrambling them faster than they can line up, so nothing comes of it on its own. But once something lines an object's motes up, the nudging keeps them that way for a while, and three consequences follow:
+Because motes pointing the same way attract, motes packed together inside one object pull each other into line, the same thing that lets a real magnet keep its direction. In ordinary matter, heat and jostling keep scrambling them faster than they can line up, so nothing comes of it on its own. But once something lines an object's motes up, the nudging keeps them that way for a while, and three consequences follow:
 
 - **A little alignment spreads.** Motes loaded into an object pull the object's own motes into line with them. A caster doesn't have to fill an object, only line up what's already there.
 - **An object can only point one way.** An object holding motes lined up two different ways can't stay split; it settles on whichever direction dominates, and it snaps over all at once when the balance tips.
@@ -72,7 +72,9 @@ Motes don't push on each other by touching. They trade glints, the way charged p
 
 ## Pairs
 
-Two motes with exactly opposite spins can bind into a pair if they're forced close enough together. Pairs follow different rules than single motes: **any number of pairs can share the same quantum state**, which single motes can't do. When enough pairs crowd together, they fall into one shared state that spans the whole object and moves as one.
+Two motes pointing exactly the same way attract, and if they're forced close enough together they bind into a pair. Pairs follow different rules than single motes: **any number of pairs can share the same quantum state**, which single motes can't do. When enough pairs crowd together, they fall into one shared state that spans the whole object and moves as one.
+
+Because both motes in a pair point the same way, every pair carries a direction, and a shared state of pairs points one way as a whole. That's why [Magic Metal](Magic%20Metal.md) is always perfectly lined up. Real superconductors with same-spin pairs exist too (physicists call it triplet pairing; superfluid helium-3 is the best-known case).
 
 That only happens under the conditions that make [Magic Metal](Magic%20Metal.md): iron loaded with lined-up motes far past what the planet's flow gives it, forced into metal under heat and huge pressure. Ordinary iron catches only the flow's scrambled motes, too few and pointing every which way to start a shared state. **There is no Magic Metal without loaded iron**, and nature loads iron only two ways: blood, which does it in weeks, and a native skeleton fossilized against an iron vein, which takes ages (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)).
 
@@ -247,15 +249,15 @@ Using magic takes effort like flexing a muscle: you can only do it for so long, 
 
 Casting through skin is blocked by [Null Metal](Null%20Metal.md#superinsulator). A caster in Null Metal gloves or shackles can't put magic out through their hands.
 
-## Repulsiveness
+## Cling
 
-**Lined-up matter faintly pushes on whatever is near it.** Its motes nudge the motes of nearby things to line up the same way, and motes pointing the same way repel. So any strongly aligned object — Magic Metal on a magic world, a keyed item, a living creature's charged blood — gives off a faint, constant push.
+**Lined-up matter faintly pulls on whatever is near it.** Its motes nudge the motes of nearby things to line up the same way, and motes pointing the same way attract. So any strongly aligned object — Magic Metal on a magic world, a keyed item, a living creature's charged blood — gives off a faint, constant pull, the way a real magnet grabs plain iron.
 
-On its own this force is faint, on the order of a pound. It's rarely strong enough to notice in the moment, but it never stops, and applied for centuries or millennia even a pound of constant push is enough to keep dust from settling on an exposed surface, or to work a weak spot loose (see [Magic Metal — Canyons](Magic%20Metal.md#canyons)).
+On its own this force is faint, on the order of a pound. It's rarely strong enough to notice in the moment, but it never stops. Dust that lands on charged Magic Metal stays, clinging in a fine fur that won't brush off, and grit held pressed against it for centuries cements into a hard crust (see [Magic Metal — Canyons](Magic%20Metal.md#canyons)). Keyed belongings tug faintly toward their owners, and a mage's own tools sit a little more firmly in their hand.
 
-Random, unaligned matter doesn't do this, which is why ordinary rocks and tables sit together quietly. [Null Metal](Null%20Metal.md) can't be lined up at all, so this push doesn't touch it.
+Random, unaligned matter doesn't do this, which is why ordinary rocks and tables sit together quietly. [Null Metal](Null%20Metal.md) can't be lined up at all, so this pull doesn't touch it.
 
-**Flaring** changes the scale entirely. A creature can push a flood of lined-up motes through itself for a brief moment, spiking that same force by orders of magnitude — enough to physically deflect an incoming weapon. This takes skill and can't be sustained; it's a controlled overload of the everyday push, not a different force (see [Casting — Throwing a sword](Casting.md#throwing-a-sword)).
+**Flaring** changes the scale entirely. A creature can push a flood of motes out through itself for a brief moment, spiking the force by orders of magnitude. From the same end of its axis as its own blood, a flare grabs: it pulls loose objects in. From the opposite end, it shoves, enough to physically deflect an incoming weapon. This takes skill and can't be sustained; it's a controlled overload of the everyday force, not a different one (see [Casting — Throwing a sword](Casting.md#throwing-a-sword)).
 
 ## Magic items
 
@@ -281,3 +283,4 @@ Spent magic refills fastest when a creature is nearly empty and slows as it fill
 - **Ancestries.** Do some peoples have bone that aligns better, iron-richer blood, or signatures that sit close together within the group?
 - **Breath.** Real hemoglobin iron changes its spin state when it picks up oxygen. If that change frees a mote, breathing becomes part of casting: fast breathing loosens motes and leads toward a flare, slow breathing gives control.
 - **Fae.** Does Fae's gusting core scramble alignment, so that casting there is unreliable even for masters?
+- **Cold.** Real magnets lose their alignment above a certain temperature and regain it when cooled. If ordinary matter is simply too warm to line itself up, very cold objects might align on their own. Does this happen on [Null](../null/Null.md)?
