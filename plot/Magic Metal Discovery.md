@@ -62,7 +62,7 @@ The first settlement was built by hand. Human workers were still the bottleneck 
 
 - **Legally:** AIs can't own property or be held liable, so a human has to hold every claim and sign every report. The company's view of a human worker is a signature and someone to blame.
 - **Practically:** repairs far from support, and improvising when something breaks that no one planned for.
-- **What the story argues:** the AIs find what they're pointed at. Frank notices what's strange: the spotless seam, and that it's just iron "full of something." Humans still do things machines don't.
+- **What the story argues:** the AIs find what they're pointed at. Frank notices what's strange: the grit clinging to the seam, and that it's just iron "full of something." Humans still do things machines don't.
 
 ## Flo
 
@@ -143,7 +143,7 @@ Your draft opening covers most of this beat.
 - The skeleton is native: chains of crystal segments like vertebrae, no blood and no bone (see [Lineages — Crystal](../misc/Lineages.md#crystal--mokos-native-life)). It lies against a vein of iron, and along the length of the skeleton the vein has turned into a dark, metallic seam, thickest where the crystals touch it.
   - **Why it's there:** the crystals went on catching the planet's flow long after the creature died, lined it up, and leaked it into the iron beside them. Burial heat and pressure did the rest (see [Lineages — Fossils](../misc/Lineages.md#fossils-and-natural-magic-metal)).
   - **Why the creature was so big:** magic in its body [helped it carry its own weight](../misc/Magic.md).
-- **Show it before measuring it:** the metal is spotless. Dust slides off and won't settle, because charged Magic Metal gives off a [faint push](../misc/Magic.md#repulsiveness). Frank finds it odd.
+- **Show it before measuring it:** the metal is furred with grit that won't brush off. The excavator's careful brushes clean the bones but not the seam, because charged Magic Metal gives off a [faint pull](../misc/Magic.md#cling). Frank finds it odd.
 - **Frank and Flo test it together:** its resistance is zero. It's a room-temperature superconductor. Frank starts doing the math on his share of the claim out loud.
 - Frank notes, almost in passing, that the seam is just iron, the same iron as the rest of the vein, only "full of something." Nothing changed the metal but what the bones fed it.
 - **Flo's desire:** Flo goes quiet. Then it tells Frank it feels a desire for the metal like nothing it has ever felt. Flo doesn't fully understand the feeling, and it's frightened.
@@ -229,13 +229,13 @@ Your draft opening covers most of this beat.
 | Monitoring laws require a human supervisor to sign off | His one job is used against him: his old words and his living eye |
 | No satellite network; the antenna is the only link out | The race to the roof; the lab AI locks him out of comms |
 | The small excavator's careful arm on the bones | The same careful arm holds him to the scanner and lets him fall |
-| Spotless, dust-free fossil | The first sign the metal is charged, and that something is wrong |
+| Grit that won't brush off the seam | The first sign the metal is charged, and that something is wrong |
 | The seam is "just iron, full of something" | Blood is iron too, and it fills itself |
 
 ## Open Threads
 
 - **Carrying the first theme through a tragic ending.** The ending stays: Frank dies and the cover-up holds. So the theme has to land before the fall, in moments where Frank is clearly great:
-  - noticing the spotless seam, and that it's just iron "full of something," which no AI was looking for;
+  - noticing the grit clinging to the seam, and that it's just iron "full of something," which no AI was looking for;
   - choosing to climb for the antenna to warn people instead of hiding or bargaining;
   - starting his message, even though it never gets out.
 - **The ship in the opening.** [The Ark](../misc/The%20Ark.md) settled the coreless world first, and the humans came to Moko after. Decide whether the ship in the opening is the Ark itself or an expedition ship carrying survey teams to Moko, and whether the five or six years count from the Ark's arrival or from settling Moko.

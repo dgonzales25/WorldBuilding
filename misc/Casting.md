@@ -29,7 +29,7 @@ Marrow is also why charged bone outlasts the body around it. Naturally occurring
 Charge moves at the speed of blood, so **blood flow sets the current**:
 
 - **Calm heartbeat** — low current, fine control. Delicate work is done slow and steady.
-- **Elevated heartbeat** — high current, heavy output, poor control. This is what a [flare](Magic.md#repulsiveness) is: a heart-driven surge that can't be sustained.
+- **Elevated heartbeat** — high current, heavy output, poor control. This is what a [flare](Magic.md#cling) is: a heart-driven surge that can't be sustained.
 
 Mages train breathing and calm the way archers do, because panic makes for powerful, sloppy magic.
 
@@ -134,8 +134,8 @@ Mages aim by lining a bone up with the target like a barrel — the classic outs
 
 Push and pull are the two ends of the same axis:
 
-- **Push** — send motes pointing the same way as the ones in your bone. Load the target with them and it's repelled.
-- **Pull** — send them pointing the opposite way along your axis. The target is drawn toward your bone. Pulling is a native technique, not a trick. It's a little harder than pushing only because the caster has to send motes pointing against the ones in their own bone, which takes finer control.
+- **Pull** — send motes pointing the same way as the ones in your bone. Load the target with them and it's drawn toward your bone.
+- **Push** — send them pointing the opposite way along your axis. The target is repelled. Pushing is a native technique, not a trick. It's a little harder than pulling only because the caster has to send motes pointing against the ones in their own bone, which takes finer control.
 - **Hold** — load different parts of the target with opposite spins, or balance a push from one bone against a pull from another, pinning an object in place. Expensive to maintain and the hardest of the three.
 
 Null Metal can't be pushed or pulled at all. It has no slots, so there's nothing to line up (see [Null Metal — Unblockable](Null%20Metal.md#unblockable)).
@@ -211,7 +211,7 @@ That waste heat is usable. Forcing motes through a high-resistance object will w
 
 Magic can make a body stronger, and the way it does is by **adding tension between bones**.
 
-Charging muscle directly doesn't work well. Flesh has low capacity, so it barely moves when pushed, and muscle is soft, so a push mostly squishes it. But a muscle's whole job is to pull two bones toward each other across a joint, and bones are rigid, already charged from the marrow, and already the body's focus. So a caster charges the bones on either side of a joint from opposite ends of their own axis, and **the two bones pull toward each other**, exactly the way the muscle does. Charging both from the same end pushes them apart and straightens the joint instead. Either way, magic works as a second muscle alongside the real one.
+Charging muscle directly doesn't work well. Flesh has low capacity, so it barely moves when pushed, and muscle is soft, so a push mostly squishes it. But a muscle's whole job is to pull two bones toward each other across a joint, and bones are rigid, already charged from the marrow, and already the body's focus. So a caster charges the bones on either side of a joint from the same end of their own axis, and **the two bones pull toward each other**, exactly the way the muscle does. Charging them from opposite ends pushes them apart and straightens the joint instead. Either way, magic works as a second muscle alongside the real one.
 
 This is some of the cheapest casting there is:
 
@@ -348,22 +348,22 @@ Every kind of magic can be learned by anyone. There's no inborn gift that opens 
 
 | Kind | Difficulty | Why |
 |---|---|---|
-| Pushing solids | Easiest | Load by touch, line up, repel. A solid keeps its shape, can be charged by touch, and holds its charge once airborne. This is where everyone starts. |
-| Pulling | Easy–moderate | The same as pushing, from the other end of the axis. Sending motes against the ones in your own bone takes finer control (see [Push, pull, and hold](#push-pull-and-hold)). |
+| Pulling solids | Easiest | Load by touch, line up, attract. A solid keeps its shape, can be charged by touch, and holds its charge once airborne. This is where everyone starts: a child's first magic is drawing a pebble to their hand. |
+| Pushing | Easy–moderate | The same as pulling, from the other end of the axis. Sending motes against the ones in your own bone takes finer control (see [Push, pull, and hold](#push-pull-and-hold)). |
 | Range | Grows with training | Every caster starts at a few feet. Reach stretches as the mind holds alignment more steadily and the bones grow denser (see [Range](#range)). |
 | Strengthening the body | Easy–moderate | The crude version happens by reflex. Timing the pull to each muscle, joint by joint, is what takes training (see [Strengthening the body](#strengthening-the-body)). |
 | Liquids | Moderate | Water charges easily but has no shape of its own, and its motes mix and scramble as it flows. Charge spreads through the whole connected body of liquid and drains into anything wet, so the mage has to split off a parcel and keep it together. |
-| Aura reading | Moderate | Reading means quieting your own flow, which takes a calm heart, until you can feel someone else's faint push against your own charge (see [Aura reading](#aura-reading)). |
+| Aura reading | Moderate | Reading means quieting your own flow, which takes a calm heart, until you can feel someone else's faint push or pull against your own charge (see [Aura reading](#aura-reading)). |
 | Contests and keying | Moderate | Reading another signature and outlasting it, or locking an object's alignment so it holds (see [Contests](#contests)). |
 | Plant growth and healing | Hard | The power is easy; the knowledge is not. Speeding the right reactions in the right order is a craft learned from teachers (see [Healing](#healing)). |
 | Gas | Hard | Air has very high resistance and almost no capacity. It scrambles alignment constantly and barely moves when pushed, so a useful gust means lining up a huge volume at once. |
 | Hold | Hard | Balanced pushes and pulls at once, kept steady (see [Push, pull, and hold](#push-pull-and-hold)). |
-| Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a glowing mass, like a concentrated version of magic dust. The motes are lined up, so they all repel each other, and the mass constantly tries to explode outward. Holding it together takes a [hold](#push-pull-and-hold) around something that's fighting back. Any mage could learn it, but few do: the technique is hard to work out alone, and the people who know it rarely teach it. |
+| Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a glowing mass, like a concentrated version of magic dust. The motes are lined up, so they all attract each other: the mass keeps collapsing until its motes are packed too tight to crowd any closer (the same thing that holds up a white dwarf star), and it drags nearby matter into line with it. Shaping it and keeping it from pulling in everything around it takes a [hold](#push-pull-and-hold) around something that's fighting back. Any mage could learn it, but few do: the technique is hard to work out alone, and the people who know it rarely teach it. |
 | Signature forgery | Extremely rare | Turning your own motes to match someone else's axis. Forbidden nearly everywhere (see [Signatures](#signatures)). |
 
 The difficulty follows from the physics, not from who the mage is. Solids are easy because they hold still and hold alignment. Every step down the list adds something the mage has to manage at the same time: a shape that won't stay put, a rival's signature, a living process that can't be rushed, a medium that barely takes a charge, or a balance that has to be held from every side.
 
-So the rare kinds are rare because of knowledge, not talent. A farmhand pushes rocks because pushing is obvious and everyone around them does it. Healing, gas, and plasma each need a method that's hard to discover on your own, so they spread through teachers, schools, and closely kept traditions. A self-taught mage can be very strong and still never learn to heal, simply because no one ever showed them how.
+So the rare kinds are rare because of knowledge, not talent. A farmhand drags stones out of a field because pulling is obvious and everyone around them does it. Healing, gas, and plasma each need a method that's hard to discover on your own, so they spread through teachers, schools, and closely kept traditions. A self-taught mage can be very strong and still never learn to heal, simply because no one ever showed them how.
 
 ### Healing
 
@@ -437,14 +437,14 @@ Rough values for everyday materials. Every object varies — purity, grain, mois
 
 ### Throwing a sword
 
-1. **Charge by touch.** The mage grips the sword and drives lined-up motes in through the palm. No air in the way, and iron has low resistance, so this is fast and barely warms the blade. Holding it doesn't drain it — the mage's own hand is charged at the same level, so the motes have nowhere lower to go.
-2. **Throw and push together.** The mage throws normally, and at release flares along the forearm, lined up behind the blade. Magic amplifies motion that's already happening (see [Magic — Coupling](Magic.md#coupling)), so a real throw plus a push beats a push alone.
+1. **Charge by touch.** The mage grips the sword and drives motes in through the palm from the push end of their axis. No air in the way, and iron has low resistance, so this is fast and barely warms the blade. Holding it doesn't drain it — the mage's own hand is charged at the same level, so the motes have nowhere lower to go. A blade charged this way strains away from the palm, and the mage holds it like a drawn bowstring.
+2. **Throw and push together.** The mage throws normally, and at release flares along the forearm from the same push end, behind the blade. Magic amplifies motion that's already happening (see [Magic — Coupling](Magic.md#coupling)), so a real throw plus a push beats a push alone.
 3. **Flight.** The push falls off fast with distance, so almost all of it happens in the first arm's length — the forearm works like a short gun barrel. Once airborne, the sword holds its charge because air resists so strongly.
 4. **Impact.** The sword's charge dumps into whatever it hits, as a faint sting on top of the blade.
 
 **Recoil** is the same as throwing a sword by hand, plus the push — a braced stance is enough.
 
-**Why defenders can parry it:** once the sword leaves the thrower's hand, nobody is holding it. It arrives still lined up with the thrower's signature, but with no one touching it to defend that alignment. A defender's flare floods it with their own motes at zero distance, wins the [contest](#contests) easily, flips the blade into their own alignment, and pushes it aside. A blade still in an enemy's hand is much harder to turn, because the enemy is holding it.
+**Why defenders can parry it:** once the sword leaves the thrower's hand, nobody is holding it. It arrives still lined up with the thrower's signature, but with no one touching it to defend that alignment. A defender's flare floods it with their own motes at zero distance, wins the [contest](#contests) easily, sets the blade on the push end of their own axis, and shoves it aside. Flaring from the wrong end is the classic beginner's mistake: the blade lines up with the defender's own bones and is pulled straight in. That's why parrying is trained, not instinctive. A blade still in an enemy's hand is much harder to turn, because the enemy is holding it.
 
 A [Null Metal](Null%20Metal.md#unblockable) blade can't be thrown this way at all — it can't take a charge — but for the same reason it can't be parried with magic either.
 
@@ -454,7 +454,7 @@ A [Null Metal](Null%20Metal.md#unblockable) blade can't be thrown this way at al
 
 The boulder is heavy, sitting on the ground, and made of stone.
 
-1. **Charge by touch.** Palms flat on the rock. Stone resists, so charging is slow and warms the surface under the mage's hands.
+1. **Charge by touch.** Palms flat on the rock, charging from the push end of the axis. Stone resists, so charging is slow and warms the surface under the mage's hands.
 2. **Fight the drain.** The whole time, charge bleeds from the boulder into the ground, and the contact scrambles its alignment. Stone's high resistance slows that drain — the same property that makes it slow to charge. On dry ground the mage can build a charge faster than it leaks; on wet ground the boulder bleeds almost as fast as it fills.
 3. **Push.** A short flare through the forearms or a shoulder blade into the rock. Friction with the ground still has to be beaten, so the push has to be strong enough to break it loose, not just nudge it.
 4. **Rock it.** The trick experienced mages use: tip the boulder up onto an edge first, physically or with a small push. Less of it touches the ground, so it drains slower, and the next push lands on a half-charged rock that's already moving.
@@ -483,7 +483,7 @@ The woodcutter isn't moving the axe with magic at all. They're making their own 
 
 A magical jump is a push against the ground, and the mage is the thing that moves.
 
-1. **Charge the ground.** The mage drives lined-up motes down through their leg bones into the patch of ground under their feet.
+1. **Charge the ground.** The mage drives motes from the push end of their axis down through their leg bones into the patch of ground under their feet.
 2. **Push off it.** A flare down the shins and thighs repels the mage from that charged patch. The planet can't move, so all of the force goes into the mage, straight up.
 3. **Land.** The same trick in reverse cushions a fall: charge the ground below and push against it on the way down, bleeding off speed over the last few feet.
 
