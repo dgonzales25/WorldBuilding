@@ -2,11 +2,11 @@
 
 ## Overview
 
-Curtains of colored light that ripple across the night sky near the poles. Auroras aren't magic, since magic makes no light of its own (see [Magic — Glints](Magic.md#glints)), but they show up on the same worlds magic does, because both come from a churning core.
+Curtains of colored light that ripple across the night sky near the poles. Auroras aren't magic, since magic makes no light of its own (see [Magic — Glints](Magic.md#glints)), but they show up on the same worlds magic does, because both come from a hot, churning core.
 
 ## Cause
 
-A churning molten core does two things at once. It makes motes (see [Magic — Source](Magic.md#source)), and its moving molten metal makes the world's magnetic field, the same way Earth's core does. That field catches charged particles streaming from the sun and funnels them down into the upper air near the poles, where they strike the gas and make it glow. Each world's aurora is colored by its own air: on Earth, oxygen glows green and red and nitrogen glows blue and purple.
+A hot, churning core does two things at once. Its heat makes motes (see [Magic — Source](Magic.md#source)), and its moving molten metal makes the world's magnetic field, the same way Earth's core does. That field catches charged particles streaming from the sun and funnels them down into the upper air near the poles, where they strike the gas and make it glow. Each world's aurora is colored by its own air: on Earth, oxygen glows green and red and nitrogen glows blue and purple.
 
 So a world with strong magic has a magnetic field, and a world with a magnetic field has auroras.
 

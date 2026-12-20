@@ -27,7 +27,7 @@ There is no creating material from nothing. Magic can only speed up or strengthe
 
 Motes, glints, and pairs aren't a strange corner of ordinary physics. They're a family of their own, alongside the electrons, quarks, and light of everyday matter. Real physicists search for families like this and call them a **hidden sector**: particles with their own force that touch ordinary matter only weakly. Five things make this one a family:
 
-- **Its own count.** Every mote carries one unit of **mote number**, and the total never changes, the way the total electric charge never does. An antimote counts as minus one (see [Antimotes](#antimotes)). That's the rule behind [motes never being created or destroyed above ground](#motes). The count breaks only under the heat and pressure of a churning planetary core, the one place motes are made (see [Source](#source)). Real physics has the same kind of rule: the number of protons and neutrons in the universe stays fixed everywhere except under extreme conditions, like those just after the Big Bang. A still or solid core never reaches those conditions, which is why [Null](../null/Null.md) makes none.
+- **Its own count.** Every mote carries one unit of **mote number**, and the total never changes, the way the total electric charge never does. An antimote counts as minus one (see [Antimotes](#antimotes)). That's the rule behind [motes never being created or destroyed above ground](#motes). The count breaks only in the heat of a planet's core, the one place hot enough to make motes (see [Source](#source)). Real physics has the same kind of rule: the number of protons and neutrons in the universe stays fixed everywhere except under extreme conditions, like those just after the Big Bang. A cold core never gets hot enough, which is why [Null](../null/Null.md) makes none.
 - **Its own force.** Glints carry a force that only motes feel directly. That's why a magnet doesn't move a lined-up object and magic doesn't move a compass (see [Magic and Magnetism](#magic-and-magnetism)). In real-physics terms, a glint is a very light particle with no spin of its own that carries [tone](#tone) itself. Trading a carrier like that gives exactly the tone rule: same tones attract, opposite tones repel, and nothing twists. Nuclear physicists use a particle of this kind (the a0 meson) in their models of the force between protons and neutrons. Because glints carry tone, trading them can also turn a mote's tone, which is how alignment spreads (see [Alignment](#alignment)). Between any two motes the force is extremely weak, which is the price of glints being so light (see [Glints](#glints)); magic is strong only when huge numbers of motes act together.
 - **A stable lightest member.** The mote is the lightest particle that carries mote number, so it has nothing lighter to turn into and can never decay. An electron is stable for exactly the same reason. Motes only move; they never wear out.
 - **A weak link to ordinary matter.** Without one, motes would pass straight through everything, the way real neutrinos pass through the whole planet. The link is weak but real (physicists call it a **portal**), and everything magic does to matter goes through it: motes settling into [slots](#slots) in an atom's outer electrons, the drag between motes and electrons (see [Magic and Electricity](#magic-and-electricity)), and loose glints being [absorbed as heat](#glints). Because the link is weak, magic and electricity stay separate forces that only meet inside the atoms they share.
@@ -109,21 +109,29 @@ That only happens under the conditions that make [Magic Metal](Magic%20Metal.md)
 
 ## Source
 
-The source of magical energy is the core of the planet. A planet's churning molten core generates motes; a still or solid core makes none. How much magic a world has depends on what its core is doing:
+The source of magical energy is the core of the planet. **Heat is what makes motes**, and only a planet's core is hot enough. What matters is how hot the core is, not whether it's molten: a cold core makes none, and even a solid core would make them if it were hot enough. Real planets have hot solid cores; Earth's inner core is solid and hotter than the liquid around it. How much magic a world has depends on its core:
 
 - [Moko](../moko/Moko.md) — a large, hot, churning core. Strong, steady output.
 - [Null](../null/Null.md) — a cold, solid core. No output of its own; it lives on the trickle drifting over from Moko.
-- [Fae](../solar-system/Fae.md) — a chaotic core that churns in surges and eddies, so its output gusts instead of flowing steadily. This is the physical root of Fae's wild magic.
+- [Fae](../solar-system/Fae.md) — a chaotic core that churns in surges and eddies. Each surge carries hotter material into the deep zone where motes are made, and because output climbs so steeply with heat (see [Steep with heat](#steep-with-heat)), a small swing in temperature makes a large swing in magic. Its output gusts instead of flowing steadily. This is the physical root of Fae's wild magic.
 
-Motes are made under enormous pressure at the core, so the pressure is always higher below than above. The result is a **constant, slow upward flow of motes through the whole planet** and out into space. Life on Moko evolved bathed in that flow the way plants evolved in sunlight.
+### Steep with heat
+
+The process that breaks the count only happens when particles in the core collide hard enough, and the share of collisions that hard climbs steeply with temperature. A little hotter means far more motes; a little cooler means far fewer. Real processes that need a hard enough collision behave the same way. It's why many chemical reactions roughly double in speed with every ten degrees of warming, and why the process that set the universe's count of matter ran only in the first instants after the Big Bang.
+
+### A store that keeps itself full
+
+Any process that makes particles can also run backward. In the core both directions run at once, and they balance at a set fullness: the hotter the core, the fuller it stays. Motes that sink back into the core can be destroyed there.
+
+So the core doesn't push motes out. It's a store that keeps itself full, and everything above it is emptier, so motes run downhill from the core outward, the same way they run from any full store into an emptier one (see [Drawing](#drawing)). As they leave, the core makes more to stay at its level. The result is a **constant, slow upward flow of motes through the whole planet** and out into space. Life on Moko evolved bathed in that flow the way plants evolved in sunlight.
 
 The flow arrives with **random tones**. Raw magic points every which way and belongs to no one; it only does anything once something lines it up.
 
-Because rock conducts (see [Conductors](#conductors)), the crust doesn't hold back the core's output; what limits it is how fast the core makes motes. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
+Because rock conducts (see [Conductors](#conductors)), the crust doesn't hold back the core's output; what sets it is how full the core's heat keeps it. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
 
 Motes that escape into space don't vanish. They drift outward as a thin wind between the worlds. That wind is what Null catches from Moko.
 
-Cores cool over geological time. Moko's output is falling, far too slowly for anyone to notice in a lifetime.
+Cores cool over geological time, and because output is so steep with heat, magic fades faster than the core cools: a core that has lost a small share of its heat makes far fewer motes. Moko's output is falling, still far too slowly for anyone to notice in a lifetime, but its magic will run out long before its core goes cold.
 
 ## Conductors
 
