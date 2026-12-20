@@ -64,13 +64,15 @@ The force always acts along the straight line between the two motes. It pulls or
 
 ### Alignment
 
-Because motes pointing the same way attract, motes packed together inside one object pull each other into line, the same thing that lets a real magnet keep its direction. In ordinary matter, heat and jostling keep scrambling them faster than they can line up, so nothing comes of it on its own. But once something lines an object's motes up, the nudging keeps them that way for a while, and three consequences follow:
+Because motes with the same tone attract, motes packed close together pull each other into line. They do it in **patches**: wherever atoms sit in neat, unbroken rows, the motes along them settle on one shared tone. Each patch picks its tone at random, and an object holds countless patches pointing every which way, so their pushes and pulls cancel and nothing comes of it on its own. Real iron works the same way: it's full of tiny magnetized patches (physicists call them domains), and it only becomes a magnet when something lines them up.
 
-- **A little alignment spreads.** Motes loaded into an object pull the object's own motes into line with them: glints carry tone, so trading them turns each mote's tone toward its neighbors'. A caster doesn't have to fill an object, only line up what's already there.
-- **An object can only point one way.** An object holding motes lined up two different ways can't stay split; it settles on whichever direction dominates, and it snaps over all at once when the balance tips.
-- **Holding is cheaper than taking.** Once an object is lined up, it resists being turned, the way a real magnet resists being flipped back (physicists call this hysteresis). Turning it takes more than matching what's already there.
+Casting lines the patches up, and once they're lined up they stay, because a patch acts as one unit. To turn it back, heat has to flip every mote in it at once. A small patch gets flipped by ordinary jostling all the time; a large one almost never does. It's the same reason the specks on real magnetic tape hold a recording for years, while specks that are too small lose it almost at once. Three consequences follow:
 
-Alignment fades. Heat and contact with random matter slowly scramble it, so a lined-up object drifts back to random unless something keeps it aligned. How fast depends on the material (see [Conductors](#conductors)).
+- **A little alignment spreads.** Motes loaded into an object pull the object's own patches into line with them: glints carry tone, so trading them turns each mote's tone toward its neighbors'. A caster doesn't have to fill an object, only line up what's already there.
+- **An object can only point one way.** An object holding patches lined up two different ways can't stay split. It settles on whichever direction dominates, and when the balance tips, the turned patches pull the rest after them and the whole object snaps over at once.
+- **Holding is cheaper than taking.** Lined-up patches hold each other in line, so turning one against all its neighbors costs far more than matching them. A lined-up object resists being turned, the way a real magnet resists being flipped back (physicists call this hysteresis).
+
+Alignment fades. Heat flips the smallest patches first and the larger ones more slowly, and contact with random matter feeds in motes of random tone, so a lined-up object drifts back to random unless something keeps it aligned. How fast depends on patch size, and patch size depends on how orderly the material is. Metal's long, neat rows grow large patches that hold for a long time. Stone's jumbled grains make small ones that let go quickly. Liquids and air can't keep patches at all, because their atoms never stay put (see [Conductors](#conductors)). [Magic Metal](Magic%20Metal.md) is the far end of the scale: its whole shared state is one patch, and it never lets go.
 
 These rules are what make two casters fighting over the same object a contest (see [Casting — Contests](Casting.md#contests)).
 
@@ -147,7 +149,7 @@ Resistance decides three things:
 
 - **Effort.** Low-resistance objects take a charge and line up easily. High-resistance objects fight every mote pushed into them.
 - **Heat.** Motes forced through resistance dump some of their energy as heat. A stone pushed hard enough glows or cracks before it ever lifts.
-- **How long alignment lasts.** Ordered materials like metal keep their motes lined up longest. Jumbled ones drift back to random quickly.
+- **How long alignment lasts.** Ordered materials like metal grow large patches and keep their motes lined up longest. Jumbled ones make small patches and drift back to random quickly (see [Alignment](#alignment)).
 
 Resistance is only half of how easily something moves with magic; the other half is its [capacity](#slots). See [Casting — Moving Things](Casting.md#4-moving-things).
 
@@ -312,4 +314,4 @@ Spent magic refills fastest when a creature is nearly empty and slows as it fill
 - **Fae.** Does Fae's gusting core scramble alignment, so that casting there is unreliable even for masters?
 - **Antimotes.** Every real particle has an antiparticle. If the core makes motes by breaking the count rather than in mote–antimote pairs, antimotes don't need to exist at all. If they do, a mote meeting one would destroy both in a burst of glints, which would make them rare and dangerous lore.
 - **Heavier motes.** Real families repeat in heavier copies: the electron has the muon and the tau. A heavier, unstable mote could be made in a core and decay long before reaching the surface. Fae's surges or Founder experiments could be where one turns up.
-- **Cold.** Real magnets lose their alignment above a certain temperature and regain it when cooled. If ordinary matter is simply too warm to line itself up, very cold objects might align on their own. Does this happen on [Null](../null/Null.md)?
+- **Cold.** Heat is what flips patches and keeps them small. Real magnets hold their alignment better when cooled, and their patches grow. Very cold objects might hold alignment far longer, or grow patches large enough to line themselves up. Does this happen on [Null](../null/Null.md)?
