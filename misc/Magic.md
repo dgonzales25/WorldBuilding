@@ -13,25 +13,25 @@ Six behaviors define magic, and each one comes out of the particle rules below:
 5. **Magic Metal superconducts** both magic and electricity (see [Magic and Electricity](#magic-and-electricity)).
 6. **Everyone has magic, but using it is trained and learned.** Casting takes both a disciplined mind and a trained body (see [Casting — Mind and Body](Casting.md#2-mind-and-body)).
 
-There is no creating material from nothing. Magic can only speed up or strengthen what's already there: you can't make fire appear, but you can make an existing fire burn hotter and bigger (see [Coupling](#coupling)). It takes magical stamina to do things for a long time or to learn to channel energy quickly. Levitating a small object is easy; levitating a city is impossible.
+There is no creating material from nothing. Magic does two things: it pushes and pulls, and it speeds up or strengthens what's already there. You can't make fire appear in empty air, because there's nothing there to burn, but you can make an existing fire burn hotter and bigger (see [Coupling](#coupling)). It takes magical stamina to do things for a long time or to learn to channel energy quickly. Levitating a small object is easy; levitating a city is impossible.
 
 ## The Particles
 
 | Particle | What it is | What it does |
 |---|---|---|
 | **Mote** | A matter particle, like an electron, that carries a [tone](#tone) | Carries and stores magic energy. Made only in a planet's core. |
-| **Glint** | A force-carrier particle, like a photon | Motes push and pull on each other by trading glints. A loose glint decays into light. |
+| **Glint** | A force-carrier particle, like a photon | Motes push and pull on each other by trading glints. A loose glint flies off until something absorbs it as heat. |
 | **Pair** | Two motes with the same tone, bound together | Found only in [Magic Metal](Magic%20Metal.md). Pairs are what let it superconduct. |
 
 ## The Mote Family
 
 Motes, glints, and pairs aren't a strange corner of ordinary physics. They're a family of their own, alongside the electrons, quarks, and light of everyday matter. Real physicists search for families like this and call them a **hidden sector**: particles with their own force that touch ordinary matter only weakly. Five things make this one a family:
 
-- **Its own count.** Every mote carries one unit of **mote number**, and the total never changes, the way the total electric charge never does. That's the rule behind [motes never being created or destroyed above ground](#motes). The count breaks only under the heat and pressure of a churning planetary core, the one place motes are made (see [Source](#source)). Real physics has the same kind of rule: the number of protons and neutrons in the universe stays fixed everywhere except under extreme conditions, like those just after the Big Bang. A still or solid core never reaches those conditions, which is why [Null](../null/Null.md) makes none.
-- **Its own force.** Glints carry a force that only motes feel directly. That's why a magnet doesn't move a lined-up object and magic doesn't move a compass (see [Magic and Magnetism](#magic-and-magnetism)). In real-physics terms, a glint is a very light particle with no spin of its own that carries [tone](#tone) itself. Trading a carrier like that gives exactly the tone rule: same tones attract, opposite tones repel, and nothing twists. Nuclear physicists use a particle of this kind (the a0 meson) in their models of the force between protons and neutrons. Because glints carry tone, trading them can also turn a mote's tone, which is how alignment spreads (see [Alignment](#alignment)).
+- **Its own count.** Every mote carries one unit of **mote number**, and the total never changes, the way the total electric charge never does. An antimote counts as minus one (see [Antimotes](#antimotes)). That's the rule behind [motes never being created or destroyed above ground](#motes). The count breaks only in the heat of a planet's core, the one place hot enough to make motes (see [Source](#source)). Real physics has the same kind of rule: the number of protons and neutrons in the universe stays fixed everywhere except under extreme conditions, like those just after the Big Bang. A cold core never gets hot enough, which is why [Null](../null/Null.md) makes none.
+- **Its own force.** Glints carry a force that only motes feel directly. That's why a magnet doesn't move a lined-up object and magic doesn't move a compass (see [Magic and Magnetism](#magic-and-magnetism)). In real-physics terms, a glint is a very light particle with no spin of its own that carries [tone](#tone) itself. Trading a carrier like that gives exactly the tone rule: same tones attract, opposite tones repel, and nothing twists. Nuclear physicists use a particle of this kind (the a0 meson) in their models of the force between protons and neutrons. Because glints carry tone, trading them can also turn a mote's tone, which is how alignment spreads (see [Alignment](#alignment)). Between any two motes the force is extremely weak, which is the price of glints being so light (see [Glints](#glints)); magic is strong only when huge numbers of motes act together.
 - **A stable lightest member.** The mote is the lightest particle that carries mote number, so it has nothing lighter to turn into and can never decay. An electron is stable for exactly the same reason. Motes only move; they never wear out.
-- **A weak link to ordinary matter.** Without one, motes would pass straight through everything, the way real neutrinos pass through the whole planet. The link is weak but real (physicists call it a **portal**), and everything magic does to matter goes through it: motes settling into [slots](#slots) in an atom's outer electrons, the drag between motes and electrons (see [Magic and Electricity](#magic-and-electricity)), and loose glints [decaying into light](#glints). Because the link is weak, magic and electricity stay separate forces that only meet inside the atoms they share.
-- **Its own composites.** A [pair](#pairs) is two motes bound together, the way quarks bind into protons. Motes are fermions, like electrons: no two can share a state. Two together make a boson, which can, so pairs can crowd into the one shared state that makes Magic Metal.
+- **A weak link to ordinary matter.** Without one, motes would pass straight through everything, the way real neutrinos pass through the whole planet. The link is weak but real (physicists call it a **portal**), and everything magic does to matter goes through it: motes settling into [slots](#slots) in an atom's outer electrons, the drag between motes and electrons (see [Magic and Electricity](#magic-and-electricity)), and loose glints being [absorbed as heat](#glints). Because the link is weak, magic and electricity stay separate forces that only meet inside the atoms they share.
+- **Its own composites.** A [pair](#pairs) is two motes bound together, the way electrons pair up in a real superconductor. Motes are fermions, like electrons: no two can share a state. Two together make a boson, which can, so pairs can crowd into the one shared state that makes Magic Metal.
 
 ## Motes
 
@@ -41,11 +41,21 @@ Motes, glints, and pairs aren't a strange corner of ordinary physics. They're a 
 
 ### Slots
 
-Motes sit in **slots**: gaps in an atom's outer electrons where a mote can settle. Most atoms have a few. **Iron has an unusual number**, which is why iron matters so much to magic, in [blood](#processing) and in [Magic Metal](Magic%20Metal.md).
+Motes sit in **slots**: gaps in an atom's outer electrons where a mote can settle. Most atoms have a few. **Iron has an unusual number**, which is why iron matters so much to magic, in [blood](#processing) and in [Magic Metal](Magic%20Metal.md). A few rare metals have even more, but they're scarce. Iron is the atom with plenty of slots that's everywhere: in rock, in ore, and in every creature's blood.
 
 How many slots an object has for its weight is its **capacity**: how many of its motes can be lined up, and so how strongly magic can move it for how heavy it is.
 
 [Null Metal](Null%20Metal.md) has no slots at all. It can't hold a mote, can't be lined up, and can't pass magic along.
+
+### Antimotes
+
+Every particle that carries a count has an antiparticle with the opposite count. Real physics allows no exception (the rule behind it is called CPT symmetry), so **antimotes exist**, and each one counts as minus one mote. A mote and an antimote that meet destroy each other, and the count doesn't change, since one plus minus one is zero. Their energy comes out as a burst of glints, which whatever is nearby soaks up as heat.
+
+**Why there are none around.** The core breaks the count unevenly: it makes far more motes than antimotes. Real physics needs the same three things to explain why our universe is made of matter rather than antimatter (Andrei Sakharov listed them in 1967): something that breaks the count, a process that favors one side, and conditions that never settle into balance. The core has all three. It breaks the count, it favors motes, and it never settles, because motes keep streaming up and out of it. The few antimotes it makes land among vastly more motes and are destroyed almost at once. None reach the surface.
+
+**Above ground.** In principle a mote and an antimote can be made together out of enough concentrated energy, the way real matter and antimatter are made in pairs. Nothing above ground concentrates that much energy into magic's particles, and it wouldn't change the count if it did: the new antimote would be surrounded by motes in every slot of everything near it, and would be gone in moments, taking a mote with it.
+
+**How one would behave.** An antimote feels the tone force backward: to every mote around it, it acts as if its tone pointed the opposite way. Real antiprotons do the same with the a0 force from [The Mote Family](#the-mote-family): where it pulls two protons together, it pushes a proton and an antiproton apart.
 
 ## Tone
 
@@ -58,13 +68,15 @@ Every mote carries a **tone**: a direction, but not one in the room. It points i
 
 The force always acts along the straight line between the two motes. It pulls or pushes, but it never twists. It's the one force behind every effect magic has on matter.
 
+**Between two motes it's almost nothing.** One mote pulling on another does far less than anyone could ever feel (see [Glints](#glints) for why). Magic is weak one mote at a time and strong only in bulk, the way gravity is: gravity is the weakest force there is between two particles, yet it holds planets together, because every bit of mass adds to it. Magic adds up the same way, with one difference: only motes with lined-up tones add up. Random tones cancel.
+
 **Why tone isn't a direction in space.** If it were, a mote's direction would turn whenever the thing holding it turned. Tilting an arm would change a caster's signature, and a pushed object would twist around until it was being pulled, the way a real magnet flips over and snaps to another. Because tone doesn't turn, a push stays a push and a signature stays a person's own.
 
 **Why everyday matter is inert:** the motes in a rock, a table, or a body of water have random tones. Every push is cancelled by a pull somewhere else, and nothing happens. **Magic is the act of lining tones up.**
 
 ### Alignment
 
-Because motes with the same tone attract, motes packed close together pull each other into line. They do it in **patches**: wherever atoms sit in neat, unbroken rows, the motes along them settle on one shared tone. Each patch picks its tone at random, and an object holds countless patches pointing every which way, so their pushes and pulls cancel and nothing comes of it on its own. Real iron works the same way: it's full of tiny magnetized patches (physicists call them domains), and it only becomes a magnet when something lines them up.
+Because motes with the same tone attract, motes packed close together pull each other into line. Each pull is faint, but every mote feels the combined pull of all the neighbors around it. They do it in **patches**: wherever atoms sit in neat, unbroken rows, the motes along them settle on one shared tone. Each patch picks its tone at random, and an object holds countless patches pointing every which way, so their pushes and pulls cancel and nothing comes of it on its own. Real iron works the same way: it's full of tiny magnetized patches (physicists call them domains), and it only becomes a magnet when something lines them up.
 
 Casting lines the patches up, and once they're lined up they stay, because a patch acts as one unit. To turn it back, heat has to flip every mote in it at once. A small patch gets flipped by ordinary jostling all the time; a large one almost never does. It's the same reason the specks on real magnetic tape hold a recording for years, while specks that are too small lose it almost at once. Three consequences follow:
 
@@ -80,50 +92,46 @@ These rules are what make two casters fighting over the same object a contest (s
 
 Motes don't push on each other by touching. They trade glints, the way charged particles trade light. A glint is magic's messenger.
 
-- **Glints have a tiny mass.** A force carried by a particle with mass fades sharply past a certain distance (physicists call this a Yukawa force). For glints that distance is very long, far past anything a beginner can reach, so it only sets the absolute ceiling on magic's reach. A caster's actual range depends on their skill (see [Casting — Range](Casting.md#range)).
-- **Loose glints decay into light.** A glint shaken loose with nowhere to go breaks down into a flash of two particles of light (see [Why two](#why-two)). This one rule covers magic dust, [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds, the [Aurora](Aurora.md), and the faint glow along a long-range spell.
-- **Glints absorbed by ordinary matter become heat.** That's where sloppy casting's waste goes.
+- **Glints have a tiny mass.** A force carried by a particle with mass fades sharply past a certain distance (physicists call this a Yukawa force). For glints that distance is very long, well beyond what even the best masters reach, so it only sets the absolute ceiling on magic's reach. The same tiny mass is why a loose glint never breaks down (see below). A caster's actual range depends on their skill (see [Casting — Range](Casting.md#range)).
+- **Their lightness is why magic is weak one mote at a time.** In real physics, a force carrier's own interactions tend to drag its mass up. A carrier can only stay as light as a glint if everything that trades it pulls on it very weakly. So the price of magic's long reach is that a single mote does almost nothing, and every effect magic has comes from huge numbers of lined-up motes acting together (see [Tone](#tone)).
+- **Loose glints don't glow.** A glint shaken loose with nowhere to go flies off until ordinary matter absorbs it. Glints are far too light to break down on their own: a particle this light would outlast the universe before it decayed.
+- **Glints absorbed by ordinary matter become heat.** That's where sloppy casting's waste goes, and why a leaking store is faintly warm.
 
-### Why two
-
-A glint breaks down into two particles of light (photons):
-
-- **Not one.** A glint at rest has energy but no momentum, and a single photon always carries momentum. It can't take the energy away on its own.
-- **Two works.** A glint has no spin of its own (its tone is a different thing), and nothing forbids a spinless particle from decaying into two photons. Real spinless particles do it all the time: the neutral pion and the Higgs boson both decay this way.
-
-Light is the only way out. A glint could also break down into an electron and its antiparticle, but only if it weighed more than the two of them, and glints are far too light.
-
-Three things follow:
-
-- **Glints linger.** The lighter a particle like this is, the more slowly it decays, and the slowdown is steep. Glints are extremely light (that's why their reach is so long), so a loose glint travels a long way before it flashes. That's why a long-range spell leaves a glow strung out along its whole path, and why glints reach high enough into the sky to make the [Aurora](Aurora.md).
-- **The light comes from the glint's motion.** A glint weighs so little that a resting one has almost no energy to give. The light in a flash is the energy the glint was knocked loose with. A moving glint's two photons split that energy unevenly, more to the one thrown forward and less to the one thrown back, and the split comes out different every time. So a glint's own flash is a soft, whitish smear, not one clean color.
-- **The colors come from what glints hit.** Colored magic light comes from the matter glints strike, which glows in its own colors, just as a real aurora's greens and reds come from the oxygen in the air rather than from whatever hits it. [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds glow green because of their own chemistry, each world's aurora is colored by its own air, and [Fae's](../solar-system/Fae.md) is colored strangely because its air and surges are strange.
+**Magic makes no light of its own.** You never see magic itself, only what it moves and what it heats.
 
 ## Pairs
 
-Two motes with exactly the same tone attract, and if they're forced close enough together they bind into a pair. Pairs follow different rules than single motes: **any number of pairs can share the same quantum state**, which single motes can't do. When enough pairs crowd together, they fall into one shared state that spans the whole object and moves as one.
+Two motes with exactly the same tone attract, but the pull between two alone is far too weak to hold them together. Packed into a dense enough crowd, they pair up anyway. That's real physics: Leon Cooper showed in 1956 that in a dense crowd of particles like these, any attraction, however faint, binds them into pairs, and it's how electrons pair up in real superconductors. Pairs follow different rules than single motes: **any number of pairs can share the same quantum state**, which single motes can't do. When enough pairs crowd together, they fall into one shared state that spans the whole object and moves as one.
 
-Because both motes in a pair have the same tone, every pair carries that tone, and a shared state of pairs has one tone as a whole. That's why [Magic Metal](Magic%20Metal.md) is always perfectly lined up. Real physics has pairs that keep a shared direction too: in superfluid helium-3, atoms pair up with their spins pointing the same way, and the pairs still share one state.
+Because both motes in a pair have the same tone, every pair carries that tone, and a shared state of pairs has one tone as a whole. That's why [Magic Metal](Magic%20Metal.md) is always perfectly lined up. Real physics has pairs like this. Inside neutron stars, neutrons, which all share the same isospin, pair up with their ordinary spins opposite and fall into one shared state. That's the same sturdy kind of pair Magic Metal has (see [Magic Metal — Why it holds up](Magic%20Metal.md#why-it-holds-up)).
 
 That only happens under the conditions that make [Magic Metal](Magic%20Metal.md): iron loaded with lined-up motes far past what the planet's flow gives it, forced into metal under heat and huge pressure. Ordinary iron catches only the flow's scrambled motes, too few and pointing every which way to start a shared state. **There is no Magic Metal without loaded iron**, and nature loads iron only two ways: blood, which does it in weeks, and a native skeleton fossilized against an iron vein, which takes ages (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)).
 
 ## Source
 
-The source of magical energy is the core of the planet. A planet's churning molten core generates motes; a still or solid core makes none. How much magic a world has depends on what its core is doing:
+The source of magical energy is the core of the planet. **Heat is what makes motes**, and only a planet's core is hot enough. What matters is how hot the core is, not whether it's molten: a cold core makes none, and even a solid core would make them if it were hot enough. Real planets have hot solid cores; Earth's inner core is solid and hotter than the liquid around it. How much magic a world has depends on its core:
 
 - [Moko](../moko/Moko.md) — a large, hot, churning core. Strong, steady output.
 - [Null](../null/Null.md) — a cold, solid core. No output of its own; it lives on the trickle drifting over from Moko.
-- [Fae](../solar-system/Fae.md) — a chaotic core that churns in surges and eddies, so its output gusts instead of flowing steadily. This is the physical root of Fae's wild magic.
+- [Fae](../solar-system/Fae.md) — a chaotic core that churns in surges and eddies. Each surge carries hotter material into the deep zone where motes are made, and because output climbs so steeply with heat (see [Steep with heat](#steep-with-heat)), a small swing in temperature makes a large swing in magic. Its output gusts instead of flowing steadily. This is the physical root of Fae's wild magic.
 
-Motes are made under enormous pressure at the core, so the pressure is always higher below than above. The result is a **constant, slow upward flow of motes through the whole planet** and out into space. Life on Moko evolved bathed in that flow the way plants evolved in sunlight.
+### Steep with heat
+
+The process that breaks the count only happens when particles in the core collide hard enough, and the share of collisions that hard climbs steeply with temperature. A little hotter means far more motes; a little cooler means far fewer. Real processes that need a hard enough collision behave the same way. It's why many chemical reactions roughly double in speed with every ten degrees of warming, and why the process that set the universe's count of matter ran only in the first instants after the Big Bang.
+
+### A store that keeps itself full
+
+Any process that makes particles can also run backward. In the core both directions run at once, and they balance at a set fullness: the hotter the core, the fuller it stays. Motes that sink back into the core can be destroyed there.
+
+So the core doesn't push motes out. It's a store that keeps itself full, and everything above it is emptier, so motes run downhill from the core outward, the same way they run from any full store into an emptier one (see [Drawing](#drawing)). As they leave, the core makes more to stay at its level. The result is a **constant, slow upward flow of motes through the whole planet** and out into space. Life on Moko evolved bathed in that flow the way plants evolved in sunlight.
 
 The flow arrives with **random tones**. Raw magic points every which way and belongs to no one; it only does anything once something lines it up.
 
-Because rock conducts (see [Conductors](#conductors)), the crust doesn't hold back the core's output; what limits it is how fast the core makes motes. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles, see [Aurora](Aurora.md)) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
+Because rock conducts (see [Conductors](#conductors)), the crust doesn't hold back the core's output; what sets it is how full the core's heat keeps it. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
 
 Motes that escape into space don't vanish. They drift outward as a thin wind between the worlds. That wind is what Null catches from Moko.
 
-Cores cool over geological time. Moko's output is falling, far too slowly for anyone to notice in a lifetime.
+Cores cool over geological time, and because output is so steep with heat, magic fades faster than the core cools: a core that has lost a small share of its heat makes far fewer motes. Moko's output is falling, still far too slowly for anyone to notice in a lifetime, but its magic will run out long before its core goes cold.
 
 ## Conductors
 
@@ -162,11 +170,15 @@ Conducting and storing are different things.
 - **Free motes** hop through conductors and spread themselves out quickly, the way current runs through a wire. A flare is free motes, and it drains into whatever it touches.
 - **Trapped motes** sit in protected slots: pockets where an atom is held apart from its neighbors, so the mote inside isn't knocked loose and its tone isn't scrambled. The iron in blood, caged in hemoglobin, is the most important trap there is (see [Processing](#processing)). Some crystals have them too. Trapped motes leak out at their own slow rate no matter what the object is touching, which is why an enchanted sword lying on the ground keeps its enchantment.
 
-Trapped motes leak at a rate based on how full the store is: a fuller store pushes outward harder, so it leaks faster. A charged item loses a lot early and less and less over time, and the more someone or something stores, the more it radiates. That radiation can be measured to gauge someone's magical reserves. In living creatures it's called an aura (see [Casting — Aura reading](Casting.md#aura-reading)).
+Trapped motes leak one at a time. A mote in a trap can't climb over the trap's wall, but it can slip through it, the way real particles tunnel through barriers (see [Tunneling](#tunneling)). Every trapped mote has the same small chance of slipping out in any given moment. That chance doesn't depend on how full the store is or what it's touching, and nothing is pushing the motes out: lined-up motes attract each other, so if anything a full store holds itself together. Three things follow:
 
-When a mote breaks free of a trap it throws off a glint, which usually decays into a flash of light (see [Glints](#glints)). This one rule is behind [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds glowing as they discharge, the [Aurora](Aurora.md), and magic dust.
+- **A charged item loses a lot early, then less and less.** Every mote has the same chance, so the more motes there are, the more slip out each hour. Every trap has a **half-life**: the time it takes to lose half its charge, then half of what's left, and so on. Real radioactive atoms empty out this way for the same reason. George Gamow showed in 1928 that one common kind of radioactivity is particles tunneling out of the nucleus.
+- **Tighter traps last far longer.** A slightly thicker wall makes slipping through it far less likely, so half-lives range from moments to ages. Crystal traps are among the tightest (see [Lineages — Crystal bones](Lineages.md#crystal-bones)); a potion fades much sooner. Real half-lives span the same kind of range, from a split second to billions of years.
+- **The more stored, the more radiates.** That radiation can be measured to gauge someone's magical reserves. In living creatures it's called an aura (see [Casting — Aura reading](Casting.md#aura-reading)).
 
-**Magic dust:** a flare pushes motes out without a focus. Those loose motes latch onto air and floating dust, shed glints that glow briefly, and scatter. The dust disappears because the motes leak back into the background.
+When a mote breaks free of a trap it throws off a glint, which whatever is nearby soaks up as heat (see [Glints](#glints)). That's why [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) stay warm.
+
+**Magic dust:** a flare pushes motes out without a focus. Those loose motes latch onto floating dust, and because they come from one creature's blood they share its tone, so the charged grains pull together into a drifting haze that clings to clothes and skin. The haze falls apart and settles as the motes leak back into the background.
 
 [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) are geodes whose crystal traps are packed far past stable. Cracking one breaks the traps all at once.
 
@@ -176,10 +188,10 @@ Magic and electricity are separate forces, but they meet **inside the atoms they
 
 In ordinary matter this drag is wasted. The jostles point every which way, the electrons are shoved at random, and nearly all of it turns into heat — nothing anyone would notice except as a little extra warmth.
 
-In [Magic Metal](Magic%20Metal.md) it's different. The pairs sit in the iron's electron shells and push the metal's own electrons into pairs as well. **Paired electrons are exactly how real superconductors carry current with zero resistance.** In real materials, the forces pairing electrons are so weak that only extreme cold keeps them together; in Magic Metal the magic force holds them, so it superconducts electricity at room temperature. Because the motes and the electrons are bound together, a flow of one drags the other cleanly. It is the one material where the two forces can usefully drive each other (see [Magic Metal — The bridge](Magic%20Metal.md#the-bridge-between-magic-and-electricity)):
+In [Magic Metal](Magic%20Metal.md) it's different. The pairs sit in the iron's electron shells and push the metal's own electrons into pairs as well. **Paired electrons are exactly how real superconductors carry current with zero resistance.** In real materials, the forces pairing electrons are so weak that only extreme cold keeps them together; in Magic Metal the pull of the whole shared state holds them, every pair in it acting together, so it superconducts electricity at room temperature. Because the motes and the electrons are bound together, a flow of one drags the other cleanly. It is the one material where the two forces can usefully drive each other (see [Magic Metal — The bridge](Magic%20Metal.md#the-bridge-between-magic-and-electricity)):
 
 - **Magic into electricity** — motes fed through Magic Metal drag electrons into a current. This is a Founder **reactor**.
-- **Electricity into magic** — current run through Magic Metal drags motes along. This is an electric **pump**. It can move, concentrate, and line up motes, but never make them; only a planet's core does that (see [Motes](#motes)).
+- **Electricity into magic** — current run through Magic Metal drags motes along. This is an electric **pump**. It can move and concentrate motes, but never make them; only a planet's core does that (see [Motes](#motes)). A current carries no tone, so a pump can't line motes up by itself. It can only copy a tone from a master piece of Magic Metal (see [Magic Metal — Pumps](Magic%20Metal.md#pumps--electricity-into-magic)).
 
 Outside Magic Metal, the drag only matters at enormous currents:
 
@@ -191,6 +203,8 @@ What doesn't happen: the drag needs both flows in the same conductor. [Null Meta
 ## Magic and Magnetism
 
 Tone behaves a lot like the spins that make real magnets: lined-up tones add together, and an object can hold a direction. But a magnet's spins point in real space and tones don't, and it's a separate force. **A magnet doesn't move a lined-up object, and magic doesn't move a compass needle.** Ordinary electricity and magnetism still exist alongside magic and work as they always do. The only place the two forces meet is inside matter carrying both flows at once (see [Magic and Electricity](#magic-and-electricity)).
+
+**The one exception is [Magic Metal](Magic%20Metal.md), and the reason is electricity, not magic.** Magic Metal superconducts electricity, and anything that superconducts electricity pushes magnetic fields out of itself, so a magnet floats above it (see [Magic Metal — Magnets](Magic%20Metal.md#magnets)).
 
 ## Drawing
 
@@ -233,9 +247,9 @@ In the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) this is a working r
 
 ## Coupling
 
-Magic can only feed something that is already happening — a reaction that's running, an object that's moving, a force already at work. Magic amplifies; it doesn't start things.
+Besides pushing and pulling, which works on anything with slots, still or moving (see [Casting — Moving Things](Casting.md#4-moving-things)), everything magic does to matter is feeding something already there: a reaction that can run, an object that's moving, a force already at work. Magic never creates matter, and it never makes a reaction go that couldn't go on its own.
 
-Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air has nothing for the motes to couple to, so no fire appears. A sword swing is already moving, so motes can make it hit harder. This is why every spell needs a source.
+Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air has nothing for the motes to couple to, so no fire appears. Heating kindling until it catches doesn't break the rule, because the kindling was always able to burn (see [Casting — Heating](Casting.md#heating)). A sword swing is already moving, so motes can make it hit harder. This is why every spell needs a source.
 
 ### Tunneling
 
@@ -246,7 +260,7 @@ This is what healing and plant growth are:
 - **Healing** is speeding up the body's own repair reactions in the right order: clotting, then knitting tissue, then rebuilding.
 - **Plant growth** is speeding up photosynthesis and cell division.
 - **Getting it wrong is dangerous.** Speeding the wrong reaction burns, poisons, or causes tumors and wild overgrowth.
-- **Nothing comes from nothing.** Magic only speeds reactions that could already happen. A healed patient's body pays the material cost, so patients wake starving and thin. A plant still needs water, soil, and light, and forced crops strip a field.
+- **Nothing comes from nothing.** Magic only speeds reactions that could already happen. Real catalysts work the same way: they change how fast a reaction goes, never whether it can. A healed patient's body pays the material cost, so patients wake starving and thin. A plant still needs water, soil, and light, and forced crops strip a field.
 
 This is why healing and growth are learned rather than instinctive: the power is easy, but knowing which reactions to push, and in what order, is not. See [Casting — Healing](Casting.md#healing).
 
@@ -312,6 +326,5 @@ Spent magic refills fastest when a creature is nearly empty and slows as it fill
 - **Ancestries.** Do some peoples have bone that aligns better, iron-richer blood, or signatures that sit close together within the group?
 - **Breath.** Real hemoglobin iron changes its spin state when it picks up oxygen. If that change frees a mote, breathing becomes part of casting: fast breathing loosens motes and leads toward a flare, slow breathing gives control.
 - **Fae.** Does Fae's gusting core scramble alignment, so that casting there is unreliable even for masters?
-- **Antimotes.** Every real particle has an antiparticle. If the core makes motes by breaking the count rather than in mote–antimote pairs, antimotes don't need to exist at all. If they do, a mote meeting one would destroy both in a burst of glints, which would make them rare and dangerous lore.
 - **Heavier motes.** Real families repeat in heavier copies: the electron has the muon and the tau. A heavier, unstable mote could be made in a core and decay long before reaching the surface. Fae's surges or Founder experiments could be where one turns up.
 - **Cold.** Heat is what flips patches and keeps them small. Real magnets hold their alignment better when cooled, and their patches grow. Very cold objects might hold alignment far longer, or grow patches large enough to line themselves up. Does this happen on [Null](../null/Null.md)?

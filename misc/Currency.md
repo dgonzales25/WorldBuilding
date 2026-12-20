@@ -66,7 +66,7 @@ Banks exist for this reason as much as for safety: a vault full of waking money 
 
 Magic Metal [can be diluted but can't be combined](Magic%20Metal.md#forging) with Magic Metal from a different source. Every coin is struck from one source, so:
 
-- **Breaking is easy.** A Korum can be melted down and diluted into ten Decums, or ten thousand Demillums.
+- **Breaking is easy.** A Korum can be ground down and diluted into ten Decums, or ten thousand Demillums.
 - **Building is impossible.** Melt a thousand Dustbits from a thousand different heats and you get a thousand separate specks that will never join. No pile of small coins ever becomes a Korum.
 
 Every large piece of Magic Metal that will ever exist on Moko already exists, in Founder relics, canyon conduit, and the few Korums still in circulation. Each one broken into change is gone for good. The top of the scale only ever shrinks.
@@ -77,7 +77,7 @@ The result is that wealth is old. The houses that hold Korums today are the old 
 
 ### Heats
 
-Coins struck in the same heat share a source, which means they *can* be recombined. A Founder mint run was stamped with a heat-mark, and anyone who gathers enough coins with the same mark can melt them back into one larger piece of Magic Metal.
+Coins struck in the same heat share a source, which means they *can* be recombined. A Founder mint run was stamped with a heat-mark, and anyone who gathers enough coins with the same mark can melt off the base metal and press the grit back into one larger piece of Magic Metal (see [Magic Metal — Forging](Magic%20Metal.md#forging)).
 
 Most heats were scattered across the continent thousands of years ago. Tracking one down coin by coin is slow, expensive, and the only way left to grow a piece of Magic Metal. Collectors who do it rarely say why, and anyone seen buying up one heat-mark at a premium is assumed to be building a weapon.
 
