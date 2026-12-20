@@ -18,7 +18,7 @@ The particle rules are the same for everyone (see [Magic](Magic.md)): motes rise
 | **Intake** | Skin | Roots | Skin, carried to the crystals by water | Contact and eating |
 | **Focus** | Bone | Wood grain, thorns | The same crystals | Varies |
 | **Control** | Nerves and heartbeat; trained or reflex | Slow electrical reflex only | Muscles straining the crystals | Varies |
-| **Signature** | Collagen twist; drifts, can jump | Grain angle; shared by clones | Crystal axis, shared by the whole skeleton; fixed for life | — |
+| **Signature** | Seeded from the mother's blood; drifts, can jump | Seeded from the parent's sap; shared by clones | Seeded crystal to crystal; fixed for life | — |
 | **In one word** | Pump | Spring | Flex | Borrow |
 
 ## Blood is Earth's
@@ -70,10 +70,10 @@ Wood is built from cellulose fibers that are partly crystalline, laid down in a 
 
 ### Signature — grown, and shared by clones
 
-The angle of those cellulose fibers is real and varies from plant to plant. It's set by the plant's genes and by how it grew: a tree that leans or fights the wind lays down wood with a different fiber angle on its stressed side. That angle is the plant's [signature](Casting.md#signatures).
+Grain can't set a tone any more than bone can; only charge can (see [Casting — Signatures](Casting.md#signatures)). Each layer of wood traps a little charge as it's laid down and locks in the tone of the sap flowing past it. A seed forms on its parent, filled with the parent's sap, so a seedling starts near its parent's tone. That tone is the plant's [signature](Casting.md#signatures).
 
-- **It drifts year by year.** Each growth ring is laid down a little differently, so a tree's signature wanders slowly over its life, like a person's.
-- **Clones share it.** A cutting, a runner, or a graft carries its parent's wood pattern. An orchard grafted from one tree is effectively one signature, which is why grafted orchards are the easiest crops for a grower to work: everything answers the same way.
+- **It drifts year by year.** Each growth ring is laid down in that year's sap, carrying whatever charge the plant caught, so a tree's signature wanders slowly over its life, like a person's.
+- **Clones share it.** A cutting, a runner, or a graft carries its parent's wood, and its new wood grows in sap that has passed through the old. An orchard grafted from one tree is effectively one signature, which is why grafted orchards are the easiest crops for a grower to work: everything answers the same way.
 - **Grafts run a fever.** A scion grafted onto rootstock of a different signature takes charge pointing the wrong way through the join, and has to turn all of it. Mismatched grafts run warm and take slowly, the plant version of a [blood debt](Casting.md#signatures).
 
 ### Control — reflex only
@@ -139,7 +139,7 @@ A chain of crystal segments grown in line works like a single long channel, the 
 
 ### Signature — fixed for life
 
-Each new segment, and each new layer on an old one, grows seeded from the crystal next to it and follows its axis. So **the whole skeleton shares one signature, and it barely moves over a native's whole life.** A broken segment regrows seeded from its neighbors and comes back on the same axis, so a native's signature can't jump the way a badly broken bone shifts a person's. The break itself is still bad: a cracked segment dumps its charge into the flesh around it in one painful burst.
+Each new segment, and each new layer on an old one, grows seeded from the crystal next to it and locks in the tone of the charge that crystal holds. A young native's first crystal grows in its parent's charge, so it starts near its parent's tone. So **the whole skeleton shares one signature, and it barely moves over a native's whole life.** A broken segment regrows seeded from its neighbors and comes back on the same axis, so a native's signature can't jump the way a badly broken bone shifts a person's. The break itself is still bad: a cracked segment dumps its charge into the flesh around it in one painful burst.
 
 The layers can be read. A cut segment shows its growth rings, and someone who knows natives can tell an animal's age from them.
 

@@ -119,7 +119,7 @@ Bone is made of tiny mineral crystals laid along collagen fibers. In a long bone
 
 ### Bone as a tone filter
 
-As motes pass down the bone's crystal lanes, the crystal turns their [tones](Magic.md#tone) to match its own axis, the way a polarizing filter lines up light. **Motes leave the bone lined up along the caster's axis**: either in the caster's own tone or in its exact opposite. That axis is the caster's [signature](#signatures).
+Bone crystal holds trapped motes of its own, all on one tone, locked in as the crystal grew (see [Signatures](#signatures)). Motes passing down the crystal's lanes are pulled into line with that tone. **Motes leave the bone lined up along the caster's axis**: either in the caster's own tone or in its exact opposite, never in between. Real spinning particles behave the same way: sent past a magnet, each one comes out pointing either with the field or against it, and nothing in between (this is the Stern–Gerlach experiment). That axis is the caster's [signature](#signatures).
 
 **The nerves pick the end.** The steady charge the nerves keep on the bone (see [Mind and Body](#2-mind-and-body)) has a direction. The usual direction sends motes out in the caster's own tone; reversing it sends the opposite tone. The reversed pattern is less practiced, which is why pushing takes finer control than pulling (see [Push, pull, and hold](#push-pull-and-hold)).
 
@@ -154,20 +154,23 @@ Null Metal can't be pushed or pulled at all. It has no slots, so there's nothing
 
 Every person's bones turn motes toward **one tone that is theirs alone**. That tone and its exact opposite make an axis, and that axis is their signature: their own tone is the pull end, its opposite the push end. Because tone isn't a direction in space, a signature doesn't change when a person moves. Every bone in the body carries the same one, in any posture.
 
-**Where it comes from.** Collagen is a twisted triple helix, and bone crystal grows along it with a slight twist. That twist is set while a person grows, by their genes, their diet, and the stresses their bones grew under. It's never the same in two people. What sets the tone is the crystal's fine makeup, not which way the bone points, and every bone in a body grows from the same blood and genes, so they all filter to the same tone. Since blood is born in the marrow, a person's blood carries their axis too.
+**Where it comes from.** Only motes can set a tone. A bone's shape and chemistry are directions in real space or no direction at all, and tone doesn't live in real space (see [Magic — Tone](Magic.md#tone)). So a signature isn't written in the bone's structure. It's written in the charge the bone holds: bone crystal traps a few motes as it forms and locks in whatever tone the charge around it has.
+
+- **It starts in the womb.** A baby's first bones form bathed in its mother's blood, which carries her axis, so they lock in a tone close to hers. Not exactly hers: the planet's random flow mixes in, and once the baby's own marrow takes over, the rest of its bones grow in its own blood. Every new bit of bone grows in blood that has just passed through the bones already there, so the whole skeleton settles on one tone.
+- **Blood carries it.** Blood is made in the marrow and runs through the bones constantly, which keeps its charge lined up on the same axis (see [Magic — Drawing](Magic.md#drawing)).
 
 **How it changes:**
 
-- **It's inherited, partly.** Relatives have nearby axes. Identical twins are close enough to be nearly interchangeable.
-- **It drifts.** Bone keeps rebuilding itself, so a signature slowly wanders over the years.
-- **It can jump.** A badly broken bone heals with new crystal, and a major break can shift a signature noticeably. A soldier can come home from a war and find that things they once owned no longer recognize them.
+- **It runs in the mother's line.** Children land near their mother's axis, so relatives on the mother's side have nearby axes, and a family's signature wanders a little further each generation. A father passes on none of it. Twins grew in the same blood at the same time, so twins of any kind, identical or not, are close enough to be nearly interchangeable.
+- **It drifts.** Bone keeps rebuilding itself, and new crystal locks in the tone of the blood around it at the time. Charge the body hasn't finished turning into line, from drawing or a transfusion, nudges it, so a signature slowly wanders over the years.
+- **It can jump.** A badly broken bone heals with a large mass of new crystal, laid down fast in blood flooded with whatever charge was around: a healer's, a transfusion's, the stray charge of a fight. That new bone can lock in a tone well off the old one, and the blood running between bones drags the rest of the skeleton part of the way toward it. A major break can shift a signature noticeably. A soldier can come home from a war and find that things they once owned no longer recognize them.
 - **It's very hard to fake.** Most people can't change their axis at all. Imitating another person's signature is a rare and forbidden master skill.
 
 **In practice:**
 
 - **Forensics.** Objects charged in a fight or a crime still carry the caster's signature for a while. A trained reader can match a spell to a person.
 - **Forgers.** Someone who can match another's signature can take their keyed items, open their signature locks, and frame them at a crime scene. Every power in the world wants such a person, or wants them dead.
-- **Blood debt.** A transfusion fills a mage with charge on someone else's axis. Their body has to turn all of it into line as it circulates, which runs a fever for days. A close relative's blood works best.
+- **Blood debt.** A transfusion fills a mage with charge on someone else's axis. Their body has to turn all of it into line as it circulates, which runs a fever for days. Blood from the mother's side of the family works best.
 
 ## 4. Moving Things
 
