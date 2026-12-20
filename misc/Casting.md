@@ -398,7 +398,7 @@ Those leaking motes are lined up with their owner's signature, so someone else's
 
 #### Strength
 
-A fuller store pushes outward harder, so **the bigger someone's reserve, the stronger their aura.** That makes the aura the most direct way to gauge how powerful someone is.
+Every stored mote has the same small chance of leaking (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)), so **the bigger someone's reserve, the stronger their aura.** That makes the aura the most direct way to gauge how powerful someone is.
 
 - **An ordinary person** gives off a faint, even aura that nobody notices without training.
 - **A trained mage** has a noticeably denser and more tightly aligned one. Other trained casters can pick it out across a room.
