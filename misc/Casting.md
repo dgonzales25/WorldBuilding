@@ -2,7 +2,7 @@
 
 ## Overview
 
-Casting is how a living body turns stored motes into a directed spell. The blood carries the charge, the marrow holds the reserve, the heart sets the current, the bones aim it and line it up, and the mind holds the whole thing steady. Everything here runs on the rules in [Magic](Magic.md): motes that push or pull depending on how their spins point, and everything but [Null Metal](Null%20Metal.md) conducts with its own resistance.
+Casting is how a living body turns stored motes into a directed spell. The blood carries the charge, the marrow holds the reserve, the heart sets the current, the bones aim it and line it up, and the mind holds the whole thing steady. Everything here runs on the rules in [Magic](Magic.md): motes that push or pull depending on how their tones point, and everything but [Null Metal](Null%20Metal.md) conducts with its own resistance.
 
 Everyone is born with this anatomy, so everyone has magic. What separates a mage from everyone else is **voluntary** control of it. Warriors and barbarians run the same machinery **reflexively** — adrenaline throws the switches for them, which is why a fighter can hit harder with magic without ever knowing they're using it (see [Strengthening the body](#strengthening-the-body)).
 
@@ -83,9 +83,9 @@ In untrained creatures the same gates are thrown by fear and fury instead of wil
 
 #### Holding the alignment
 
-Bone is piezoelectric in real life: squeeze it and it makes a small electric charge, and a charge across it makes it flex. The membrane wrapped around every bone is packed with nerves. A caster's nerves keep up a steady, fine pattern of signals into that membrane, and the tiny charge it creates keeps the bone's crystal lanes tight and its [spin filter](#bone-as-a-spin-filter) steady.
+Bone is piezoelectric in real life: squeeze it and it makes a small electric charge, and a charge across it makes it flex. The membrane wrapped around every bone is packed with nerves. A caster's nerves keep up a steady, fine pattern of signals into that membrane, and the tiny charge it creates keeps the bone's crystal lanes tight and its [tone filter](#bone-as-a-tone-filter) steady.
 
-**Concentration is literally the steadiness of those signals.** Pain, panic, fatigue, or distraction make them jitter, the filter wobbles, and motes leave with scattered spins that partly cancel. A distracted caster still puts out power; it just doesn't do much.
+**Concentration is literally the steadiness of those signals.** Pain, panic, fatigue, or distraction make them jitter, the filter wobbles, and motes leave with scattered tones that partly cancel. A distracted caster still puts out power; it just doesn't do much.
 
 #### Knowing what to do
 
@@ -111,15 +111,17 @@ In a fight the two halves pull against each other. Exertion and fear push the he
 
 ## 3. Projection and Aiming — Bones as Foci
 
-Released motes flood into everything nearby with scrambled spins; the skill of magic is steering them and lining them up (see [Magic — Casting](Magic.md#casting)). The body's built-in focus is bone, and it does two jobs at once.
+Released motes flood into everything nearby with scrambled tones; the skill of magic is steering them and lining them up (see [Magic — Casting](Magic.md#casting)). The body's built-in focus is bone, and it does two jobs at once.
 
 ### Bones as channels
 
 Bone is made of tiny mineral crystals laid along collagen fibers. In a long bone those crystals line up along the bone's length. Particles fired down a crystal's lanes pass straight through without scattering, which is a real effect (it's called channeling). **A long bone works like a gun barrel.** Charged blood surging through it drives motes along its length, and they leave the bone's end as a directed beam. A flare with no bone lined up has no path, sprays in every direction, and ends up as magic dust.
 
-### Bone as a spin filter
+### Bone as a tone filter
 
-As motes pass down the bone's crystal lanes, the crystal turns their spins to match its own axis, the way a polarizing filter lines up light. **Motes leave the bone lined up along the caster's axis**, pointing one way along it or the other. That axis is the caster's [signature](#signatures).
+As motes pass down the bone's crystal lanes, the crystal turns their [tones](Magic.md#tone) to match its own axis, the way a polarizing filter lines up light. **Motes leave the bone lined up along the caster's axis**: either in the caster's own tone or in its exact opposite. That axis is the caster's [signature](#signatures).
+
+**The nerves pick the end.** The steady charge the nerves keep on the bone (see [Mind and Body](#2-mind-and-body)) has a direction. The usual direction sends motes out in the caster's own tone; reversing it sends the opposite tone. The reversed pattern is less practiced, which is why pushing takes finer control than pulling (see [Push, pull, and hold](#push-pull-and-hold)).
 
 ### Bone geometry
 
@@ -130,13 +132,15 @@ As motes pass down the bone's crystal lanes, the crystal turns their spins to ma
 
 Mages aim by lining a bone up with the target like a barrel — the classic outstretched-arm stance. Muscle tension and the nerve signals along the bone's outer membrane shape how tight the beam is and how cleanly it holds its alignment, which decides how far it reaches (see [Range](#range)).
 
+Aiming decides where the motes go. Once the target is loaded, the push or pull always acts along the straight line between the casting bone and the target.
+
 ### Push, pull, and hold
 
 Push and pull are the two ends of the same axis:
 
-- **Pull** — send motes pointing the same way as the ones in your bone. Load the target with them and it's drawn toward your bone.
-- **Push** — send them pointing the opposite way along your axis. The target is repelled. Pushing is a native technique, not a trick. It's a little harder than pulling only because the caster has to send motes pointing against the ones in their own bone, which takes finer control.
-- **Hold** — load different parts of the target with opposite spins, or balance a push from one bone against a pull from another, pinning an object in place. Expensive to maintain and the hardest of the three.
+- **Pull** — send motes in your own tone, the same as the ones in your bone and blood. Load the target with them and it's drawn toward you, most strongly toward the bone you're casting through.
+- **Push** — send them in the opposite tone. The target is repelled. Pushing is a native technique, not a trick. It's a little harder than pulling only because the caster has to reverse the usual nerve pattern on the bone (see [Bone as a tone filter](#bone-as-a-tone-filter)), which takes finer control.
+- **Hold** — load different parts of the target with opposite tones, or balance a push from one bone against a pull from another, pinning an object in place. A hold never balances by itself, so the caster has to correct it constantly. That's why it's expensive to maintain and the hardest of the three.
 
 Null Metal can't be pushed or pulled at all. It has no slots, so there's nothing to line up (see [Null Metal — Unblockable](Null%20Metal.md#unblockable)).
 
@@ -148,9 +152,9 @@ Null Metal can't be pushed or pulled at all. It has no slots, so there's nothing
 
 ### Signatures
 
-Every person's bones turn motes toward **one axis that is theirs alone**. That axis is their signature: push is one end of it, pull is the other.
+Every person's bones turn motes toward **one tone that is theirs alone**. That tone and its exact opposite make an axis, and that axis is their signature: their own tone is the pull end, its opposite the push end. Because tone isn't a direction in space, a signature doesn't change when a person moves. Every bone in the body carries the same one, in any posture.
 
-**Where it comes from.** Collagen is a twisted triple helix, and bone crystal grows along it with a slight twist. That twist is set while a person grows, by their genes, their diet, and the stresses their bones grew under. It's never the same in two people. Since blood is born in the marrow, a person's blood carries their axis too.
+**Where it comes from.** Collagen is a twisted triple helix, and bone crystal grows along it with a slight twist. That twist is set while a person grows, by their genes, their diet, and the stresses their bones grew under. It's never the same in two people. What sets the tone is the crystal's fine makeup, not which way the bone points, and every bone in a body grows from the same blood and genes, so they all filter to the same tone. Since blood is born in the marrow, a person's blood carries their axis too.
 
 **How it changes:**
 
