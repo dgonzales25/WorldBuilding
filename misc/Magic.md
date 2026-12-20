@@ -192,6 +192,8 @@ What doesn't happen: the drag needs both flows in the same conductor. [Null Meta
 
 Tone behaves a lot like the spins that make real magnets: lined-up tones add together, and an object can hold a direction. But a magnet's spins point in real space and tones don't, and it's a separate force. **A magnet doesn't move a lined-up object, and magic doesn't move a compass needle.** Ordinary electricity and magnetism still exist alongside magic and work as they always do. The only place the two forces meet is inside matter carrying both flows at once (see [Magic and Electricity](#magic-and-electricity)).
 
+**The one exception is [Magic Metal](Magic%20Metal.md), and the reason is electricity, not magic.** Magic Metal superconducts electricity, and anything that superconducts electricity pushes magnetic fields out of itself, so a magnet floats above it (see [Magic Metal — Magnets](Magic%20Metal.md#magnets)).
+
 ## Drawing
 
 Motes flow downhill, from a fuller store toward an emptier one, the same way they rise out of the core. A caster can use that to **draw** charge out of something else and into their own blood.

@@ -27,16 +27,25 @@ It can be made into is a superconductor for magical energy and electrical energy
 
 #### Why it holds up
 
-Magic Metal is made from messy sources, blood iron and ore beside a fossil, and its charge is always perfectly lined up. Real superconductors are fragile about both of those things. Magic Metal gets away with it because of how its pairs are built and because [tone](Magic.md#tone) isn't magnetic.
+Magic Metal is made from messy sources, blood iron and ore beside a fossil, and its charge is always perfectly lined up. Real superconductors are fragile about both of those things. Magic Metal gets away with it because of how its pairs are built, because [tone](Magic.md#tone) isn't magnetic, and because its own iron isn't magnetic either.
 
 - **The pairs are the sturdy kind.** Motes are fermions, and any pair of fermions has to come out "odd" when you swap the two, counting its tone, its spin, and its orbit together. In a Magic Metal pair both motes share one tone, which counts as even, so their ordinary spins can point opposite ways (odd) and their orbit can be the simplest, even kind. That's the same kind of pair found in ordinary real superconductors, and impurities barely touch it. Pairs that need the odd kind of orbit do exist in real physics, as in superfluid helium-3, but impurities wreck them. Magic Metal made from blood or ore would never survive with pairs like that.
 - **Its alignment doesn't fight its electrons.** In real materials, magnetism and superconductivity are enemies: a lined-up magnet tears apart the electron pairs that carry current with zero resistance. Magic Metal is perfectly lined up, but in tone, not in real space, and tone doesn't act on electrons' spins. Its alignment never breaks the electron pairs the motes create.
+- **Its iron isn't magnetic.** Ordinary iron is a magnet in waiting: its electrons' spins line up in real space, and that would tear the electron pairs apart as fast as the motes made them. The crushing pressure that forges Magic Metal forces its iron into the dense form iron takes deep inside a planet, and that form isn't magnetic. Real iron squeezed into it loses its magnetism and even superconducts, though only a couple of degrees above absolute zero (Katsuya Shimizu and colleagues found this in 2001). Real iron springs back to its ordinary form once the pressure comes off. Magic Metal's iron doesn't, because the shared state holds it in place.
 - **It's one patch that never lets go.** Ordinary lined-up matter is made of many patches that heat slowly flips back to random (see [Magic — Alignment](Magic.md#alignment)). Magic Metal's shared state is a single patch spanning the whole piece, so heat has nothing small to flip, and its alignment doesn't fade. Only something that breaks the shared state itself can undo it: overheating, a hard enough strike, or a violent surge like an EMP's (see [Dying](#dying)).
 
 ### Absorption 
 Due to its superconductivity magic metal can absorb energy faster than it radiates it back out. Pumping in a steady stream of magical current — from a battery, a reactor, anything actively feeding it — raises its effective charge far past what it holds at rest, without burning out the metal the way that current would burn out an ordinary conductor. New motes pair up and join the shared state rather than piling up as loose charge.
 
 Whatever is stored in it, Magic Metal's charge is always perfectly lined up: every pair points the same way, and they're all one state. That's why charged Magic Metal gives off a faint, constant pull on its surroundings (see [Magic — Cling](Magic.md#cling)).
+
+### Magnets
+
+Magic doesn't feel magnets (see [Magic — Magic and Magnetism](Magic.md#magic-and-magnetism)). But Magic Metal also superconducts electricity, and anything that superconducts electricity pushes magnetic fields out of itself. So Magic Metal is the one thing magnets act on strangely:
+
+- **Magnets float over it.** A magnet held above a piece of Magic Metal is pushed away by the field the metal won't let in. Because Magic Metal is made from messy iron, its flaws also catch and hold threads of the field, so the magnet doesn't just hover: it locks in place and resists being moved up, down, or sideways. Real superconductors do both (the locking is called flux pinning). Unlike a fixed push, which always needs correcting (see [Canyons](#canyons)), a pinned magnet holds steady on its own.
+- **Magnets don't stick to it.** Its iron isn't magnetic (see [Why it holds up](#why-it-holds-up)), so a magnet won't cling to it the way it clings to ordinary iron. Dead Magic Metal is ordinary iron again, and a magnet sticks to it. A magnet is the quickest test of whether a piece is alive.
+- **A strong enough magnet switches off its electricity, not its magic.** Past a certain strength, a magnetic field breaks the electron pairs, and the metal stops superconducting electricity for as long as the field is there. Motes don't feel the field, so the shared state survives, and the electron pairs come back the moment the field is gone. Real superconductors have the same limit (a critical field). It's a way to stop a reactor without killing it.
 
 ### Hardness/Strength 
 Magic metal is extremely hard but not impossible to scratch. Stronger than all other metals
@@ -51,7 +60,7 @@ The shared state is all that holds Magic Metal's extra charge in, so anything th
 
 **What dying looks like.** The moment the state breaks, the metal is holding far more charge than its iron has room for, and all of it comes out at once as heat and a flood of loose charge into whatever is touching it. A dying coin stings. A dying blade can burn the hand holding it. A dying Korum releases more charge than most casters hold, in an instant.
 
-**Why it stays dead.** A real superconductor recovers when it cools back down. Magic Metal doesn't, because its charge is gone: what's left is solid iron, still hard and strong, and solid iron hasn't got the room to be loaded back up to the crowd. Nothing can restart it without new loaded iron.
+**Why it stays dead.** A real superconductor recovers when it cools back down. Magic Metal doesn't, because its charge is gone. With no shared state to hold it, the iron springs back to its ordinary form: the metal swells slightly and turns magnetic again. What's left is plain iron, and solid iron hasn't got the room to be loaded back up to the crowd. Nothing can restart it without new loaded iron.
 
 **The floor.** Drawing, reactors, and starving off-world all take charge out of Magic Metal, but none of them can kill it. A mote in the shared state sits lower than in any slot, held by the pull of every same-tone pair around it. When a piece is full, its extra charge sits high and pours out easily. As it empties toward the crowd it needs, what's left sits lower and lower, until there's no downhill left to anywhere: no hand, machine, or empty sky can draw it any further. A drained piece is a flat battery, not dead metal, and on a magic world it refills. It is more fragile, though: with no crowd to spare, it dies at a lower heat than a full one.
 
