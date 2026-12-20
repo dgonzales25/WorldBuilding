@@ -2,15 +2,17 @@
 
 ## Overview
 
-Curtains of colored light that ripple across the night sky on worlds that produce their own magic, brightest and most active near the poles.
+Curtains of colored light that ripple across the night sky near the poles. Auroras aren't magic, since magic makes no light of its own (see [Magic — Glints](Magic.md#glints)), but they show up on the same worlds magic does, because both come from a churning core.
 
 ## Cause
 
-Every magic-producing world radiates magical energy outward from its core (see [Magic](Magic.md#source)). That energy doesn't simply vanish into space — like any source of magic, it has to interact with matter to discharge, the same way a charge dumped into a lattice has to bleed back out (see [Glowgrass](../biomes/plains/Flora/Glowgrass.md), whose seeds glow when they release a magical charge). Passing through the upper atmosphere, the core's radiation briefly charges trace gas and dust particles, which shed that charge back out as light before decaying to baseline. The effect concentrates near the poles, where a world's crust runs thinnest and the core's output is strongest.
+A churning molten core does two things at once. It makes motes (see [Magic — Source](Magic.md#source)), and its moving molten metal makes the world's magnetic field, the same way Earth's core does. That field catches charged particles streaming from the sun and funnels them down into the upper air near the poles, where they strike the gas and make it glow. Each world's aurora is colored by its own air: on Earth, oxygen glows green and red and nitrogen glows blue and purple.
+
+So a world with strong magic has a magnetic field, and a world with a magnetic field has auroras.
 
 ## Worlds
 
-- [Moko](../moko/Moko.md) — icy poles make for consistently strong auroras; sailors and pole-dwellers regard them as unremarkable.
+- [Moko](../moko/Moko.md) — a large, steady churning core and a strong field. Auroras are consistently strong; sailors and pole-dwellers regard them as unremarkable.
 - [Cinder](../cinder/Cinder.md) — visible above the cloud band Heaven occupies, though the world's own light and haze wash it out for anyone on the surface.
-- [Fae](../solar-system/Fae.md) — erratic and colored in ways no other world's aurora is, in keeping with Fae's wild, rule-bending magic.
-- [Null](../null/Null.md) — none. Null has no core of its own to radiate outward; the trickle of magic it catches from Moko arrives used and doesn't reach the upper atmosphere the same way.
+- [Fae](../solar-system/Fae.md) — a core that churns in surges makes a field that shifts and gusts with it, so the auroras are erratic. Its strange air colors them in ways no other world's are.
+- [Null](../null/Null.md) — none. A cold, solid core makes no motes and no magnetic field, so nothing funnels the sun's particles to the poles.

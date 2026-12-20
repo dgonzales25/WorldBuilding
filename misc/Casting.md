@@ -175,7 +175,7 @@ Every object but Null Metal conducts and has slots, so one mechanic covers every
 
 ### The three steps
 
-1. **Load the target.** The mage drives lined-up motes through their bone and into the target. The air between them resists strongly, so **charging at range is expensive and charging by touch is cheap**. A long-range beam wastes energy heating the air along its path, which glows faintly.
+1. **Load the target.** The mage drives lined-up motes through their bone and into the target. The air between them resists strongly, so **charging at range is expensive and charging by touch is cheap**. A long-range beam wastes energy heating the air along its path.
 2. **Line it up.** The loaded motes pull the target's own randomly pointing motes into line with them (see [Magic — Alignment](Magic.md#alignment)). A mage doesn't have to fill an object, only line it up.
 3. **Push or pull.** The mage's charged bone repels or attracts the lined-up target, depending on which end of their axis they used.
 4. **Recoil.** The same force acts back on the mage's skeleton (see [Physical Limits](#5-physical-limits-and-risks)).
@@ -362,7 +362,7 @@ Every kind of magic can be learned by anyone. There's no inborn gift that opens 
 | Plant growth and healing | Hard | The power is easy; the knowledge is not. Speeding the right reactions in the right order is a craft learned from teachers (see [Healing](#healing)). |
 | Gas | Hard | Air has very high resistance and almost no capacity. It scrambles alignment constantly and barely moves when pushed, so a useful gust means lining up a huge volume at once. |
 | Hold | Hard | Balanced pushes and pulls at once, kept steady (see [Push, pull, and hold](#push-pull-and-hold)). |
-| Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a glowing mass, like a concentrated version of magic dust. The motes are lined up, so they all attract each other: the mass keeps collapsing until its motes are packed too tight to crowd any closer (the same thing that holds up a white dwarf star), and it drags nearby matter into line with it. Shaping it and keeping it from pulling in everything around it takes a [hold](#push-pull-and-hold) around something that's fighting back. Any mage could learn it, but few do: the technique is hard to work out alone, and the people who know it rarely teach it. |
+| Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a dense mass, like a concentrated version of magic dust. The motes are lined up, so they all attract each other: the mass keeps collapsing until its motes are packed too tight to crowd any closer (the same thing that holds up a white dwarf star), and it drags nearby matter into line with it. Shaping it and keeping it from pulling in everything around it takes a [hold](#push-pull-and-hold) around something that's fighting back. Any mage could learn it, but few do: the technique is hard to work out alone, and the people who know it rarely teach it. |
 | Signature forgery | Extremely rare | Turning your own motes to match someone else's axis. Forbidden nearly everywhere (see [Signatures](#signatures)). |
 
 The difficulty follows from the physics, not from who the mage is. Solids are easy because they hold still and hold alignment. Every step down the list adds something the mage has to manage at the same time: a shape that won't stay put, a rival's signature, a living process that can't be rushed, a medium that barely takes a charge, or a balance that has to be held from every side.

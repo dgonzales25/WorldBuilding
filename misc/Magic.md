@@ -20,7 +20,7 @@ There is no creating material from nothing. Magic can only speed up or strengthe
 | Particle | What it is | What it does |
 |---|---|---|
 | **Mote** | A matter particle, like an electron, that carries a [tone](#tone) | Carries and stores magic energy. Made only in a planet's core. |
-| **Glint** | A force-carrier particle, like a photon | Motes push and pull on each other by trading glints. A loose glint decays into light. |
+| **Glint** | A force-carrier particle, like a photon | Motes push and pull on each other by trading glints. A loose glint flies off until something absorbs it as heat. |
 | **Pair** | Two motes with the same tone, bound together | Found only in [Magic Metal](Magic%20Metal.md). Pairs are what let it superconduct. |
 
 ## The Mote Family
@@ -30,7 +30,7 @@ Motes, glints, and pairs aren't a strange corner of ordinary physics. They're a 
 - **Its own count.** Every mote carries one unit of **mote number**, and the total never changes, the way the total electric charge never does. That's the rule behind [motes never being created or destroyed above ground](#motes). The count breaks only under the heat and pressure of a churning planetary core, the one place motes are made (see [Source](#source)). Real physics has the same kind of rule: the number of protons and neutrons in the universe stays fixed everywhere except under extreme conditions, like those just after the Big Bang. A still or solid core never reaches those conditions, which is why [Null](../null/Null.md) makes none.
 - **Its own force.** Glints carry a force that only motes feel directly. That's why a magnet doesn't move a lined-up object and magic doesn't move a compass (see [Magic and Magnetism](#magic-and-magnetism)). In real-physics terms, a glint is a very light particle with no spin of its own that carries [tone](#tone) itself. Trading a carrier like that gives exactly the tone rule: same tones attract, opposite tones repel, and nothing twists. Nuclear physicists use a particle of this kind (the a0 meson) in their models of the force between protons and neutrons. Because glints carry tone, trading them can also turn a mote's tone, which is how alignment spreads (see [Alignment](#alignment)).
 - **A stable lightest member.** The mote is the lightest particle that carries mote number, so it has nothing lighter to turn into and can never decay. An electron is stable for exactly the same reason. Motes only move; they never wear out.
-- **A weak link to ordinary matter.** Without one, motes would pass straight through everything, the way real neutrinos pass through the whole planet. The link is weak but real (physicists call it a **portal**), and everything magic does to matter goes through it: motes settling into [slots](#slots) in an atom's outer electrons, the drag between motes and electrons (see [Magic and Electricity](#magic-and-electricity)), and loose glints [decaying into light](#glints). Because the link is weak, magic and electricity stay separate forces that only meet inside the atoms they share.
+- **A weak link to ordinary matter.** Without one, motes would pass straight through everything, the way real neutrinos pass through the whole planet. The link is weak but real (physicists call it a **portal**), and everything magic does to matter goes through it: motes settling into [slots](#slots) in an atom's outer electrons, the drag between motes and electrons (see [Magic and Electricity](#magic-and-electricity)), and loose glints being [absorbed as heat](#glints). Because the link is weak, magic and electricity stay separate forces that only meet inside the atoms they share.
 - **Its own composites.** A [pair](#pairs) is two motes bound together, the way quarks bind into protons. Motes are fermions, like electrons: no two can share a state. Two together make a boson, which can, so pairs can crowd into the one shared state that makes Magic Metal.
 
 ## Motes
@@ -81,23 +81,10 @@ These rules are what make two casters fighting over the same object a contest (s
 Motes don't push on each other by touching. They trade glints, the way charged particles trade light. A glint is magic's messenger.
 
 - **Glints have a tiny mass.** A force carried by a particle with mass fades sharply past a certain distance (physicists call this a Yukawa force). For glints that distance is very long, far past anything a beginner can reach, so it only sets the absolute ceiling on magic's reach. A caster's actual range depends on their skill (see [Casting — Range](Casting.md#range)).
-- **Loose glints decay into light.** A glint shaken loose with nowhere to go breaks down into a flash of two particles of light (see [Why two](#why-two)). This one rule covers magic dust, [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds, the [Aurora](Aurora.md), and the faint glow along a long-range spell.
-- **Glints absorbed by ordinary matter become heat.** That's where sloppy casting's waste goes.
+- **Loose glints don't glow.** A glint shaken loose with nowhere to go flies off until ordinary matter absorbs it. Glints are far too light to break down on their own: a particle this light would outlast the universe before it decayed.
+- **Glints absorbed by ordinary matter become heat.** That's where sloppy casting's waste goes, and why a leaking store is faintly warm.
 
-### Why two
-
-A glint breaks down into two particles of light (photons):
-
-- **Not one.** A glint at rest has energy but no momentum, and a single photon always carries momentum. It can't take the energy away on its own.
-- **Two works.** A glint has no spin of its own (its tone is a different thing), and nothing forbids a spinless particle from decaying into two photons. Real spinless particles do it all the time: the neutral pion and the Higgs boson both decay this way.
-
-Light is the only way out. A glint could also break down into an electron and its antiparticle, but only if it weighed more than the two of them, and glints are far too light.
-
-Three things follow:
-
-- **Glints linger.** The lighter a particle like this is, the more slowly it decays, and the slowdown is steep. Glints are extremely light (that's why their reach is so long), so a loose glint travels a long way before it flashes. That's why a long-range spell leaves a glow strung out along its whole path, and why glints reach high enough into the sky to make the [Aurora](Aurora.md).
-- **The light comes from the glint's motion.** A glint weighs so little that a resting one has almost no energy to give. The light in a flash is the energy the glint was knocked loose with. A moving glint's two photons split that energy unevenly, more to the one thrown forward and less to the one thrown back, and the split comes out different every time. So a glint's own flash is a soft, whitish smear, not one clean color.
-- **The colors come from what glints hit.** Colored magic light comes from the matter glints strike, which glows in its own colors, just as a real aurora's greens and reds come from the oxygen in the air rather than from whatever hits it. [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds glow green because of their own chemistry, each world's aurora is colored by its own air, and [Fae's](../solar-system/Fae.md) is colored strangely because its air and surges are strange.
+**Magic makes no light of its own.** You never see magic itself, only what it moves and what it heats.
 
 ## Pairs
 
@@ -119,7 +106,7 @@ Motes are made under enormous pressure at the core, so the pressure is always hi
 
 The flow arrives with **random tones**. Raw magic points every which way and belongs to no one; it only does anything once something lines it up.
 
-Because rock conducts (see [Conductors](#conductors)), the crust doesn't hold back the core's output; what limits it is how fast the core makes motes. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles, see [Aurora](Aurora.md)) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
+Because rock conducts (see [Conductors](#conductors)), the crust doesn't hold back the core's output; what limits it is how fast the core makes motes. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
 
 Motes that escape into space don't vanish. They drift outward as a thin wind between the worlds. That wind is what Null catches from Moko.
 
@@ -164,9 +151,9 @@ Conducting and storing are different things.
 
 Trapped motes leak at a rate based on how full the store is: a fuller store pushes outward harder, so it leaks faster. A charged item loses a lot early and less and less over time, and the more someone or something stores, the more it radiates. That radiation can be measured to gauge someone's magical reserves. In living creatures it's called an aura (see [Casting — Aura reading](Casting.md#aura-reading)).
 
-When a mote breaks free of a trap it throws off a glint, which usually decays into a flash of light (see [Glints](#glints)). This one rule is behind [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seeds glowing as they discharge, the [Aurora](Aurora.md), and magic dust.
+When a mote breaks free of a trap it throws off a glint, which whatever is nearby soaks up as heat (see [Glints](#glints)). That's why [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) stay warm.
 
-**Magic dust:** a flare pushes motes out without a focus. Those loose motes latch onto air and floating dust, shed glints that glow briefly, and scatter. The dust disappears because the motes leak back into the background.
+**Magic dust:** a flare pushes motes out without a focus. Those loose motes latch onto floating dust, and because they come from one creature's blood they share its tone, so the charged grains pull together into a drifting haze that clings to clothes and skin. The haze falls apart and settles as the motes leak back into the background.
 
 [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) are geodes whose crystal traps are packed far past stable. Cracking one breaks the traps all at once.
 

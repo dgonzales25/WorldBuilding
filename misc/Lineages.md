@@ -111,7 +111,7 @@ A native's skeleton is built from **small crystals shaped like vertebrae**, link
 - **But the whole skeleton is the store, and it keeps growing.** Each segment thickens a little every season, so old natives carry heavy skeletons and enormous reserves.
 - **It holds very well.** Crystal traps are tightly sealed, so a full skeleton leaks slowly.
 
-[Jet Shell](../biomes/coast/fauna/Jet%20Shells.md) pearls and the bright grain in each [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seed are the same crystal, grown into other shapes.
+[Jet Shell](../biomes/coast/fauna/Jet%20Shells.md) pearls and the hard grain in each [Glowgrass](../biomes/plains/Flora/Glowgrass.md) seed are the same crystal, grown into other shapes.
 
 ### Water instead of blood
 
@@ -127,7 +127,7 @@ A crystal gives up its motes when it's strained. Pull on it a little and some of
 
 The flip side is that hard exertion always loosens a little charge. A native running for its life is leaking magic from every joint.
 
-**Natives flicker when they cast.** Every pocket that opens throws off a glint, and loose glints decay into light (see [Magic — Glints](Magic.md#glints)). The crystals sit close under thin flesh, so the light shows through. Native wildlife gives itself away by its flashes at night, and a plain of Glowgrass going off is the same thing, a thousand times over.
+**Casting warms them.** Every pocket that opens throws off a glint, and the flesh around the crystal soaks it up as heat (see [Magic — Glints](Magic.md#glints)). A native that has been fighting runs hot along its bones.
 
 ### Focus — every bone is loaded
 
@@ -139,7 +139,7 @@ A chain of crystal segments grown in line works like a single long channel, the 
 
 ### Signature — fixed for life
 
-Each new segment, and each new layer on an old one, grows seeded from the crystal next to it and follows its axis. So **the whole skeleton shares one signature, and it barely moves over a native's whole life.** A broken segment regrows seeded from its neighbors and comes back on the same axis, so a native's signature can't jump the way a badly broken bone shifts a person's. The break itself is still bad: a cracked segment dumps its charge into the flesh around it in one painful flash.
+Each new segment, and each new layer on an old one, grows seeded from the crystal next to it and follows its axis. So **the whole skeleton shares one signature, and it barely moves over a native's whole life.** A broken segment regrows seeded from its neighbors and comes back on the same axis, so a native's signature can't jump the way a badly broken bone shifts a person's. The break itself is still bad: a cracked segment dumps its charge into the flesh around it in one painful burst.
 
 The layers can be read. A cut segment shows its growth rings, and someone who knows natives can tell an animal's age from them.
 
@@ -149,7 +149,7 @@ Because crystal leaks so slowly, **natives give off faint auras for their size.*
 
 ### After death
 
-Crystal bones outlast the bodies around them. They sit in the ground for years, still charged, slowly leaking, and they glow faintly when cracked. People can [draw](Magic.md#drawing) from them, though slowly, as with any trapped store. Riverbeds below old hunting grounds collect them.
+Crystal bones outlast the bodies around them. They sit in the ground for years, still charged, slowly leaking, and they're warm for a moment when cracked. People can [draw](Magic.md#drawing) from them, though slowly, as with any trapped store. Riverbeds below old hunting grounds collect them.
 
 ### Fossils and natural Magic Metal
 
@@ -168,7 +168,7 @@ It's rare, it took longer than any civilization has existed, and nobody can make
 
 Native plants are built the same way. Chains of the same small crystals run through their stems and roots as a frame, water is drawn up around them, and the crystals are their store and their focus. The sharp ones are their weapons:
 
-- **Seeds carry a crystal.** A strained seed flashes as it fires, which is all a [Glowgrass](../biomes/plains/Flora/Glowgrass.md) chain reaction is.
+- **Seeds carry a crystal.** A strained seed discharges as it fires. In [Glowgrass](../biomes/plains/Flora/Glowgrass.md) that discharge sets off the seed's own glowing chemistry.
 - **Edges are made of it.** Real grasses can cut skin with the silica along their leaf edges. On Moko those edges are crystal, and [Blade Grass](../biomes/eurytopic/flora/Blade%20Grass.md) uses them to open a creature up and draw on it.
 
 ## Where Lineages Meet
@@ -222,7 +222,7 @@ A proposed sorting of the species written so far.
 | [Blood Wings](../biomes/swamp/fauna/Blood%20wings.md) | Ark insect, likely engineered | No blood of their own; grow on the charge of what they drink. |
 | [Splitters](../biomes/coast/fauna/Splitters.md) | Ark worm, likely engineered | Leeches carry a little hemoglobin; the cloning looks like Founder work. |
 | [Jet Shells](../biomes/coast/fauna/Jet%20Shells.md) | Crystal | The pearl is native crystal. They look like shellfish but aren't Earth's. |
-| [Glowgrass](../biomes/plains/Flora/Glowgrass.md) | Crystal | Seeds carry a crystal and flash as they fire. |
+| [Glowgrass](../biomes/plains/Flora/Glowgrass.md) | Crystal | Seeds carry a crystal and discharge as they fire. |
 | [Blade Grass](../biomes/eurytopic/flora/Blade%20Grass.md) | Crystal | Crystal edges; draws from wounds. Predates the Ark, and took to blood when it came. |
 | [Trapjaws](../biomes/forest/flora/Trapjaws.md) | Crystal | A snap trap that spreads by seeds left in the wound. Nothing about it needs blood. |
 | [Vampire Vine](../biomes/jungle/flora/Vampire%20Vine.md) | Sap (redsap) | Drinks blood. Boundary planting. |

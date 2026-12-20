@@ -7,9 +7,13 @@ Magic metal is the purest form of condensed magical energy. To create magic meta
 
 ### Why it takes blood
 
-Iron in blood is special because each atom sits alone in a hemoglobin cage, holding a mote steady (see [Magic — Processing](Magic.md#processing)). When that iron is purified and forced into metal under heat and pressure, the cages are gone, but the motes are packed so close that they bind into same-tone **pairs** before they can scramble. Pairs can all share one quantum state, and once enough of them form, they fall into **one shared state spanning the entire piece of metal** (see [Magic — Pairs](Magic.md#pairs)). Every pair in a Magic Metal bar is part of that one state.
+Iron in blood is special because each atom sits alone in a hemoglobin cage, holding a mote steady (see [Magic — Processing](Magic.md#processing)). An iron atom held apart like that has room for far more motes than the same atom packed into solid metal, where it shares its outer electrons with its neighbors and most of its slots close up. Real iron shows the same pattern: a lone iron atom has more unpaired electrons than an atom inside an iron bar.
 
-That shared state needs a minimum crowd of pairs to start. Ordinary iron holds too few motes, scrambled in every direction, and can never reach it. Blood iron arrives already loaded and lined up with its owner's signature. **No one can turn ordinary iron into Magic Metal**; the only way to get loaded iron on any useful scale is blood. The one exception takes geological time (see [Natural Magic Metal](#natural-magic-metal)).
+When blood iron is purified and forced into metal under heat and pressure, the cages are gone and the slots close, but the motes are packed so close that they bind into same-tone **pairs** before they can escape. Pairs can all share one quantum state, and once enough of them form, they fall into **one shared state spanning the entire piece of metal** (see [Magic — Pairs](Magic.md#pairs)). Every pair in a Magic Metal bar is part of that one state.
+
+**So Magic Metal holds more charge than its own iron has room for.** The slots didn't keep those motes; the shared state does. Every rule below for how Magic Metal dies, how it's worked, and why it can't be made from ordinary iron comes from that one fact.
+
+That shared state needs a minimum crowd of pairs to hold together, and the hotter the metal, the bigger the crowd it needs. Real crowds of particles sharing one state behave the same way: the more tightly they're packed, the higher the temperature they survive. Ordinary iron holds too few motes, scrambled in every direction, and can never reach the crowd. It can't be loaded up to it either, because solid iron hasn't got the room: the motes have to be in the iron before it becomes metal. Blood iron arrives already loaded and lined up with its owner's signature. **No one can turn ordinary iron into Magic Metal**; the only way to get loaded iron on any useful scale is blood. The one exception takes geological time (see [Natural Magic Metal](#natural-magic-metal)).
 
 ## Properties 
 
@@ -39,9 +43,19 @@ Magic metal is extremely hard but not impossible to scratch. Stronger than all o
 
 ### Dying
 
-The shared state can break. **Overheat** the metal past a threshold, **strike** it hard enough, or flood it with a violent enough surge, and the state collapses. The pairs come apart, the motes scramble, and the metal becomes ordinary iron: still hard and strong, but dead. Dead Magic Metal can't be revived, because its motes are now as scrambled as any other iron's, and nothing can restart a shared state without blood.
+The shared state is all that holds Magic Metal's extra charge in, so anything that breaks it kills the metal. Three things can:
 
-This is the forger's hardest constraint. Magic Metal has to be shaped by pressure, worked cold or carefully warm, never heated and hammered like steel, which is part of why it's so expensive. It's also a saboteur's tool: a reactor whose Magic Metal core has been shocked dead is worthless.
+- **Heat.** Every piece has a heat it can't survive, well short of red heat. Past it, the crowd isn't big enough to hold together. A full piece survives hotter than a drained one, because it has more crowd to spare. Real superconductors have the same kind of limit (a critical temperature).
+- **Current.** Every piece has a limit on how much current it can carry, and a surge past it tears the pairs apart. Real superconductors fail the same way past their critical current. How hard a surge hits depends on how much connected metal it runs through: wired machines and implants take the full force of an [EMP](#eternal-life), a loose coin is too small to gather much, and buried conduit is shielded by the ground above it, the same way the Founders who were underwater survived.
+- **A fast, bending blow.** A blow hard enough to bend the metal heats the spot it lands on past the limit. That spot dies and dumps its charge, the charge heats the metal around it, and that dies in turn, so the failure races through the whole piece. Real superconducting magnets fail the same way; engineers call it a quench. Slow pressure doesn't do this, and an ordinary blow, like a blade meeting armor, doesn't bend the hardest metal there is.
+
+**What dying looks like.** The moment the state breaks, the metal is holding far more charge than its iron has room for, and all of it comes out at once as heat and a flood of loose charge into whatever is touching it. A dying coin stings. A dying blade can burn the hand holding it. A dying Korum releases more charge than most casters hold, in an instant.
+
+**Why it stays dead.** A real superconductor recovers when it cools back down. Magic Metal doesn't, because its charge is gone: what's left is solid iron, still hard and strong, and solid iron hasn't got the room to be loaded back up to the crowd. Nothing can restart it without new loaded iron.
+
+**The floor.** Drawing, reactors, and starving off-world all take charge out of Magic Metal, but none of them can kill it. A mote in the shared state sits lower than in any slot, held by the pull of every same-tone pair around it. When a piece is full, its extra charge sits high and pours out easily. As it empties toward the crowd it needs, what's left sits lower and lower, until there's no downhill left to anywhere: no hand, machine, or empty sky can draw it any further. A drained piece is a flat battery, not dead metal, and on a magic world it refills. It is more fragile, though: with no crowd to spare, it dies at a lower heat than a full one.
+
+This is the forger's hardest constraint. Magic Metal has to be shaped by slow pressure, worked cold or carefully warm, never heated and hammered like steel, which is part of why it's so expensive. It's also a saboteur's tool: a reactor whose Magic Metal core has been shocked dead is worthless.
 
 ### Signatures (not yet decided)
 
@@ -70,7 +84,7 @@ Motes on their own only jostle electrons that are already wandering at random, w
 Run current through Magic Metal and it drags motes along. An electric **pump** can:
 
 - **Concentrate** motes — packing a battery fuller than the planet's flow alone ever would.
-- **Line them up** — setting the direction of the charge in a piece of Magic Metal, which is how the Founders aligned a train's skid with its track (see [Canyons](#canyons)).
+- **Line them up** — setting the tone a new heat forms with, by pumping lined-up charge through the loaded iron while it's pressed. That's how the Founders made a train's skid and its track point opposite ways (see [Canyons](#canyons)). It only works while a heat is forming: a finished heat can't be turned, and no pump aims a heat exactly enough to make two heats join (see [Forging](#forging)).
 - **Route** them — moving charge by wire from a large store into wherever it's needed, such as a train's [skid](#canyons).
 - **Not create** them. Motes are only made in planetary cores. Off a magic world there are no new motes to pump, so a pump can't refill anything there.
 
@@ -108,7 +122,15 @@ Put together, a Founder's eternal life was a power supply: a machine body that n
 
 
 ## Forging
-Magic metal can be combined with other non magical metals to dilute it but can not be combined with metals that have a different magic metal source. Each source forms its own shared state, and two shared states that formed separately are out of step with each other. Melt them together and they fight at every boundary, scrambling each other, so they end up as separate specks in the same lump instead of one piece. Metal cut from a single source stays in step with itself, so pieces from the same source (the same [heat](Currency.md#heats)) can be rejoined. This means that large chunks of magic metal are extremely valuable since the size of pure magic metal can not be increased. It's also why Moko's [currency](Currency.md) can be broken into change but never built back up.
+
+Magic Metal can't be melted: molten iron is far past the heat that kills it (see [Dying](#dying)). Everything done to it is done by pressure, cold or carefully warm.
+
+- **Shaping.** It's pressed, rolled, ground, and cut, slowly. A cut has to run cool; a cut that runs hot kills the metal along it, and the failure can spread.
+- **Rejoining one heat.** A **heat** is one batch of loaded iron that formed one shared state, and every piece cut from it shares one tone. Press two clean faces from the same heat together hard enough and the iron welds cold, the way clean metal surfaces really do (it's called cold welding). The shared state runs straight across the seam, and the two pieces are one again.
+- **Different heats never join.** Each heat settles on one tone as it forms, set by the charge it was made from or by a Founder [pump](#pumps--electricity-into-magic). Two heats almost never point exactly the same way, and the shared state can't run across a seam where the tone changes. Neither piece can turn to match the other: turning a shared state means turning every pair in it at once, the same reason it [never fades](#why-it-holds-up). So the seam stays, and the iron right at it, with no shared state to hold its charge, dies. Press two heats together and you get two live pieces glued by a thin skin of dead iron: one lump to the eye, two to magic. That's why the rule that [an object can only point one way](Magic.md#alignment) doesn't pull them into line: as far as magic is concerned, each heat is its own object.
+- **Diluting.** Magic Metal can't be alloyed by melting, but it can be spread through another metal. It's ground cold into fine grit and stirred into a base metal that melts at a gentle heat, far below what kills Magic Metal, so the grit stays solid and alive in the melt like sand in wax. That's how coin metal is made (see [Currency](Currency.md)). The base metal can be melted back off later and the grit recovered. Grit from one heat pressed back together rejoins; grit from different heats stays separate specks forever.
+
+So the size of a piece of pure Magic Metal can't be increased past the heat it came from, which makes large chunks extremely valuable. It's also why Moko's [currency](Currency.md) can be broken into change but never built back up.
 
 It takes the blood of about 400 people to make enough metal for a sword.
 
@@ -117,7 +139,7 @@ Making Magic Metal from blood was invented by [The Founders](../species/Founders
 
 ### Natural Magic Metal
 
-Natural Magic Metal forms where a [native](Lineages.md#crystal--mokos-native-life) skeleton was buried against a vein of iron. Moko's native life has no blood; its bones are chains of crystal that store magic. Buried deep, those crystals go on catching the planet's flow, line it up, and leak it into the iron beside them, and over ages the heat and weight of the ground press that loaded iron into Magic Metal (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)). It turns up as a dark seam alongside the fossil, thickest where crystal touched iron.
+Natural Magic Metal forms where a [native](Lineages.md#crystal--mokos-native-life) skeleton was buried against a vein of iron. Moko's native life has no blood; its bones are chains of crystal that store magic. Buried deep, those crystals go on catching the planet's flow, line it up, and leak it into the iron beside them, and over ages the heat and weight of the ground press that loaded iron into Magic Metal. The vein's iron is ore, its atoms held apart in minerals the way blood holds them apart in cages, so it has room to load before the ground presses it into metal (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)). It turns up as a dark seam alongside the fossil, thickest where crystal touched iron.
 
 It's extremely rare: it needs a native skeleton, an iron vein, and deep burial for longer than any civilization has existed, all in the same place. And it's finite. Every natural deposit is one heat (see [Forging](#forging)), and nothing can grow it.
 

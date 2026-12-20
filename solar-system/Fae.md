@@ -6,7 +6,7 @@ Fae is a wistful, dreamlike world of fairies, soaked in wild magic that follows 
 
 ## Core
 
-Fae's core is chaotic — it churns in surges and eddies rather than flowing steadily, so the magic it produces arrives in gusts instead of a constant stream (see [Magic — Source](../misc/Magic.md#source)). That unsteady output is the physical root of the world's wild magic and its [aurora](../misc/Aurora.md), erratic and colored in ways no other world's is.
+Fae's core is chaotic — it churns in surges and eddies rather than flowing steadily, so the magic it produces arrives in gusts instead of a constant stream (see [Magic — Source](../misc/Magic.md#source)). That unsteady output is the physical root of the world's wild magic. The same churning makes Fae's magnetic field shift and gust, so its [aurora](../misc/Aurora.md) is erratic too, and colored in ways no other world's is.
 
 ## Space Elevators
 
