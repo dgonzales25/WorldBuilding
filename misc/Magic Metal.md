@@ -7,7 +7,7 @@ Magic metal is the purest form of condensed magical energy. To create magic meta
 
 ### Why it takes blood
 
-Iron in blood is special because each atom sits alone in a hemoglobin cage, holding a mote steady (see [Magic — Processing](Magic.md#processing)). When that iron is purified and forced into metal under heat and pressure, the cages are gone, but the motes are packed so close that they bind into same-spin **pairs** before they can scramble. Pairs can all share one quantum state, and once enough of them form, they fall into **one shared state spanning the entire piece of metal** (see [Magic — Pairs](Magic.md#pairs)). Every pair in a Magic Metal bar is part of that one state.
+Iron in blood is special because each atom sits alone in a hemoglobin cage, holding a mote steady (see [Magic — Processing](Magic.md#processing)). When that iron is purified and forced into metal under heat and pressure, the cages are gone, but the motes are packed so close that they bind into same-tone **pairs** before they can scramble. Pairs can all share one quantum state, and once enough of them form, they fall into **one shared state spanning the entire piece of metal** (see [Magic — Pairs](Magic.md#pairs)). Every pair in a Magic Metal bar is part of that one state.
 
 That shared state needs a minimum crowd of pairs to start. Ordinary iron holds too few motes, scrambled in every direction, and can never reach it. Blood iron arrives already loaded and lined up with its owner's signature. **No one can turn ordinary iron into Magic Metal**; the only way to get loaded iron on any useful scale is blood. The one exception takes geological time (see [Natural Magic Metal](#natural-magic-metal)).
 

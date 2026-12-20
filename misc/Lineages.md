@@ -4,7 +4,7 @@
 
 How a living thing holds magic depends on where its line came from. [Magic](Magic.md) and [Casting](Casting.md) describe one way of doing it, blood and bone, and that way belongs to the life that came from Earth on [the Ark](The%20Ark.md). **Every creature with blood descends from the Ark.** Moko's native life had billions of years in the planet's flow before the Ark arrived and never grew blood at all; it holds its magic in a skeleton of crystal. Earth's plants came on the same ship as the animals but never had blood either, and hold almost nothing unless someone changed them.
 
-The particle rules are the same for everyone (see [Magic](Magic.md)): motes rise from the core, sit in slots, push or pull by how their spins point, and only do anything once something lines them up. What differs between lineages is the same four questions every caster answers:
+The particle rules are the same for everyone (see [Magic](Magic.md)): motes rise from the core, sit in slots, push or pull by how their tones point, and only do anything once something lines them up. What differs between lineages is the same four questions every caster answers:
 
 1. **The store** — where trapped motes are held.
 2. **The intake** — how the planet's flow gets into the store.
@@ -62,7 +62,7 @@ That's the plant's whole style of magic: charge slowly, spend at once.
 
 ### Focus — the grain
 
-Wood is built from cellulose fibers that are partly crystalline, laid down in a spiral around each cell at a slight angle. Crystal lanes channel motes and turn their spins the way bone's do (see [Casting — Bones as Foci](Casting.md#3-projection-and-aiming--bones-as-foci)), so **the grain is a plant's barrel and its spin filter.**
+Wood is built from cellulose fibers that are partly crystalline, laid down in a spiral around each cell at a slight angle. Crystal lanes channel motes and turn their tones the way bone's do (see [Casting — Bones as Foci](Casting.md#3-projection-and-aiming--bones-as-foci)), so **the grain is a plant's barrel and its tone filter.**
 
 - **Living wood** has moderate resistance and channels reasonably well. **Heartwood**, the dead core of a trunk, behaves like dead bone: high resistance, poor channel.
 - **Straight stems, thorns, and spines** are long, tight-grained, and pointed. They make the best barrels a plant has.
@@ -156,7 +156,7 @@ Crystal bones outlast the bodies around them. They sit in the ground for years, 
 Buried deep enough for long enough, a native skeleton can make [Magic Metal](Magic%20Metal.md#natural-magic-metal) without any blood at all, if it comes to rest against a **vein of iron**.
 
 1. **The crystals keep catching the flow.** Deep underground the planet's flow runs denser than at the surface (see [Magic — Source](Magic.md#source)), and a buried skeleton's crystals keep trapping it, as they did in life.
-2. **The crystals line it up.** Motes that pass through crystal come out pointing along its axis, the same way bone [filters spin](Casting.md#bone-as-a-spin-filter).
+2. **The crystals line it up.** Motes that pass through crystal come out pointing along its axis, the same way bone [filters tone](Casting.md#bone-as-a-tone-filter).
 3. **The iron catches what leaks.** Trapped motes always leak (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). In ordinary rock they scatter and are lost. Against iron, which has more slots than almost anything and conducts cleanly, they land in the iron still lined up.
 4. **The ground does the forging.** Burial heat and the weight of the rock above press the loaded iron together until its motes bind into pairs (see [Magic — Pairs](Magic.md#pairs)).
 
