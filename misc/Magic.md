@@ -166,7 +166,7 @@ In ordinary matter this drag is wasted. The jostles point every which way, the e
 In [Magic Metal](Magic%20Metal.md) it's different. The pairs sit in the iron's electron shells and push the metal's own electrons into pairs as well. **Paired electrons are exactly how real superconductors carry current with zero resistance.** In real materials, the forces pairing electrons are so weak that only extreme cold keeps them together; in Magic Metal the magic force holds them, so it superconducts electricity at room temperature. Because the motes and the electrons are bound together, a flow of one drags the other cleanly. It is the one material where the two forces can usefully drive each other (see [Magic Metal — The bridge](Magic%20Metal.md#the-bridge-between-magic-and-electricity)):
 
 - **Magic into electricity** — motes fed through Magic Metal drag electrons into a current. This is a Founder **reactor**.
-- **Electricity into magic** — current run through Magic Metal drags motes along. This is an electric **pump**. It can move, concentrate, and line up motes, but never make them; only a planet's core does that (see [Motes](#motes)).
+- **Electricity into magic** — current run through Magic Metal drags motes along. This is an electric **pump**. It can move and concentrate motes, but never make them; only a planet's core does that (see [Motes](#motes)). A current carries no tone, so a pump can't line motes up by itself. It can only copy a tone from a master piece of Magic Metal (see [Magic Metal — Pumps](Magic%20Metal.md#pumps--electricity-into-magic)).
 
 Outside Magic Metal, the drag only matters at enormous currents:
 
