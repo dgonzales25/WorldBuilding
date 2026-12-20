@@ -104,7 +104,21 @@ Nothing else can do this. Every other material scatters the drag as heat long be
 
 ### A battery that refills itself
 
-Magic Metal's shared state refills faster than it leaks — but only while something is feeding them. On a world with a churning core, that something is the planet's constant upward flow of motes (see [Magic — Source](Magic.md#source)). Sitting on [Moko](../moko/Moko.md), a block of Magic Metal is a battery that recharges itself forever, with no fuel and no upkeep.
+Magic Metal's shared state refills faster than it leaks — but only while something is feeding them. On a world with a churning core, that something is the planet's constant upward flow of motes (see [Magic — Source](Magic.md#source)). Sitting on [Moko](../moko/Moko.md), a block of Magic Metal is a battery that recharges itself forever, with no fuel and no upkeep, though only as fast as the flow can refill it (see [How much it can supply](#how-much-it-can-supply)).
+
+#### How much it can supply
+
+A battery that refills itself still has a budget, and its size and place set it. Think of a well. Rain refills the ground, and a well draws on the ground around it. The planet's flow is the rain, the ground holds it, and Magic Metal is the well.
+
+- **At rest, size doesn't matter.** A full piece of any size sits in balance with the flow around it: nothing drains out and nothing needs refilling. A Dustbit and a Korum both stay full forever.
+- **Refilling from empty takes longer the bigger the piece.** A drained piece refills from the ground it touches. A bigger piece touches more ground, so charge pours back in faster, but what it holds grows faster still. A coin refills in a few hours (see [Currency](Currency.md#spending-power-doesnt-spend-the-coin)); a Korum takes longer, and a length of conduit longer again.
+- **Steady use can't outrun the flow.** Over time, a battery can only give out as much as the flow puts into the ground it draws on, the way a well can't pump more than the rain puts back. Draw harder and the battery keeps up only by draining the ground around it, and the drained patch spreads the longer it runs. So a device runs forever on its own only if it draws less than the flow crossing the ground it drains. A light draw can. A heavy one can't, however big and full its battery starts.
+- **Place matters as much as size.** The flow runs stronger deep underground, near fresh lava, and where the crust is thin at the poles (see [Magic — Source](Magic.md#source)), so a battery there supplies more for its size.
+
+Real physics puts the same limit on anything that runs on a natural flow, from a well to a geothermal plant: you can tap the flow, but you can't take out more than it brings in. Two things follow:
+
+- **Big installations make dead zones.** A large Founder installation drained the ground around it. Casters nearby recovered slowly and native life thinned out, because everything around it was competing for the same thin flow.
+- **Founders couldn't run on the ground under their feet.** A machine body draws far more than the flow crossing one patch of ground supplies. Founders charged from a grid fed by wide fields of buried Magic Metal, or swapped in charged batteries, which is also why drained batteries were sent back down to sit and refill.
 
 **Off a magic world, it starves completely.** With no core beneath it, there is no flow to refill it, and it only drains. The thin wind of motes drifting between the worlds is far too weak to make up the difference; even the trickle [Null](../null/Null.md) catches from Moko, enough to sustain life adapted to it, does nothing for a battery. Every piece of Magic Metal taken off a magic world is on a countdown.
 
