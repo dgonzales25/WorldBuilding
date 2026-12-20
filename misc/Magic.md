@@ -80,7 +80,7 @@ These rules are what make two casters fighting over the same object a contest (s
 
 Motes don't push on each other by touching. They trade glints, the way charged particles trade light. A glint is magic's messenger.
 
-- **Glints have a tiny mass.** A force carried by a particle with mass fades sharply past a certain distance (physicists call this a Yukawa force). For glints that distance is very long, far past anything a beginner can reach, so it only sets the absolute ceiling on magic's reach. A caster's actual range depends on their skill (see [Casting — Range](Casting.md#range)).
+- **Glints have a tiny mass.** A force carried by a particle with mass fades sharply past a certain distance (physicists call this a Yukawa force). For glints that distance is very long, well beyond what even the best masters reach, so it only sets the absolute ceiling on magic's reach. The same tiny mass is why a loose glint never breaks down (see below). A caster's actual range depends on their skill (see [Casting — Range](Casting.md#range)).
 - **Loose glints don't glow.** A glint shaken loose with nowhere to go flies off until ordinary matter absorbs it. Glints are far too light to break down on their own: a particle this light would outlast the universe before it decayed.
 - **Glints absorbed by ordinary matter become heat.** That's where sloppy casting's waste goes, and why a leaking store is faintly warm.
 
