@@ -23,7 +23,7 @@ Magic metal has many properties that can change depending on the way it was crea
 It can be made into is a superconductor for magical energy and electrical energy. This is the reason the [Founders](../species/Founders.md) harvested the creatures of this world. 
 
 - **Magic:** a single shared quantum state doesn't scatter. Motes pass through Magic Metal by joining that state and leaving it, with nothing to bounce off and no heat lost, and they come out still lined up the way they went in.
-- **Electricity:** the pairs sit in the same iron electron shells the metal's own electrons use, and they push those electrons into pairs too. Paired electrons are exactly how real superconductors carry current with zero resistance. In real materials only extreme cold keeps electron pairs together; in Magic Metal the magic force holds them, so it superconducts at room temperature (see [Magic — Magic and Electricity](Magic.md#magic-and-electricity)).
+- **Electricity:** the pairs sit in the same iron electron shells the metal's own electrons use, and they push those electrons into pairs too. Paired electrons are exactly how real superconductors carry current with zero resistance. In real materials only extreme cold keeps electron pairs together; in Magic Metal the pull of the whole shared state holds them, every pair in it acting together, so it superconducts at room temperature (see [Magic — Magic and Electricity](Magic.md#magic-and-electricity)).
 
 #### Why it holds up
 
