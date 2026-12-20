@@ -4,6 +4,8 @@
 
 Null metal is metal formed under such pressure that **its atoms have no slots at all**. Ordinary atoms have gaps in their outer electrons where a mote can sit (see [Magic — Slots](Magic.md#slots)); Null Metal's atoms are crushed so tightly together that those gaps never form. It can't hold or channel magic the way [Magic Metal](Magic%20Metal.md) does, or the way any other material can. One fact — no slots — is behind every one of its properties below.
 
+Real metal can do something like this. Squeezed hard enough, sodium stops being a metal and turns into a clear insulator, because its outer electrons get crowded into the spaces between the atoms (Yanming Ma and colleagues showed this in 2009). Null Metal is the same idea taken further: the gaps where a mote would sit are filled, and the electrons that would carry a current are locked in place, which is why it insulates against both magic and electricity.
+
 ## Properties
 
 ### Inert

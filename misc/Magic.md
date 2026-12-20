@@ -13,7 +13,7 @@ Six behaviors define magic, and each one comes out of the particle rules below:
 5. **Magic Metal superconducts** both magic and electricity (see [Magic and Electricity](#magic-and-electricity)).
 6. **Everyone has magic, but using it is trained and learned.** Casting takes both a disciplined mind and a trained body (see [Casting — Mind and Body](Casting.md#2-mind-and-body)).
 
-There is no creating material from nothing. Magic can only speed up or strengthen what's already there: you can't make fire appear, but you can make an existing fire burn hotter and bigger (see [Coupling](#coupling)). It takes magical stamina to do things for a long time or to learn to channel energy quickly. Levitating a small object is easy; levitating a city is impossible.
+There is no creating material from nothing. Magic does two things: it pushes and pulls, and it speeds up or strengthens what's already there. You can't make fire appear in empty air, because there's nothing there to burn, but you can make an existing fire burn hotter and bigger (see [Coupling](#coupling)). It takes magical stamina to do things for a long time or to learn to channel energy quickly. Levitating a small object is easy; levitating a city is impossible.
 
 ## The Particles
 
@@ -41,7 +41,7 @@ Motes, glints, and pairs aren't a strange corner of ordinary physics. They're a 
 
 ### Slots
 
-Motes sit in **slots**: gaps in an atom's outer electrons where a mote can settle. Most atoms have a few. **Iron has an unusual number**, which is why iron matters so much to magic, in [blood](#processing) and in [Magic Metal](Magic%20Metal.md).
+Motes sit in **slots**: gaps in an atom's outer electrons where a mote can settle. Most atoms have a few. **Iron has an unusual number**, which is why iron matters so much to magic, in [blood](#processing) and in [Magic Metal](Magic%20Metal.md). A few rare metals have even more, but they're scarce. Iron is the atom with plenty of slots that's everywhere: in rock, in ore, and in every creature's blood.
 
 How many slots an object has for its weight is its **capacity**: how many of its motes can be lined up, and so how strongly magic can move it for how heavy it is.
 
@@ -103,7 +103,7 @@ Motes don't push on each other by touching. They trade glints, the way charged p
 
 Two motes with exactly the same tone attract, but the pull between two alone is far too weak to hold them together. Packed into a dense enough crowd, they pair up anyway. That's real physics: Leon Cooper showed in 1956 that in a dense crowd of particles like these, any attraction, however faint, binds them into pairs, and it's how electrons pair up in real superconductors. Pairs follow different rules than single motes: **any number of pairs can share the same quantum state**, which single motes can't do. When enough pairs crowd together, they fall into one shared state that spans the whole object and moves as one.
 
-Because both motes in a pair have the same tone, every pair carries that tone, and a shared state of pairs has one tone as a whole. That's why [Magic Metal](Magic%20Metal.md) is always perfectly lined up. Real physics has pairs that keep a shared direction too: in superfluid helium-3, atoms pair up with their spins pointing the same way, and the pairs still share one state.
+Because both motes in a pair have the same tone, every pair carries that tone, and a shared state of pairs has one tone as a whole. That's why [Magic Metal](Magic%20Metal.md) is always perfectly lined up. Real physics has pairs like this. Inside neutron stars, neutrons, which all share the same isospin, pair up with their ordinary spins opposite and fall into one shared state. That's the same sturdy kind of pair Magic Metal has (see [Magic Metal — Why it holds up](Magic%20Metal.md#why-it-holds-up)).
 
 That only happens under the conditions that make [Magic Metal](Magic%20Metal.md): iron loaded with lined-up motes far past what the planet's flow gives it, forced into metal under heat and huge pressure. Ordinary iron catches only the flow's scrambled motes, too few and pointing every which way to start a shared state. **There is no Magic Metal without loaded iron**, and nature loads iron only two ways: blood, which does it in weeks, and a native skeleton fossilized against an iron vein, which takes ages (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)).
 
@@ -247,9 +247,9 @@ In the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) this is a working r
 
 ## Coupling
 
-Magic can only feed something that is already happening — a reaction that's running, an object that's moving, a force already at work. Magic amplifies; it doesn't start things.
+Besides pushing and pulling, which works on anything with slots, still or moving (see [Casting — Moving Things](Casting.md#4-moving-things)), everything magic does to matter is feeding something already there: a reaction that can run, an object that's moving, a force already at work. Magic never creates matter, and it never makes a reaction go that couldn't go on its own.
 
-Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air has nothing for the motes to couple to, so no fire appears. A sword swing is already moving, so motes can make it hit harder. This is why every spell needs a source.
+Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air has nothing for the motes to couple to, so no fire appears. Heating kindling until it catches doesn't break the rule, because the kindling was always able to burn (see [Casting — Heating](Casting.md#heating)). A sword swing is already moving, so motes can make it hit harder. This is why every spell needs a source.
 
 ### Tunneling
 
@@ -260,7 +260,7 @@ This is what healing and plant growth are:
 - **Healing** is speeding up the body's own repair reactions in the right order: clotting, then knitting tissue, then rebuilding.
 - **Plant growth** is speeding up photosynthesis and cell division.
 - **Getting it wrong is dangerous.** Speeding the wrong reaction burns, poisons, or causes tumors and wild overgrowth.
-- **Nothing comes from nothing.** Magic only speeds reactions that could already happen. A healed patient's body pays the material cost, so patients wake starving and thin. A plant still needs water, soil, and light, and forced crops strip a field.
+- **Nothing comes from nothing.** Magic only speeds reactions that could already happen. Real catalysts work the same way: they change how fast a reaction goes, never whether it can. A healed patient's body pays the material cost, so patients wake starving and thin. A plant still needs water, soil, and light, and forced crops strip a field.
 
 This is why healing and growth are learned rather than instinctive: the power is easy, but knowing which reactions to push, and in what order, is not. See [Casting — Healing](Casting.md#healing).
 
