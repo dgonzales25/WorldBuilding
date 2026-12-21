@@ -20,7 +20,7 @@ The same fact cuts the other way: a Null blade can't be thrown with magic, or pu
 
 ### Superinsulator
 
-It can be made into a superinsulator for magical energy and electrical energy. With no slots, there's nothing to pass a mote along, and it swallows glints instead of passing them on, so magic stops dead at its surface.
+It can be made into a superinsulator for magical energy and electrical energy. With no slots, there's nothing to pass a mote along, so charge stops dead at its surface.
 
 It is the **only** known magical insulator. Every other material conducts magic to some degree (see [Magic — Conductors](Magic.md#conductors)), which makes Null Metal the only way to fence magic in, route it, or keep it out:
 

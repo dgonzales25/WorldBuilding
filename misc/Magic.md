@@ -19,23 +19,24 @@ There is no creating material from nothing. Magic does two things: it pushes and
 
 | Particle | What it is | What it does |
 |---|---|---|
-| **Mote** | A matter particle, like an electron, that carries a [tone](#tone) | Carries and stores magic energy. Made only in a planet's core. |
-| **Glint** | A force-carrier particle, like a photon | Motes push and pull on each other by trading glints. A loose glint flies off until something absorbs it as heat. |
+| **Mote** | A matter particle, like an electron, that carries a [tone](#tone) | Carries and stores magic energy. Made only in a hot planetary core, at a seed. |
+| **Glint** | A force-carrier particle, like a photon | Motes push and pull on each other by trading glints. A loose glint flies off through everything, unseen. |
 | **Pair** | Two motes with the same tone, bound together | Found only in [Magic Metal](Magic%20Metal.md). Pairs are what let it superconduct. |
+| **Seed** | A very heavy speck of exotic matter left over from the birth of the universe | The one thing that can break the mote count. Every mote was made at one (see [Seeds](#seeds)). |
 
 ## The Mote Family
 
 Motes, glints, and pairs aren't a strange corner of ordinary physics. They're a family of their own, alongside the electrons, quarks, and light of everyday matter. Real physicists search for families like this and call them a **hidden sector**: particles with their own force that touch ordinary matter only weakly. Five things make this one a family:
 
-- **Its own count.** Every mote carries one unit of **mote number**, and the total never changes, the way the total electric charge never does. An antimote counts as minus one (see [Antimotes](#antimotes)). That's the rule behind [motes never being created or destroyed above ground](#motes). The count breaks only in the heat of a planet's core, the one place hot enough to make motes (see [Source](#source)). Real physics has the same kind of rule: the number of protons and neutrons in the universe stays fixed everywhere except under extreme conditions, like those just after the Big Bang. A cold core never gets hot enough, which is why [Null](../null/Null.md) makes none.
+- **Its own count.** Every mote carries one unit of **mote number**, and the total never changes, the way the total electric charge never does. An antimote counts as minus one (see [Antimotes](#antimotes)). That's the rule behind [motes never being created or destroyed above ground](#motes). The count breaks only at a [seed](#seeds), and only when particles strike it hard enough, which happens only in the heat of a planet's core (see [Source](#source)). Real physics has the same kind of rule: the number of protons and neutrons in the universe stays fixed everywhere except under extreme conditions, like those just after the Big Bang. A cold core never gets hot enough, which is why [Null](../null/Null.md) makes none.
 - **Its own force.** Glints carry a force that only motes feel directly. That's why a magnet doesn't move a lined-up object and magic doesn't move a compass (see [Magic and Magnetism](#magic-and-magnetism)). In real-physics terms, a glint is a very light particle with no spin of its own that carries [tone](#tone) itself. Trading a carrier like that gives exactly the tone rule: same tones attract, opposite tones repel, and nothing twists. Nuclear physicists use a particle of this kind (the a0 meson) in their models of the force between protons and neutrons. Because glints carry tone, trading them can also turn a mote's tone, which is how alignment spreads (see [Alignment](#alignment)). Between any two motes the force is extremely weak, which is the price of glints being so light (see [Glints](#glints)); magic is strong only when huge numbers of motes act together.
 - **A stable lightest member.** The mote is the lightest particle that carries mote number, so it has nothing lighter to turn into and can never decay. An electron is stable for exactly the same reason. Motes only move; they never wear out.
-- **A weak link to ordinary matter.** Without one, motes would pass straight through everything, the way real neutrinos pass through the whole planet. The link is weak but real (physicists call it a **portal**), and everything magic does to matter goes through it: motes settling into [slots](#slots) in an atom's outer electrons, the drag between motes and electrons (see [Magic and Electricity](#magic-and-electricity)), and loose glints being [absorbed as heat](#glints). Because the link is weak, magic and electricity stay separate forces that only meet inside the atoms they share.
+- **A weak link to ordinary matter.** Without one, motes would pass straight through everything, the way real neutrinos pass through the whole planet. The link is weak but real (physicists call it a **portal**), and everything magic does to matter goes through it: motes settling into [slots](#slots) in an atom's outer electrons, the drag between motes and electrons (see [Magic and Electricity](#magic-and-electricity)), and motes handing energy to the atoms around them [as heat](#glints). Because the link is weak, magic and electricity stay separate forces that only meet inside the atoms they share.
 - **Its own composites.** A [pair](#pairs) is two motes bound together, the way electrons pair up in a real superconductor. Motes are fermions, like electrons: no two can share a state. Two together make a boson, which can, so pairs can crowd into the one shared state that makes Magic Metal.
 
 ## Motes
 
-**Motes are never created or destroyed above ground.** They are made in a planet's core and nowhere else; after that, they only move. What looks like magic "decaying" is motes leaking out of wherever they were stored and scattering into the background. Magical energy is never lost, only spread too thin to use.
+**Motes are never created or destroyed above ground.** They are made at [seeds](#seeds) in a hot planetary core and nowhere else; after that, they only move. What looks like magic "decaying" is motes leaking out of wherever they were stored and scattering into the background. Magical energy is never lost, only spread too thin to use.
 
 **Magical energy** is what motes carry when they have somewhere to go and are lined up enough to do something. A large store of motes with a path to flow down is powerful; the same number of motes spread evenly, or pointing every which way, does nothing.
 
@@ -49,7 +50,7 @@ How many slots an object has for its weight is its **capacity**: how many of its
 
 ### Antimotes
 
-Every particle that carries a count has an antiparticle with the opposite count. Real physics allows no exception (the rule behind it is called CPT symmetry), so **antimotes exist**, and each one counts as minus one mote. A mote and an antimote that meet destroy each other, and the count doesn't change, since one plus minus one is zero. Their energy comes out as a burst of glints, which whatever is nearby soaks up as heat.
+Every particle that carries a count has an antiparticle with the opposite count. Real physics allows no exception (the rule behind it is called CPT symmetry), so **antimotes exist**, and each one counts as minus one mote. A mote and an antimote that meet destroy each other, and the count doesn't change, since one plus minus one is zero. Their energy comes out as a burst of glints, which fly off through everything without a trace (see [Glints](#glints)).
 
 **Why there are none around.** The core breaks the count unevenly: it makes far more motes than antimotes. Real physics needs the same three things to explain why our universe is made of matter rather than antimatter (Andrei Sakharov listed them in 1967): something that breaks the count, a process that favors one side, and conditions that never settle into balance. The core has all three. It breaks the count, it favors motes, and it never settles, because motes keep streaming up and out of it. The few antimotes it makes land among vastly more motes and are destroyed almost at once. None reach the surface.
 
@@ -94,8 +95,8 @@ Motes don't push on each other by touching. They trade glints, the way charged p
 
 - **Glints have a tiny mass.** A force carried by a particle with mass fades sharply past a certain distance (physicists call this a Yukawa force). For glints that distance is very long, well beyond what even the best masters reach, so it only sets the absolute ceiling on magic's reach. The same tiny mass is why a loose glint never breaks down (see below). A caster's actual range depends on their skill (see [Casting — Range](Casting.md#range)).
 - **Their lightness is why magic is weak one mote at a time.** In real physics, a force carrier's own interactions tend to drag its mass up. A carrier can only stay as light as a glint if everything that trades it pulls on it very weakly. So the price of magic's long reach is that a single mote does almost nothing, and every effect magic has comes from huge numbers of lined-up motes acting together (see [Tone](#tone)).
-- **Loose glints don't glow.** A glint shaken loose with nowhere to go flies off until ordinary matter absorbs it. Glints are far too light to break down on their own: a particle this light would outlast the universe before it decayed.
-- **Glints absorbed by ordinary matter become heat.** That's where sloppy casting's waste goes, and why a leaking store is faintly warm.
+- **Loose glints pass through everything.** A glint shaken loose with nowhere to go flies off and keeps going. Each mote grips a glint so weakly that a loose one goes straight through walls, people, and the whole planet, the way real neutrinos do. Ordinary atoms can't take one in at all: a glint carries tone, and only a mote has tone to absorb it with. Glints are also far too light to break down: a particle this light would outlast the universe before it decayed.
+- **The heat comes from the motes, not the glints.** Motes do touch atoms, through the weak link that holds them in slots (see [The Mote Family](#the-mote-family)). A mote that tunnels out of a trap comes out moving, and it slows down bumping through the atoms around it, which leaves them warmer. Real alpha particles do the same: they tunnel out of radioactive atoms and stop in the rock around them, and much of Earth's own inner heat comes from this. A mote dropping into a slot gives up its spare energy to the atom the same way, and motes forced through a resistant material jostle its atoms at every hop. That's where sloppy casting's waste goes, and why a leaking store is faintly warm.
 
 **Magic makes no light of its own.** You never see magic itself, only what it moves and what it heats.
 
@@ -109,19 +110,31 @@ That only happens under the conditions that make [Magic Metal](Magic%20Metal.md)
 
 ## Source
 
-The source of magical energy is the core of the planet. **Heat is what makes motes**, and only a planet's core is hot enough. What matters is how hot the core is, not whether it's molten: a cold core makes none, and even a solid core would make them if it were hot enough. Real planets have hot solid cores; Earth's inner core is solid and hotter than the liquid around it. How much magic a world has depends on its core:
+The source of magical energy is the core of a planet. Motes are made there at **[seeds](#seeds)**, specks of exotic matter that sank to the middle of every world in this system as it formed, and **heat is what makes the seeds work**. What matters is how hot the core is, not whether it's molten: a cold core makes none, and even a solid core would make them if it were hot enough. Real planets have hot solid cores; Earth's inner core is solid and hotter than the liquid around it. Every world here holds about the same share of seeds, so how much magic a world has depends on how hot its core is:
 
 - [Moko](../moko/Moko.md) — a large, hot, churning core. Strong, steady output.
-- [Null](../null/Null.md) — a cold, solid core. No output of its own; it lives on the trickle drifting over from Moko.
+- [Null](../null/Null.md) — a core that has cooled. Its seeds are still there, but nothing strikes them hard enough anymore. No output of its own; it lives on the trickle drifting over from Moko.
 - [Fae](../solar-system/Fae.md) — a chaotic core that churns in surges and eddies. Each surge carries hotter material into the deep zone where motes are made, and because output climbs so steeply with heat (see [Steep with heat](#steep-with-heat)), a small swing in temperature makes a large swing in magic. Its output gusts instead of flowing steadily. This is the physical root of Fae's wild magic.
+- **The Founders' homeworld** — no iron core. Its seeds sank to its middle like everyone else's, but they sit in a center that never got hot enough to work them. When a world's iron sinks to form a core, the fall releases enormous heat; forming Earth's core heated the whole planet by well over a thousand degrees. A world whose iron stayed locked in its rock never got that heat.
+
+### Seeds
+
+A seed is a speck of exotic matter, far heavier than any atom: a twist in the field glints belong to, tied so it can't come undone. Seeds were made in the heat just after the Big Bang, and they're the only thing that can break the mote count. Particles that strike a seed hard enough can come away as motes, which nothing else allows.
+
+Real physics predicts something very like this. Theories that unite the forces predict **magnetic monopoles**: very heavy leftovers from the Big Bang, each a twist in a field that can't come undone. In 1981 and 1982 Valery Rubakov and Curtis Callan showed that a monopole would break a count that everything else keeps: protons passing close to one would decay. No one has ever found one. Searches running since the 1980s have recorded at most a single possible sighting, by Blas Cabrera in 1982, and it was never repeated.
+
+- **Every world here got a share.** This system formed from a cloud of gas that happened to hold seeds. Ordinary matter barely touches them, so they drifted through the young worlds and settled at the middle of each one, the heaviest things there. Each world caught about the same amount. What differs between worlds is how hot the core around them is.
+- **Most star systems have none.** Seeds are so rare that most clouds of gas never held any, and the one Earth formed from didn't. Earth's core is hot, but there's nothing in it for the heat to work on. That's why the life the [Ark](The%20Ark.md) carried had no magic until it reached Moko.
+- **The sun makes none that get out.** It caught seeds from the same cloud, and its center is far hotter than any planet's. But that heat strips every atom bare, and a bare atom has no [slots](#slots). Motes move through matter only by hopping from slot to slot, the same rule that makes [Null Metal](Null%20Metal.md) an insulator (see [Conductors](#conductors)), so motes made at the sun's center have nowhere to go. They pile up around the seeds until that store is full, and then production stops (see [A store that keeps itself full](#a-store-that-keeps-itself-full)).
+- **Colliders can't make them.** A seed is far too heavy for any collider to make: a real monopole would weigh about as much as a cluster of bacteria, packed into a single particle. Without a seed, no collision can break the count. A collider could in principle make a mote and an antimote together, or a glint, since that leaves the count unchanged. But magic's family touches ordinary matter only through its weak link, so it would almost never happen, and anything made would fly out of the detector unseen, like a neutrino, showing up only as a sliver of missing energy. Real searches for hidden particles like these still leave plenty of room, so Earth's physicists never had reason to find them.
 
 ### Steep with heat
 
-The process that breaks the count only happens when particles in the core collide hard enough, and the share of collisions that hard climbs steeply with temperature. A little hotter means far more motes; a little cooler means far fewer. Real processes that need a hard enough collision behave the same way. It's why many chemical reactions roughly double in speed with every ten degrees of warming, and why the process that set the universe's count of matter ran only in the first instants after the Big Bang.
+A seed only breaks the count when particles strike it hard enough, and the share of collisions that hard climbs steeply with temperature. A little hotter means far more motes; a little cooler means far fewer. Real processes that need a hard enough collision behave the same way. It's why many chemical reactions roughly double in speed with every ten degrees of warming, and why the process that set the universe's count of matter ran only in the first instants after the Big Bang.
 
 ### A store that keeps itself full
 
-Any process that makes particles can also run backward. In the core both directions run at once, and they balance at a set fullness: the hotter the core, the fuller it stays. Motes that sink back into the core can be destroyed there.
+Any process that makes particles can also run backward. In the core both directions run at once, and they balance at a set fullness: the hotter the core, the fuller it stays. Motes that sink back into the core can be destroyed there, at the same seeds.
 
 So the core doesn't push motes out. It's a store that keeps itself full, and everything above it is emptier, so motes run downhill from the core outward, the same way they run from any full store into an emptier one (see [Drawing](#drawing)). As they leave, the core makes more to stay at its level. The result is a **constant, slow upward flow of motes through the whole planet** and out into space. Life on Moko evolved bathed in that flow the way plants evolved in sunlight.
 
@@ -151,7 +164,7 @@ Resistance belongs to the object, not just the material. Two iron bars of differ
 | Moderate | Fresh water, living bone, wood, soil |
 | High | Stone, dead bone, glass |
 | Very high | Air — its atoms are far apart, and every gap scrambles a little more |
-| Total | [Null Metal](Null%20Metal.md) — the only insulator; it has no slots, and it swallows glints |
+| Total | [Null Metal](Null%20Metal.md) — the only insulator; it has no slots, so no mote can cross it |
 
 Resistance decides three things:
 
@@ -176,7 +189,7 @@ Trapped motes leak one at a time. A mote in a trap can't climb over the trap's w
 - **Tighter traps last far longer.** A slightly thicker wall makes slipping through it far less likely, so half-lives range from moments to ages. Crystal traps are among the tightest (see [Lineages — Crystal bones](Lineages.md#crystal-bones)); a potion fades much sooner. Real half-lives span the same kind of range, from a split second to billions of years.
 - **The more stored, the more radiates.** That radiation can be measured to gauge someone's magical reserves. In living creatures it's called an aura (see [Casting — Aura reading](Casting.md#aura-reading)).
 
-When a mote breaks free of a trap it throws off a glint, which whatever is nearby soaks up as heat (see [Glints](#glints)). That's why [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) stay warm.
+A mote that slips out of a trap comes out moving, and it slows down among the atoms around it, warming them (see [Glints](#glints)). That's why [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) stay warm.
 
 **Magic dust:** a flare pushes motes out without a focus. Those loose motes latch onto floating dust, and because they come from one creature's blood they share its tone, so the charged grains pull together into a drifting haze that clings to clothes and skin. The haze falls apart and settles as the motes leak back into the background.
 
@@ -253,7 +266,7 @@ Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air h
 
 ### Tunneling
 
-The subtlest form of coupling is chemical. The chemistry of life depends on quantum tunneling: enzymes work partly by letting tiny particles slip through energy barriers they couldn't climb over, and this is real biology. Glints can make tunneling more likely in one specific chemical bond, which **speeds up one specific reaction**.
+The subtlest form of coupling is chemical. The chemistry of life depends on quantum tunneling: enzymes work partly by letting tiny particles slip through energy barriers they couldn't climb over, and this is real biology. Lined-up motes sitting in a molecule's atoms can make tunneling more likely in one specific chemical bond, which **speeds up one specific reaction**.
 
 This is what healing and plant growth are:
 

@@ -127,7 +127,7 @@ A crystal gives up its motes when it's strained. Pull on it a little and some of
 
 The flip side is that hard exertion always loosens a little charge. A native running for its life is leaking magic from every joint.
 
-**Casting warms them.** Every pocket that opens throws off a glint, and the flesh around the crystal soaks it up as heat (see [Magic — Glints](Magic.md#glints)). A native that has been fighting runs hot along its bones.
+**Casting warms them.** Every mote that leaves a pocket comes out moving and slows down in the flesh around the crystal, warming it (see [Magic — Glints](Magic.md#glints)). A native that has been fighting runs hot along its bones.
 
 ### Focus — every bone is loaded
 
@@ -207,7 +207,7 @@ The Founders didn't only farm the Ark's descendants; they rebuilt them. Most of 
 
 ## Other Worlds
 
-- **The Founders' homeworld** has no flow at all. Ark life there carries no magic, which is why the Humans only began to change once they reached Moko.
+- **The Founders' homeworld** has no flow at all. It holds seeds like every world here, but it has no iron core, so its center never got hot enough to work them (see [Magic — Source](Magic.md#source)). Ark life there carries no magic, which is why the Humans only began to change once they reached Moko.
 - **[Null](../null/Null.md)** gets only a trickle from Moko, so its life doesn't keep a store of its own. It **borrows**: [Flergs](../biomes/eurytopic/fauna/Flergs.md) stick charged things to their bodies and absorb them by contact; wild [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) take charge by eating; and other creatures gave up storing magic altogether, which is what made them the raw material for [Null Metal](Null%20Metal.md).
 - **[Cinder](../cinder/Cinder.md)** has its own native line, of which only [Sky Jellies](../biomes/eurytopic/fauna/Sky%20jellies.md) are described so far.
 - **[Fae](../solar-system/Fae.md)** has a gusting core. Life there would need stores that fill fast during surges and hold through the lulls.
