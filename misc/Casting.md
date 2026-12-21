@@ -396,6 +396,8 @@ Plant growth works the same way. The grower has to know which reactions to push 
 
 Those leaking motes are lined up with their owner's signature, so someone else's aura pushes or pulls faintly against your own charge, depending on how your two axes sit. Aura reading is learning to feel that push.
 
+What a reader feels is those leaked motes arriving in their own skin. The pull of someone's stored charge reaches further, but it acts on the reader's whole body at once and is far too faint to notice, like the gravity of a person standing beside you. Motes landing in the nerve-rich skin and shoving against its charge are what the nerves pick up. That's why [Null Metal](Null%20Metal.md#superinsulator), which stops motes but not the pull, can hide an aura.
+
 #### Strength
 
 Every stored mote has the same small chance of leaking (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)), so **the bigger someone's reserve, the stronger their aura.** That makes the aura the most direct way to gauge how powerful someone is.
@@ -424,7 +426,7 @@ Reading means quieting your own flow: a slow heart and steady breathing, so your
 
 Hiding works through the same gates casters use to aim (see [Choosing the bone](#choosing-the-bone-vascular-switching)). The aura leaves through the skin, so a mage who pulls blood away from the skin and holds it deep in the body cuts their aura down. Holding those gates is constant effort, like holding a muscle tense, and a hidden mage gives themselves away the moment they relax or cast.
 
-A body wrapped in [Null Metal](Null%20Metal.md#superinsulator) reads as a blank. Because the metal blocks the aura entirely, that blank is suspicious in its own right.
+A body wrapped in [Null Metal](Null%20Metal.md#superinsulator) reads as a blank. Because the metal stops every leaking mote, that blank is suspicious in its own right.
 
 ## Worked Examples
 
