@@ -8,7 +8,7 @@ Curtains of colored light that ripple across the night sky near the poles. Auror
 
 A hot, churning core does two things at once. Its heat makes motes (see [Magic — Source](Magic.md#source)), and its moving molten metal makes the world's magnetic field, the same way Earth's core does. That field catches charged particles streaming from the sun and funnels them down into the upper air near the poles, where they strike the gas and make it glow. Each world's aurora is colored by its own air: on Earth, oxygen glows green and red and nitrogen glows blue and purple.
 
-So a world with strong magic has a magnetic field, and a world with a magnetic field has auroras.
+So a world with strong magic usually has a magnetic field, and a world with a magnetic field has auroras. Not always: a core can be hot enough to make motes without churning (see [Magic — Source](Magic.md#source)), and a hot core that doesn't churn makes no field. Real Venus is hot inside and has none.
 
 ## Worlds
 

@@ -6,6 +6,8 @@ Null metal is metal formed under such pressure that **its atoms have no slots at
 
 Real metal can do something like this. Squeezed hard enough, sodium stops being a metal and turns into a clear insulator, because its outer electrons get crowded into the spaces between the atoms (Yanming Ma and colleagues showed this in 2009). Null Metal is the same idea taken further: the gaps where a mote would sit are filled, and the electrons that would carry a current are locked in place, which is why it insulates against both magic and electricity.
 
+Real high-pressure sodium turns back into an ordinary metal once the pressure comes off. Null Metal doesn't, for the same reason diamond doesn't turn back into graphite: diamond only forms under huge pressure, but once it has, its atoms have no easy path back, so it lasts at the surface for billions of years.
+
 ## Properties
 
 ### Inert
@@ -20,9 +22,11 @@ The same fact cuts the other way: a Null blade can't be thrown with magic, or pu
 
 ### Superinsulator
 
-It can be made into a superinsulator for magical energy and electrical energy. With no slots, there's nothing to pass a mote along, and it swallows glints instead of passing them on, so magic stops dead at its surface.
+It can be made into a superinsulator for magical energy and electrical energy. With no slots, there's nothing to pass a mote along, so charge stops dead at its surface.
 
-It is the **only** known magical insulator. Every other material conducts magic to some degree (see [Magic — Conductors](Magic.md#conductors)), which makes Null Metal the only way to fence magic in, route it, or keep it out:
+**It blocks motes, not the pull.** The force between lined-up motes passes straight through Null Metal, and nothing else can stop it either. A force where like attracts like can't be shielded: anything put in the way gets lined up and adds to the pull instead of cancelling it (see [Magic — Cling](Magic.md#cling)). That's the same reason there's no shield against gravity. It rarely matters, because almost everything magic does starts with loading motes into something, and that's the part Null Metal stops. But a target that's already loaded can still be pushed or pulled through a Null shield.
+
+It is the **only** known magical insulator. Every other material conducts magic to some degree (see [Magic — Conductors](Magic.md#conductors)), which makes Null Metal the only way to fence charge in, route it, or keep it out:
 
 - **Founder technology** needed it anywhere magic had to be channelled — reactors, battery casings, the wiring that fed the [transit skids](Magic%20Metal.md#canyons). This is the reason the [Founders](../species/Founders.md) harvested the creatures of [Null](../null/Null.md).
 - **Batteries** of free motes would drain into whatever they touched without a Null Metal casing. Dead Founder batteries can be worth as much for their casing as anything inside.

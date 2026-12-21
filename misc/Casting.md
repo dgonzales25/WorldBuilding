@@ -18,7 +18,7 @@ Creatures soak up the planet's upward flow of motes through their skin, and the 
 
 ### Marrow storage
 
-Red bone marrow is where blood cells are made, and it's where the body keeps its deep reserve. Marrow builds fresh blood cells, charges them, and holds a store of motes far larger than what's circulating at any moment. A mage who has run their blood dry can still draw on marrow — slowly, and at a cost they feel for days.
+Red bone marrow is where blood cells are made, and it's where the body keeps its deep reserve. Marrow builds fresh blood cells, charges them, and holds a deep reserve of its own. It's smaller than what's circulating, since most of the body's caged iron is in the blood, but it's held tighter and kept back for when the blood runs dry. A mage who has run their blood dry can still draw on marrow — slowly, and at a cost they feel for days.
 
 Because blood cells are born inside the bone, **they leave the marrow already lined up with the bone's own axis**, the caster's [signature](#signatures). Blood keeps flowing back through the bones for the rest of its life, so charge that came in from outside is slowly turned into line too.
 
@@ -140,7 +140,7 @@ Push and pull are the two ends of the same axis:
 
 - **Pull** — send motes in your own tone, the same as the ones in your bone and blood. Load the target with them and it's drawn toward you, most strongly toward the bone you're casting through.
 - **Push** — send them in the opposite tone. The target is repelled. Pushing is a native technique, not a trick. It's a little harder than pulling only because the caster has to reverse the usual nerve pattern on the bone (see [Bone as a tone filter](#bone-as-a-tone-filter)), which takes finer control.
-- **Hold** — load different parts of the target with opposite tones, or balance a push from one bone against a pull from another, pinning an object in place. A hold never balances by itself, so the caster has to correct it constantly. That's why it's expensive to maintain and the hardest of the three.
+- **Hold** — push or pull just hard enough to balance another force on the target, like gravity on a floating stone or a rival's push, pinning it in place. Loading different parts of one object with opposite tones doesn't work, because the object [blends](Magic.md#alignment) them back into one direction. A hold never balances by itself: a fixed push that holds steady one way always leaves another way unsteady (Samuel Earnshaw proved this in 1842), so the caster has to correct it constantly. That's why it's expensive to maintain and the hardest of the three.
 
 Null Metal can't be pushed or pulled at all. It has no slots, so there's nothing to line up (see [Null Metal — Unblockable](Null%20Metal.md#unblockable)).
 
@@ -250,25 +250,26 @@ Healing works by speeding up chemical reactions (see [Healing](#healing)), so th
 
 ### Contests
 
-An object can only point one way (see [Magic — Alignment](Magic.md#alignment)). When two mages load the same object along two different axes, it can't stay split, so **every fight over an object is a tug of war**:
+An object settles on one direction (see [Magic — Alignment](Magic.md#alignment)). When two mages load the same object along two different axes, it can't stay split. It turns to a blend of the two, so **every fight over an object is a tug of war**:
 
-- **Whoever has more lined-up motes in the object wins.** That comes down to how much charge each mage puts in, how cleanly they align it, and how close they are.
-- **It snaps, it doesn't slide.** The object stays with one mage until the other passes a tipping point. Then the motes inside swing over all at once, the way a magnet's direction flips. The object jerks out of one mage's control and into the other's.
-- **Holding is cheaper than taking.** A challenger has to beat the holder by a clear margin, not just match them.
+- **The object points between them, weighted toward whoever has more lined-up motes in it.** That comes down to how much charge each mage puts in, how cleanly they align it, and how close they are. Each mage feeds whichever end of their axis lies closer to where the object already points.
+- **It slides, it doesn't snap.** As one side outfeeds the other, the object's tone turns toward them a little at a time, patch by patch as each tears loose from its snags. Real magnets turn the same way: their domain boundaries jump in tiny steps, but there are so many steps that the turn looks smooth.
+- **A contested object works badly for both.** A mage's push or pull only acts on the part of the object's alignment that lies along their own axis. An object turned partway between two axes answers each mage at partial strength, and one at right angles to a mage's axis doesn't answer them at all. A stolen object comes away gradually: it goes sluggish in the holder's grip long before it's fully the challenger's.
+- **Holding is cheaper than taking.** Snags hold a lined-up object where it is, so a challenger has to push past them before the object starts to turn at all. The holder only has to keep it where it already sits.
 - **Touch beats range.** The mage with a hand on the object wins almost every even contest.
 
 **How close the signatures are** changes how a contest goes:
 
 - **Close axes** — taking an object is a small turn, so it's easy to steal. Close-signature mages also combine their power well when they work together, since their motes point nearly the same way. Matched casting teams are often family.
-- **Axes at right angles** — the hardest object to take. The two mages' motes barely affect each other, so the challenger has to overwhelm the object's whole alignment.
-- **Distant axes working together** partly waste each other's effort when they cast at the same target.
+- **Axes at right angles** — the hardest object to take. A challenger always feeds whichever end of their axis is closer, so any other angle leaves them less than a right angle to turn. At right angles both ends are equally far, and the challenger has to turn the object the whole way across.
+- **Distant axes working together** partly waste each other's effort when they cast at the same target: the object points between them, and neither gets its full strength.
 
 #### Keyed items
 
 An object a mage has deliberately lined up with their signature stays **keyed** until the alignment fades. Ordered materials like metal hold it longest. A keyed item:
 
 - **Answers its owner more easily** than anyone else, since it's already lined up.
-- **Resists thieves.** Anyone else has to win a contest against the owner's alignment before they can move it with magic.
+- **Resists thieves.** Anyone else has to turn it away from the owner's alignment before it answers them fully, and it fights back the whole way.
 - **Identifies its owner.** A trained reader can feel whose signature it holds.
 
 ### Living targets
@@ -364,7 +365,7 @@ Every kind of magic can be learned by anyone. There's no inborn gift that opens 
 | Contests and keying | Moderate | Reading another signature and outlasting it, or locking an object's alignment so it holds (see [Contests](#contests)). |
 | Plant growth and healing | Hard | The power is easy; the knowledge is not. Speeding the right reactions in the right order is a craft learned from teachers (see [Healing](#healing)). |
 | Gas | Hard | Air has very high resistance and almost no capacity. It scrambles alignment constantly and barely moves when pushed, so a useful gust means lining up a huge volume at once. |
-| Hold | Hard | Balanced pushes and pulls at once, kept steady (see [Push, pull, and hold](#push-pull-and-hold)). |
+| Hold | Hard | A push or pull balanced against another force and corrected constantly, because it never balances by itself (see [Push, pull, and hold](#push-pull-and-hold)). |
 | Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a dense mass, like a concentrated version of magic dust. The motes are lined up, so they all attract each other: the mass keeps collapsing until its motes are packed too tight to crowd any closer (the same thing that holds up a white dwarf star), and it drags nearby matter into line with it. Shaping it and keeping it from pulling in everything around it takes a [hold](#push-pull-and-hold) around something that's fighting back. Any mage could learn it, but few do: the technique is hard to work out alone, and the people who know it rarely teach it. |
 | Signature forgery | Extremely rare | Turning your own motes to match someone else's axis. Forbidden nearly everywhere (see [Signatures](#signatures)). |
 
@@ -396,6 +397,8 @@ Plant growth works the same way. The grower has to know which reactions to push 
 
 Those leaking motes are lined up with their owner's signature, so someone else's aura pushes or pulls faintly against your own charge, depending on how your two axes sit. Aura reading is learning to feel that push.
 
+What a reader feels is those leaked motes arriving in their own skin. The pull of someone's stored charge reaches further, but it acts on the reader's whole body at once and is far too faint to notice, like the gravity of a person standing beside you. Motes landing in the nerve-rich skin and shoving against its charge are what the nerves pick up. That's why [Null Metal](Null%20Metal.md#superinsulator), which stops motes but not the pull, can hide an aura.
+
 #### Strength
 
 Every stored mote has the same small chance of leaking (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)), so **the bigger someone's reserve, the stronger their aura.** That makes the aura the most direct way to gauge how powerful someone is.
@@ -424,7 +427,7 @@ Reading means quieting your own flow: a slow heart and steady breathing, so your
 
 Hiding works through the same gates casters use to aim (see [Choosing the bone](#choosing-the-bone-vascular-switching)). The aura leaves through the skin, so a mage who pulls blood away from the skin and holds it deep in the body cuts their aura down. Holding those gates is constant effort, like holding a muscle tense, and a hidden mage gives themselves away the moment they relax or cast.
 
-A body wrapped in [Null Metal](Null%20Metal.md#superinsulator) reads as a blank. Because the metal blocks the aura entirely, that blank is suspicious in its own right.
+A body wrapped in [Null Metal](Null%20Metal.md#superinsulator) reads as a blank. Because the metal stops every leaking mote, that blank is suspicious in its own right.
 
 ## Worked Examples
 
@@ -451,7 +454,7 @@ Rough values for everyday materials. Every object varies — purity, grain, mois
 
 **Recoil** is the same as throwing a sword by hand, plus the push — a braced stance is enough.
 
-**Why defenders can parry it:** once the sword leaves the thrower's hand, nobody is holding it. It arrives still lined up with the thrower's signature, but with no one touching it to defend that alignment. A defender's flare floods it with their own motes at zero distance, wins the [contest](#contests) easily, sets the blade on the push end of their own axis, and shoves it aside. Flaring from the wrong end is the classic beginner's mistake: the blade lines up with the defender's own bones and is pulled straight in. That's why parrying is trained, not instinctive. A blade still in an enemy's hand is much harder to turn, because the enemy is holding it.
+**Why defenders can parry it:** once the sword leaves the thrower's hand, nobody is holding it. It arrives still lined up with the thrower's signature, but with no one touching it to defend that alignment. A defender's flare floods it with their own motes at zero distance, far outweighing the charge it was thrown with, so the blend swings almost entirely to the push end of the defender's axis (see [Contests](#contests)), and the blade is shoved aside. Flaring from the wrong end is the classic beginner's mistake: the blade lines up with the defender's own bones and is pulled straight in. That's why parrying is trained, not instinctive. A blade still in an enemy's hand is much harder to turn, because the enemy is holding it.
 
 A [Null Metal](Null%20Metal.md#unblockable) blade can't be thrown this way at all — it can't take a charge — but for the same reason it can't be parried with magic either.
 
