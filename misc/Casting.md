@@ -250,25 +250,26 @@ Healing works by speeding up chemical reactions (see [Healing](#healing)), so th
 
 ### Contests
 
-An object can only point one way (see [Magic — Alignment](Magic.md#alignment)). When two mages load the same object along two different axes, it can't stay split, so **every fight over an object is a tug of war**:
+An object settles on one direction (see [Magic — Alignment](Magic.md#alignment)). When two mages load the same object along two different axes, it can't stay split. It turns to a blend of the two, so **every fight over an object is a tug of war**:
 
-- **Whoever has more lined-up motes in the object wins.** That comes down to how much charge each mage puts in, how cleanly they align it, and how close they are.
-- **It snaps, it doesn't slide.** The object stays with one mage until the other passes a tipping point. Then the motes inside swing over all at once, the way a magnet's direction flips. The object jerks out of one mage's control and into the other's.
-- **Holding is cheaper than taking.** A challenger has to beat the holder by a clear margin, not just match them.
+- **The object points between them, weighted toward whoever has more lined-up motes in it.** That comes down to how much charge each mage puts in, how cleanly they align it, and how close they are. Each mage feeds whichever end of their axis lies closer to where the object already points.
+- **It slides, it doesn't snap.** As one side outfeeds the other, the object's tone turns toward them a little at a time, patch by patch as each tears loose from its snags. Real magnets turn the same way: their domain boundaries jump in tiny steps, but there are so many steps that the turn looks smooth.
+- **A contested object works badly for both.** A mage's push or pull only acts on the part of the object's alignment that lies along their own axis. An object turned partway between two axes answers each mage at partial strength, and one at right angles to a mage's axis doesn't answer them at all. A stolen object comes away gradually: it goes sluggish in the holder's grip long before it's fully the challenger's.
+- **Holding is cheaper than taking.** Snags hold a lined-up object where it is, so a challenger has to push past them before the object starts to turn at all. The holder only has to keep it where it already sits.
 - **Touch beats range.** The mage with a hand on the object wins almost every even contest.
 
 **How close the signatures are** changes how a contest goes:
 
 - **Close axes** — taking an object is a small turn, so it's easy to steal. Close-signature mages also combine their power well when they work together, since their motes point nearly the same way. Matched casting teams are often family.
-- **Axes at right angles** — the hardest object to take. The two mages' motes barely affect each other, so the challenger has to overwhelm the object's whole alignment.
-- **Distant axes working together** partly waste each other's effort when they cast at the same target.
+- **Axes at right angles** — the hardest object to take. A challenger always feeds whichever end of their axis is closer, so any other angle leaves them less than a right angle to turn. At right angles both ends are equally far, and the challenger has to turn the object the whole way across.
+- **Distant axes working together** partly waste each other's effort when they cast at the same target: the object points between them, and neither gets its full strength.
 
 #### Keyed items
 
 An object a mage has deliberately lined up with their signature stays **keyed** until the alignment fades. Ordered materials like metal hold it longest. A keyed item:
 
 - **Answers its owner more easily** than anyone else, since it's already lined up.
-- **Resists thieves.** Anyone else has to win a contest against the owner's alignment before they can move it with magic.
+- **Resists thieves.** Anyone else has to turn it away from the owner's alignment before it answers them fully, and it fights back the whole way.
 - **Identifies its owner.** A trained reader can feel whose signature it holds.
 
 ### Living targets
@@ -453,7 +454,7 @@ Rough values for everyday materials. Every object varies — purity, grain, mois
 
 **Recoil** is the same as throwing a sword by hand, plus the push — a braced stance is enough.
 
-**Why defenders can parry it:** once the sword leaves the thrower's hand, nobody is holding it. It arrives still lined up with the thrower's signature, but with no one touching it to defend that alignment. A defender's flare floods it with their own motes at zero distance, wins the [contest](#contests) easily, sets the blade on the push end of their own axis, and shoves it aside. Flaring from the wrong end is the classic beginner's mistake: the blade lines up with the defender's own bones and is pulled straight in. That's why parrying is trained, not instinctive. A blade still in an enemy's hand is much harder to turn, because the enemy is holding it.
+**Why defenders can parry it:** once the sword leaves the thrower's hand, nobody is holding it. It arrives still lined up with the thrower's signature, but with no one touching it to defend that alignment. A defender's flare floods it with their own motes at zero distance, far outweighing the charge it was thrown with, so the blend swings almost entirely to the push end of the defender's axis (see [Contests](#contests)), and the blade is shoved aside. Flaring from the wrong end is the classic beginner's mistake: the blade lines up with the defender's own bones and is pulled straight in. That's why parrying is trained, not instinctive. A blade still in an enemy's hand is much harder to turn, because the enemy is holding it.
 
 A [Null Metal](Null%20Metal.md#unblockable) blade can't be thrown this way at all — it can't take a charge — but for the same reason it can't be parried with magic either.
 
