@@ -6,6 +6,8 @@ Null metal is metal formed under such pressure that **its atoms have no slots at
 
 Real metal can do something like this. Squeezed hard enough, sodium stops being a metal and turns into a clear insulator, because its outer electrons get crowded into the spaces between the atoms (Yanming Ma and colleagues showed this in 2009). Null Metal is the same idea taken further: the gaps where a mote would sit are filled, and the electrons that would carry a current are locked in place, which is why it insulates against both magic and electricity.
 
+Real high-pressure sodium turns back into an ordinary metal once the pressure comes off. Null Metal doesn't, for the same reason diamond doesn't turn back into graphite: diamond only forms under huge pressure, but once it has, its atoms have no easy path back, so it lasts at the surface for billions of years.
+
 ## Properties
 
 ### Inert

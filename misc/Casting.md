@@ -18,7 +18,7 @@ Creatures soak up the planet's upward flow of motes through their skin, and the 
 
 ### Marrow storage
 
-Red bone marrow is where blood cells are made, and it's where the body keeps its deep reserve. Marrow builds fresh blood cells, charges them, and holds a store of motes far larger than what's circulating at any moment. A mage who has run their blood dry can still draw on marrow — slowly, and at a cost they feel for days.
+Red bone marrow is where blood cells are made, and it's where the body keeps its deep reserve. Marrow builds fresh blood cells, charges them, and holds a deep reserve of its own. It's smaller than what's circulating, since most of the body's caged iron is in the blood, but it's held tighter and kept back for when the blood runs dry. A mage who has run their blood dry can still draw on marrow — slowly, and at a cost they feel for days.
 
 Because blood cells are born inside the bone, **they leave the marrow already lined up with the bone's own axis**, the caster's [signature](#signatures). Blood keeps flowing back through the bones for the rest of its life, so charge that came in from outside is slowly turned into line too.
 

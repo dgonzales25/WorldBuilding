@@ -108,11 +108,11 @@ Motes don't push on each other by touching. They trade glints, the way charged p
 
 ## Pairs
 
-Two motes with exactly the same tone attract, but the pull between two alone is far too weak to hold them together. Packed into a dense enough crowd, they pair up anyway. That's real physics: Leon Cooper showed in 1956 that in a dense crowd of particles like these, any attraction, however faint, binds them into pairs, and it's how electrons pair up in real superconductors. Pairs follow different rules than single motes: **any number of pairs can share the same quantum state**, which single motes can't do. When enough pairs crowd together, they fall into one shared state that spans the whole object and moves as one.
+Two motes with exactly the same tone attract, but the pull between two alone is far too weak to hold them together. Packed into a dense enough crowd, they pair up anyway. That's real physics: Leon Cooper showed in 1956 that in a dense crowd of particles like these, any attraction, however faint, binds them into pairs, and it's how electrons pair up in real superconductors. A faint pull makes fragile pairs, though, that would only survive near absolute zero. What lets Magic Metal's pairs survive ordinary warmth is the size of the crowd: each pair is held by the pull of all the others around it, and the denser the crowd, the more heat it can take (see [Magic Metal — Why it takes blood](Magic%20Metal.md#why-it-takes-blood)). Pairs follow different rules than single motes: **any number of pairs can share the same quantum state**, which single motes can't do. When enough pairs crowd together, they fall into one shared state that spans the whole object and moves as one.
 
 Because both motes in a pair have the same tone, every pair carries that tone, and a shared state of pairs has one tone as a whole. That's why [Magic Metal](Magic%20Metal.md) is always perfectly lined up. Real physics has pairs like this. Inside neutron stars, neutrons, which all share the same isospin, pair up with their ordinary spins opposite and fall into one shared state. That's the same sturdy kind of pair Magic Metal has (see [Magic Metal — Why it holds up](Magic%20Metal.md#why-it-holds-up)).
 
-That only happens under the conditions that make [Magic Metal](Magic%20Metal.md): iron loaded with lined-up motes far past what the planet's flow gives it, forced into metal under heat and huge pressure. Ordinary iron catches only the flow's scrambled motes, too few and pointing every which way to start a shared state. **There is no Magic Metal without loaded iron**, and nature loads iron only two ways: blood, which does it in weeks, and a native skeleton fossilized against an iron vein, which takes ages (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)).
+That only happens under the conditions that make [Magic Metal](Magic%20Metal.md): iron loaded with lined-up motes far past what the planet's flow gives it, forced into metal under great pressure and careful warmth (see [Magic Metal — Why it holds up](Magic%20Metal.md#why-it-holds-up)). Ordinary iron catches only the flow's scrambled motes, too few and pointing every which way to start a shared state. **There is no Magic Metal without loaded iron**, and nature loads iron only two ways: blood, which does it in weeks, and a native skeleton fossilized against an iron vein, which takes ages (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)).
 
 ## Source
 
@@ -140,7 +140,7 @@ A seed only breaks the count when particles strike it hard enough, and the share
 
 ### A store that keeps itself full
 
-Any process that makes particles can also run backward. In the core both directions run at once, and they balance at a set fullness: the hotter the core, the fuller it stays. Motes that sink back into the core can be destroyed there, at the same seeds.
+Any process that makes particles can also run backward. In the core both directions run at once, and left alone they would settle at a set fullness: the hotter the core, the fuller. But motes keep leaking out, so the core never quite gets there, and because the seeds favor motes, what it makes to catch up is mostly motes (see [Antimotes](#antimotes)). A core that truly reached balance would hold exactly as many antimotes as motes. Motes that sink back into the core can be destroyed there, at the same seeds.
 
 So the core doesn't push motes out. It's a store that keeps itself full, and everything above it is emptier, so motes run downhill from the core outward, the same way they run from any full store into an emptier one (see [Drawing](#drawing)). As they leave, the core makes more to stay at its level. The result is a **constant, slow upward flow of motes through the whole planet** and out into space. Life on Moko evolved bathed in that flow the way plants evolved in sunlight.
 
@@ -241,7 +241,7 @@ Put together, the easiest draw there is is a drained caster with a piece of char
 
 Other limits:
 
-- **Only spare charge can be drawn.** A rock, a table, or the ground underfoot holds only the background flow at the background level, so there's no downhill to draw along. Only something fuller than its surroundings — an enchanted item, a charged object, Magic Metal, a living creature's blood — can be drawn from.
+- **Only spare charge can be drawn.** Charge only runs from fuller to emptier. A rock, a table, or the ground underfoot sits at the background level, so it has nothing to give a caster who isn't drained, and even a drained one gets charge out of it no faster than ordinary [recovery](Casting.md#recovery). What's worth drawing from is anything filled above the background, like an enchanted item or a charged object; a living creature's blood; and Magic Metal, which sits at the background level but holds an enormous amount there (see [Magic Metal — How much it can supply](Magic%20Metal.md#how-much-it-can-supply)).
 - **Contact area matters.** More empty slots against the source means more charge crossing at once. A fingertip draws slowly; a closed fist or a palm flat on the source draws quickly.
 - **The caster can only take what they have room for.** Like [recovery](Casting.md#recovery), drawing slows as the caster fills, and stops when they're full.
 - **Trapped charge comes out slower than free charge.** A store of free motes empties into a drawing hand almost at once. Trapped motes have to leave their traps first, so enchantments and potions give up their charge gradually. Magic Metal is the exception: it [superconducts](Magic%20Metal.md#superconductivity), so a drawing hand takes charge out of it as easily as the planet puts charge in.
@@ -253,10 +253,10 @@ Other limits:
 Magic Metal carries electricity as well as magic, and in it a flow of motes drags electrons along (see [Magic and Electricity](#magic-and-electricity)). Drawing from it is still safe almost all the time:
 
 - **Drawing doesn't change the electrons.** Taking motes out of Magic Metal leaves its electrons where they were. Nothing is left over and nothing builds up.
-- **Motes alone don't make a current.** Motes leaving Magic Metal only jostle electrons that are already wandering at random, which makes a little heat and nothing else. Turning that into a current takes a starter current already running (see [Magic Metal — Reactors](Magic%20Metal.md#reactors--magic-into-electricity)). A coin in a purse or a blade in a sheath has none.
-- **The drag stops at the skin.** The lockstep between the two flows only happens inside Magic Metal. Once the motes cross into the caster's hand, ordinary tissue scatters any drag as heat, and the caster's own nerve signals are in a different conductor, so they can't act as a starter current.
+- **Motes alone don't make a current.** Motes leaving Magic Metal do drag its electrons along, but a current needs a closed loop, a path for the electrons to come back around (see [Magic Metal — Reactors](Magic%20Metal.md#reactors--magic-into-electricity)). A coin in a purse or a blade in a sheath isn't part of any circuit, so its electrons just bunch up at one face and stop almost at once, with a charge far too small to feel.
+- **The drag stops at the skin.** The lockstep between the two flows only happens inside Magic Metal. Once the motes cross into the caster's hand, ordinary tissue scatters any drag as heat, and the caster's own nerve signals are in a different conductor, so they can't close the metal's loop.
 
-**Live metal is the exception.** If the Magic Metal already has a current running through it, a caster drawing from it is doing exactly what a reactor does: the motes leaving the metal amplify the current. The harder the draw, the bigger the current.
+**Live metal is the exception.** If the Magic Metal is part of a working circuit, a caster drawing from it is doing exactly what a reactor does: the motes leaving the metal drive current around the loop. The harder the draw, the bigger the current.
 
 - **Drawing from running machinery shocks.** A caster who draws from a working Founder device, a wired battery fitting, or anything with current in it can be thrown off their feet, burned, or set spasming like an [over-channeling](Casting.md#5-physical-limits-and-risks) mage. The device usually burns out too.
 - **A closed loop makes it worse.** A wet hand that's also touching other metal, or Magic Metal pressed against an iron rail, gives the current a path through the caster.
@@ -299,7 +299,7 @@ Motes themselves drift slowly, but the push travels almost instantly, the same w
 
 ## Processing
 
-Iron is the key to storing magic in a living body. It has more slots than almost any other atom, and in blood each iron atom is wrapped in a hemoglobin protein, a cage that holds it apart from everything else. **Blood is billions of protected slots, each holding a mote steady.** Nothing else in a living body comes close.
+Iron is the key to storing magic in a living body. It has more slots than almost any other atom, and in blood each iron atom is wrapped in a hemoglobin protein, a cage that holds it apart from everything else. **Blood is countless protected slots, each holding a mote steady**: one person's blood holds about 30,000 billion billion iron atoms. Nothing else in a living body comes close.
 
 Creatures soak up the ground's upward flow through their skin and feet. As the flow passes through, empty slots in the blood catch passing motes. When a creature uses magic, the charged blood is sent into a bone, where the motes are released, lined up, and sent out (see [Casting](Casting.md)). There is a limit to how much magical energy can be held in the blood, though it can be increased with training.
 
@@ -327,7 +327,7 @@ Enchanted magical items hold trapped motes, radiate them, and slowly lose their 
 
 Potions are also magical items that slowly lose their magic potency over time.
 
-Items made from [Magic Metal](Magic%20Metal.md) will not lose their magical ability on a world with a magical core, because the planet's flow refills them faster than they leak. Taken off such a world, they starve and drain like anything else.
+Items made from [Magic Metal](Magic%20Metal.md) will not lose their magical ability on a world with a magical core, because the planet's flow keeps them topped up. Taken off such a world, they starve and drain like anything else.
 
 A store of free motes — a battery — would drain into whatever it touched unless wrapped in [Null Metal](Null%20Metal.md). Every working battery needs a Null Metal casing.
 
@@ -341,6 +341,7 @@ Spent magic refills fastest when a creature is nearly empty and slows as it fill
 
 ## Open questions
 
+- **Magical plasma.** A dense, lined-up crowd of motes is exactly what pairs up into a shared state (see [Pairs](#pairs)). Does a [magical plasma](Casting.md#progression) turn into a free-floating version of Magic Metal's shared state, and is it far steadier, or far more dangerous, than the casters who make it think?
 - **Magic Metal signatures.** Whether Magic Metal carries the signature of the blood it was made from is not yet decided (see [Magic Metal — Signatures](Magic%20Metal.md#signatures-not-yet-decided)).
 - **Ancestries.** Do some peoples have bone that aligns better, iron-richer blood, or signatures that sit close together within the group?
 - **Breath.** Real hemoglobin iron changes its spin state when it picks up oxygen. If that change frees a mote, breathing becomes part of casting: fast breathing loosens motes and leads toward a flare, slow breathing gives control.

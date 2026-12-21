@@ -58,20 +58,21 @@ That runs both ways:
 
 ### Sleeping money
 
-A vault lined with Null Metal cuts its coins off from the planet's flow. They hold what they had but can't refill, and nothing outside can draw on them. Bankers call this sleeping money, and spendable coin waking money. Moving coin out of a vault "wakes" it, and for the first hour or so it reads slightly weak.
+A vault lined with Null Metal cuts its coins off from the planet's flow. They hold what they had but can't refill, and nothing outside can draw on them. Bankers call this sleeping money, and spendable coin waking money. A sealed vault keeps every bit of charge it holds, so coins come out exactly as full as they went in. Coins vaulted after being spent stay spent while they sleep, and refill over the next few hours once they're woken.
 
 Banks exist for this reason as much as for safety: a vault full of waking money would be an arsenal anyone with a key could arm themselves from.
 
 ## Why you can break money but never build it
 
-Magic Metal [can be diluted but can't be combined](Magic%20Metal.md#forging) with Magic Metal from a different source. Every coin is struck from one source, so:
+Magic Metal [can be diluted but can't be combined](Magic%20Metal.md#forging) with Magic Metal from a different source. Every coin below a Korum is grit, separate specks stirred into base metal, and only a Korum is one solid piece. So:
 
 - **Breaking is easy.** A Korum can be ground down and diluted into ten Decums, or ten thousand Demillums.
-- **Building is impossible.** Melt a thousand Dustbits from a thousand different heats and you get a thousand separate specks that will never join. No pile of small coins ever becomes a Korum.
+- **Grit can be pooled, but never joined.** A mint can melt the base metal off small coins, gather their specks, and stir them into a richer coin: ten Dustbits' grit makes a Demillum. But the specks never join. Melt a thousand Dustbits from a thousand different heats and you get a thousand separate specks.
+- **Building a Korum is impossible.** A Korum is one piece of one heat, and no pile of specks ever becomes one.
 
 Every large piece of Magic Metal that will ever exist on Moko already exists, in Founder relics, canyon conduit, and the few Korums still in circulation. Each one broken into change is gone for good. The top of the scale only ever shrinks.
 
-This is why the official ten-for-one rate is a fiction. A Korum is worth far more than ten Decums, because a single unbroken piece can do things no pile of smaller ones can: be forged into a staff or a blade, seat a reactor, or simply stay a Korum. Higher grades trade at a premium that grows with every grade, and the lowest grades trade at a discount. Nobody spends good coin when bad coin will do, so Korums and Decums are hoarded and the market runs on Demillums, Dustbits, and Ashbits.
+This is why the official ten-for-one rate is a fiction. A Korum is worth far more than ten Decums, because a single unbroken piece can do things no pile of smaller ones can: be forged into a staff or a blade, seat a reactor, or simply stay a Korum. Below the Korum the premium is small, because a mint can pool small coins into a larger grade for the cost of the work. Nobody spends good coin when bad coin will do, so Korums are hoarded and the market runs on Demillums, Dustbits, and Ashbits.
 
 The result is that wealth is old. The houses that hold Korums today are the old Vael families who got them from the Founders. New money can buy plenty, but it can't buy its way to the top grade.
 
@@ -83,7 +84,7 @@ Most heats were scattered across the continent thousands of years ago. Tracking 
 
 ### Clipping and counterfeits
 
-Clipping a coin is pointless, since shavings from different coins can't be pooled. Counterfeiting means striking a coin with less Magic Metal than its stamp claims, and an aura reader catches that. The common fraud is the opposite: passing a sleeping coin that hasn't refilled as a weak one and buying it cheap.
+Clipping works, which is why it's a crime: shavings from many coins can be gathered and their grit pooled into new coin. A clipped coin reads weak, though, so an aura reader catches it the same way they catch a counterfeit. Counterfeiting means striking a coin with less Magic Metal than its stamp claims, and an aura reader catches that. The common fraud is the opposite: passing off a spent coin, kept asleep so it can't refill, as a debased one, and buying it cheap.
 
 ## Off-world
 
