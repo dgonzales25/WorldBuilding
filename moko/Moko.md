@@ -2,7 +2,7 @@
 
 ## Overview
 
-Moko is a planet in the [Solar System](../solar-system/Solar%20System.md), tidally locked with its neighbor [Null](../null/Null.md). Its poles are icy; the hemisphere facing Null carries more ocean, while the far side is mostly desert. Like most worlds, Moko's magic comes from its planetary core — but unlike Null, which produces none of its own, Moko radiates enough that even its tidally locked neighbor feeds on the trickle that reaches it. When the [Founders](../species/Founders.md) arrived, they found Moko already home to magical creatures sustained by that core.
+Moko is a planet in the [Solar System](../solar-system/Solar%20System.md), tidally locked with its moon, [Null](../null/Null.md). Its poles are icy; the hemisphere facing Null carries more ocean, while the far side is mostly desert. Like most worlds, Moko's magic comes from its planetary core — but unlike Null, which produces none of its own, Moko radiates enough that even its moon feeds on the trickle that reaches it. When the [Founders](../species/Founders.md) arrived, they found Moko already home to magical creatures sustained by that core.
 
 ## History
 

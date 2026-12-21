@@ -8,8 +8,8 @@ A [magical universe](misc/Magic.md) with a hidden sci-fi past. Everyone is born 
 
 See the [Solar System](solar-system/Solar%20System.md) for the full write-up.
 
-- [Moko](moko/Moko.md) — tidally locked with Null
-- [Null](null/Null.md) — tidally locked with Moko, produces no magic of its own
+- [Moko](moko/Moko.md) — tidally locked with its moon, Null
+- [Null](null/Null.md) — Moko's moon, tidally locked with it, produces no magic of its own
 - [Cinder](cinder/Cinder.md) — home of [Heaven](cinder/heaven/heaven.md), [Hell](cinder/hell/hell.md), and the [Drifters](cinder/drifters/drifters.md)
 - [Fae](solar-system/Fae.md)
 
