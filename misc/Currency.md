@@ -20,7 +20,7 @@ Seven grades, each holding one tenth the Magic Metal of the grade above. All coi
 | 6 | 0.001% | 10⁻⁵ | centi-milli- | **Cemillum** | Dustbit | Post-war kingdoms |
 | 7 | 0.0001% | 10⁻⁶ | micro- | **Mikrum** | Ashbit | Post-war kingdoms |
 
-Officially, ten of any grade equals one of the grade above. In practice it never works that way (see [Why you can break money but never build it](#why-you-can-break-money-but-never-build-it)).
+Officially, ten of any grade equals one of the grade above. In practice that only holds below the Korum, and only after a mint takes its cut (see [Why you can break money but never build it](#why-you-can-break-money-but-never-build-it)).
 
 ### The names
 

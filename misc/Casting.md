@@ -140,7 +140,7 @@ Push and pull are the two ends of the same axis:
 
 - **Pull** — send motes in your own tone, the same as the ones in your bone and blood. Load the target with them and it's drawn toward you, most strongly toward the bone you're casting through.
 - **Push** — send them in the opposite tone. The target is repelled. Pushing is a native technique, not a trick. It's a little harder than pulling only because the caster has to reverse the usual nerve pattern on the bone (see [Bone as a tone filter](#bone-as-a-tone-filter)), which takes finer control.
-- **Hold** — load different parts of the target with opposite tones, or balance a push from one bone against a pull from another, pinning an object in place. A hold never balances by itself, so the caster has to correct it constantly. That's why it's expensive to maintain and the hardest of the three.
+- **Hold** — push or pull just hard enough to balance another force on the target, like gravity on a floating stone or a rival's push, pinning it in place. Loading different parts of one object with opposite tones doesn't work, because the object [blends](Magic.md#alignment) them back into one direction. A hold never balances by itself: a fixed push that holds steady one way always leaves another way unsteady (Samuel Earnshaw proved this in 1842), so the caster has to correct it constantly. That's why it's expensive to maintain and the hardest of the three.
 
 Null Metal can't be pushed or pulled at all. It has no slots, so there's nothing to line up (see [Null Metal — Unblockable](Null%20Metal.md#unblockable)).
 
@@ -365,7 +365,7 @@ Every kind of magic can be learned by anyone. There's no inborn gift that opens 
 | Contests and keying | Moderate | Reading another signature and outlasting it, or locking an object's alignment so it holds (see [Contests](#contests)). |
 | Plant growth and healing | Hard | The power is easy; the knowledge is not. Speeding the right reactions in the right order is a craft learned from teachers (see [Healing](#healing)). |
 | Gas | Hard | Air has very high resistance and almost no capacity. It scrambles alignment constantly and barely moves when pushed, so a useful gust means lining up a huge volume at once. |
-| Hold | Hard | Balanced pushes and pulls at once, kept steady (see [Push, pull, and hold](#push-pull-and-hold)). |
+| Hold | Hard | A push or pull balanced against another force and corrected constantly, because it never balances by itself (see [Push, pull, and hold](#push-pull-and-hold)). |
 | Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a dense mass, like a concentrated version of magic dust. The motes are lined up, so they all attract each other: the mass keeps collapsing until its motes are packed too tight to crowd any closer (the same thing that holds up a white dwarf star), and it drags nearby matter into line with it. Shaping it and keeping it from pulling in everything around it takes a [hold](#push-pull-and-hold) around something that's fighting back. Any mage could learn it, but few do: the technique is hard to work out alone, and the people who know it rarely teach it. |
 | Signature forgery | Extremely rare | Turning your own motes to match someone else's axis. Forbidden nearly everywhere (see [Signatures](#signatures)). |
 
