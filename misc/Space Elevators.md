@@ -32,7 +32,7 @@ Once nobody was running the loop, every station's batteries had a countdown.
 
 ### Moko
 
-All eight of [Moko's](../moko/Moko.md) elevators were built to the standard pattern. When the [EMP](../species/Founders.md#virus-war) killed every Founder on Moko, the loop stopped. Climbers were parked at the stations as standard procedure, and that's where they stayed. Their batteries have long since run down, so they can't come back. The anchors on the ground never lost power: they sit in Moko's flow like any other Magic Metal and are still fully charged. Bringing a climber down would mean getting charged batteries up to it first.
+All eight of [Moko's](../moko/Moko.md) elevators were built to the standard pattern. When the [EMP](../species/Founders.md#virus-war) killed every Founder on Moko, the loop stopped. Climbers were parked at the stations as standard procedure, and that's where they stayed. Their batteries have long since run down, so they can't come back. The anchors on the ground are dead too, but for a different reason. Their Magic Metal was wired into working machinery, so the EMP's surge broke it and left plain iron, which Moko's flow can't refill (see [Magic Metal — Dying](Magic%20Metal.md#dying)). The ropes are only carbon and took no harm. Bringing a climber down would mean repairing an anchor with live Magic Metal, then getting charged batteries up to the climber.
 
 | # | Hemisphere | Location | State |
 |---|---|---|---|
@@ -74,7 +74,7 @@ That's also why Null's elevators died. Null has no core output of its own, and t
 That makes them the biggest prize in the system for anyone who works it out. Getting off Moko would take:
 
 1. Charged Magic Metal, which Moko is full of.
-2. A way to Null. Moko's own climbers are stranded at the top of their ropes, so this means bringing one down first.
+2. A way to Null. Moko's own climbers are stranded at the top of their ropes, and the anchors below them are dead, so this means repairing an anchor and bringing a climber down first.
 3. A way up one of Null's elevators, and enough batteries for the climb and to wake a ship.
 
 Whoever pulls that off has the only interplanetary travel in the system, and a ride to Cinder, Fae, or the Founders' homeworld.
