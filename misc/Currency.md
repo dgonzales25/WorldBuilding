@@ -68,7 +68,7 @@ Magic Metal [can be diluted but can't be combined](Magic%20Metal.md#forging) wit
 - **Grit can be pooled, but never joined.** A mint can melt the base metal off small coins, gather their specks, and stir them into a richer coin: ten Dustbits' grit makes a Demillum. But the specks never join. Melt a thousand Dustbits from a thousand different heats and you get a thousand separate specks.
 - **Building a Korum is impossible.** A Korum is one piece of one heat, and no pile of specks ever becomes one.
 
-Every large piece of Magic Metal that will ever exist on Moko already exists, in Founder relics, canyon conduit, and the few Korums still in circulation. Each one broken into change is gone for good. The top of the scale only ever shrinks.
+Every large piece of Magic Metal that will ever exist on Moko already exists, in Founder relics, stranded trains, and the few Korums still in circulation. Each one broken into change is gone for good. The top of the scale only ever shrinks.
 
 This is why the official ten-for-one rate is a fiction. A Korum is worth far more than ten Decums, because a single unbroken piece can do things no pile of smaller ones can: be pressed into a ring or the cutting edge of a blade, seat a small reactor, or simply stay a Korum. (A whole sword is far beyond it: that takes about a kilogram of metal, and a Korum is only the size of a coin.) Below the Korum the premium is small, because a mint can pool small coins into a larger grade for the cost of the work. Nobody spends good coin when bad coin will do, so Korums are hoarded and the market runs on Demillums, Dustbits, and Ashbits.
 

@@ -334,7 +334,7 @@ That shapes how magical fights go:
 
 ## 5. Physical Limits and Risks
 
-- **Recoil** — pushing an object pushes back on the mage's own charged bone, with equal force, and pulling one draws the mage toward it. Heavy casting takes a braced stance, and a mage who throws a boulder without bracing goes flying the other way. It's the same reason the Founders' rail had to be [buried in solid rock](Magic%20Metal.md#canyons).
+- **Recoil** — pushing an object pushes back on the mage's own charged bone, with equal force, and pulling one draws the mage toward it. Heavy casting takes a braced stance, and a mage who throws a boulder without bracing goes flying the other way. It's the same reason the Founders' rails had to be [set into solid rock](Magic%20Metal.md#canyons).
 - **Overheating** — even blood and tissue have some resistance. Over-channeling heats the mage from the inside: nosebleeds, internal burns, heatstroke.
 - **Spasms** — nerves run on tiny electrical signals, and heavy channeling drags a little current into them (see [Magic — Magic and Electricity](Magic.md#magic-and-electricity)). Push too hard and the mage's muscles twitch, cramp, or seize — dangerous in the middle of a fight or a jump. Twitching nerves also can't hold an alignment, so the spell falls apart at the same moment.
 - **Lost focus** — pain, fear, and exhaustion shake the nerves that hold alignment (see [Holding the alignment](#holding-the-alignment)). An injured or panicking caster loses precision and range before they lose raw power.

@@ -1,6 +1,6 @@
 # Overview
 
-Goliaths are [Ancestors](Ancestors.md), bred for the heaviest labor the Founders needed: digging the canyon trenches that buried the Magic Metal conduits of the [levitating rail network](../../misc/Magic%20Metal.md#canyons), and hauling raw ore and finished ingots between mines, the [Void](../../moko/void/void.md) processing station, and the forges. Where Orcs enforced the system, Goliaths built and carried it — ordinary excavation, but on a scale and a schedule no other group could sustain.
+Goliaths are [Ancestors](Ancestors.md), bred for the heaviest labor the Founders needed: digging the canyon trenches and laying the iron rails of the [levitating rail network](../../misc/Magic%20Metal.md#canyons), and hauling raw ore and finished ingots between mines, the [Void](../../moko/void/void.md) processing station, and the forges. Where Orcs enforced the system, Goliaths built and carried it — ordinary excavation, but on a scale and a schedule no other group could sustain.
 
 Unlike the other Ancestor groups, Goliaths never got a homeland out of it. The dig and haul routes ran across both [Aethos](../../moko/aethos/aethos.md) and [Dorath](../../moko/dorath/dorath.md), so Goliath communities have always been camps along the canyons and forges rather than cities of their own — wherever the next stretch of trench or the next haul needed them.
 
