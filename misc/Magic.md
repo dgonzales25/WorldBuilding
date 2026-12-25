@@ -150,7 +150,7 @@ So the core doesn't push motes out. It's a store that keeps itself full, and eve
 
 The flow arrives with **random tones**. Raw magic points every which way and belongs to no one; it only does anything once something lines it up.
 
-Because rock conducts (see [Conductors](#conductors)), the crust doesn't hold back the core's output; what sets it is how full the core's heat keeps it. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
+**The core sets how hard the motes are driven, and the crust sets how many get through.** A hotter core keeps itself fuller, which drives more motes upward. On the way they have to cross the crust, and its cold, jumbled stone resists them more than anything else on the path (see [Conductors](#conductors)). Rock conducts, so it slows the flow without ever stopping it. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
 
 Motes that escape into space don't vanish. They drift outward as a thin wind between the worlds. That wind is what Null catches from Moko.
 
