@@ -212,7 +212,7 @@ In [Magic Metal](Magic%20Metal.md) it's different. The pairs sit in the iron's e
 - **Magic into electricity** — motes fed through Magic Metal drag electrons into a current. This is a Founder **reactor**.
 - **Electricity into magic** — current run through Magic Metal drags motes along. This is an electric **pump**. It can move and concentrate motes, but never make them; only a planet's core does that (see [Motes](#motes)). A current carries no tone, so a pump can't line motes up by itself. It can only copy a tone from a master piece of Magic Metal (see [Magic Metal — Pumps](Magic%20Metal.md#pumps--electricity-into-magic)).
 
-Outside Magic Metal, the drag only matters at enormous currents:
+Outside Magic Metal, the drag only matters in a few places:
 
 - **Lightning** carries enough current that its drag on motes is real. Ground a bolt has struck holds stray magical charge for a while, and the glass tubes lightning fuses in sand can keep a little.
 - **Nerves** run on tiny electrical signals. Casting depends on that: steady nerve signals are how a caster holds their alignment (see [Casting — Mind and Body](Casting.md#2-mind-and-body)). It also runs the other way: heavy channeling drags a little current into the nerves, which is why over-channeling brings twitching and muscle spasms (see [Casting — Physical Limits](Casting.md#5-physical-limits-and-risks)).
