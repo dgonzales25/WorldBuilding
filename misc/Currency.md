@@ -8,7 +8,7 @@ So wealth and power are the same thing, measured in the same unit. A rich person
 
 ## Denominations
 
-Seven grades, each holding one tenth the Magic Metal of the grade above. All coins are struck on roughly the same size blank, so a coin's grade can't be told by size. You tell it by the stamp, by the weight, or by its [aura](Casting.md#aura-reading).
+Seven grades, each holding one tenth the Magic Metal of the grade above. All coins are struck on roughly the same size blank, so a coin's grade can't be told by size. You tell it by the stamp, or by [drawing](Magic.md#drawing) on it and feeling how much it gives.
 
 | Grade | Magic Metal | Fraction | Prefix | Standard name | Street name | Who struck it |
 |---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ The Founders never struck anything finer than a Millum, but their ledgers counte
 
 The bottom three grades were first struck by kingdoms in the [Age of Darkness](../ages/Age%20%283%29%20of%20Darkness.md) who had only scraps to mint with. They took the names from surviving Founder ledgers, because [Vaelish](Language.md#vaelish--the-prestige-dialect) administrators always reach for a Founder word when there is one. Everyone else calls them by their vernacular names, per the [two-layer rule](Language.md#the-two-layers).
 
-Street names come from how each coin feels in the hand. A Korum's aura is strong enough that anyone holding one feels it pulse, so it's a **Heart**. A Centum gives a faint **hum** against the palm. A Millum throws a **spark** when its charge is pulled, and a Demillum just catches the light, a **glint**. Below that nothing can be felt at all: a Cemillum is a **Dustbit**, a bit of dust, and a Mikrum, less still, is an **Ashbit**.
+Street names come from how each coin feels when someone draws on it. A Korum gives so much that it surges in with every heartbeat, so it's a **Heart**. A Centum is a steady **hum** against the palm. A Millum is one quick prickle, a **spark**, and a Demillum is barely there and gone, a **glint**. Below that nothing can be felt at all: a Cemillum is a **Dustbit**, a bit of dust, and a Mikrum, less still, is an **Ashbit**.
 
 Dialects shift these the usual way. Vallic has its own compounds for every grade, since Dwarves and Gnomes handle more coin metal than anyone. Dock Cant drops the grades and just says *heavy* and *light*. In [Mistspeech](Language.md#mistspeech--the-preserver) the word for coin is the old Standard word for the dead.
 
@@ -46,15 +46,13 @@ The amount is set by how much Magic Metal is in the purse. A handful of Dustbits
 
 This is why mages wear their money. Coin belts, coin-sewn gloves, and rings set with a Millum are ordinary kit for anyone who casts for a living.
 
-### Wealth shows in your aura
+### Wealth doesn't show
 
-Coins radiate like any charged object, and a purse adds to the [aura](Casting.md#aura-reading) of whoever carries it. A reader can't always tell a strong mage from a rich one, and a rich person with no training at all walks into a room with the presence of a trained caster.
+Coins have no [aura](Casting.md#aura-reading). An aura is motes leaking out of a store, and Magic Metal at rest [leaks nothing](Magic%20Metal.md#how-much-it-can-supply). A reader can feel how strong a mage is, but not how rich they are.
 
-That runs both ways:
-
-- **Thieves read auras.** A heavy purse is the easiest thing in a market to feel.
-- **The rich hide it.** A [Null Metal](Null%20Metal.md) purse blocks the coin's aura entirely, but a blank where a purse should be is a tell of its own.
-- **Coin is checked by feel.** Money-changers read coins instead of biting them. A debased coin with less Magic Metal than its stamp reads weak, and a skilled reader can grade a coin by aura alone.
+- **Money is hidden strength.** A caster with a weak aura and a full purse has far more to spend than anyone reading them would guess. Duelists search each other for coin before a fair fight.
+- **Thieves have to look.** Nobody can sense a heavy purse across a market, so they watch hands, belts, and clothes instead.
+- **Coin is checked by drawing.** Money-changers draw on a coin instead of biting it. One with less Magic Metal than its stamp claims runs dry too soon, and a skilled hand can grade a coin that way with no stamp at all.
 
 ### Sleeping money
 
@@ -84,7 +82,7 @@ Most heats were scattered across the continent thousands of years ago. Tracking 
 
 ### Clipping and counterfeits
 
-Clipping works, which is why it's a crime: shavings from many coins can be gathered and their grit pooled into new coin. A clipped coin reads weak, though, so an aura reader catches it the same way they catch a counterfeit. Counterfeiting means striking a coin with less Magic Metal than its stamp claims, and an aura reader catches that. The common fraud is the opposite: passing off a spent coin, kept asleep so it can't refill, as a debased one, and buying it cheap.
+Clipping works, which is why it's a crime: shavings from many coins can be gathered and their grit pooled into new coin. A clipped coin runs dry early, though, so a money-changer who draws on it catches it the same way they catch a counterfeit, which is a coin struck with less Magic Metal than its stamp claims. The common fraud is the opposite: passing off a spent coin, kept asleep so it can't refill, as a debased one, and buying it cheap.
 
 ## Off-world
 

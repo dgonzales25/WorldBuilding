@@ -419,7 +419,7 @@ A skilled reader gets more than size. An aura carries traces of who a person is 
 - **Their control.** A calm, disciplined caster has a smooth, tightly aligned aura. A reflexive warrior or an untrained person under stress has one that surges and flickers with their heartbeat.
 - **Where they're from.** People raised in dense regions carry bigger reserves and refill faster, and over time a reader learns to recognize that (see [Environment](#environment)).
 
-Objects have auras too. Enchanted items and potions radiate their trapped charge, and a reader can tell a fresh enchantment from one that's nearly spent, or a keyed item from an unclaimed one.
+Objects have auras too. Enchanted items and potions radiate their trapped charge, and a reader can tell a fresh enchantment from one that's nearly spent, or a keyed item from an unclaimed one. [Magic Metal](Magic%20Metal.md#how-much-it-can-supply) at rest is the exception: it leaks nothing, so a coin or a blade made of it has no aura.
 
 #### Reading and hiding
 
