@@ -70,7 +70,7 @@ Magic Metal [can be diluted but can't be combined](Magic%20Metal.md#forging) wit
 
 Every large piece of Magic Metal that will ever exist on Moko already exists, in Founder relics, canyon conduit, and the few Korums still in circulation. Each one broken into change is gone for good. The top of the scale only ever shrinks.
 
-This is why the official ten-for-one rate is a fiction. A Korum is worth far more than ten Decums, because a single unbroken piece can do things no pile of smaller ones can: be forged into a staff or a blade, seat a reactor, or simply stay a Korum. Below the Korum the premium is small, because a mint can pool small coins into a larger grade for the cost of the work. Nobody spends good coin when bad coin will do, so Korums are hoarded and the market runs on Demillums, Dustbits, and Ashbits.
+This is why the official ten-for-one rate is a fiction. A Korum is worth far more than ten Decums, because a single unbroken piece can do things no pile of smaller ones can: be pressed into a ring or the cutting edge of a blade, seat a small reactor, or simply stay a Korum. (A whole sword is far beyond it: that takes about a kilogram of metal, and a Korum is only the size of a coin.) Below the Korum the premium is small, because a mint can pool small coins into a larger grade for the cost of the work. Nobody spends good coin when bad coin will do, so Korums are hoarded and the market runs on Demillums, Dustbits, and Ashbits.
 
 The result is that wealth is old. The houses that hold Korums today are the old Vael families who got them from the Founders. New money can buy plenty, but it can't buy its way to the top grade.
 
