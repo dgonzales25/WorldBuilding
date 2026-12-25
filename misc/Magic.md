@@ -291,6 +291,7 @@ This is what healing and plant growth are:
 - **Healing** is speeding up the body's own repair reactions in the right order: clotting, then knitting tissue, then rebuilding.
 - **Plant growth** is speeding up photosynthesis and cell division.
 - **Getting it wrong is dangerous.** Speeding the wrong reaction burns, poisons, or causes tumors and wild overgrowth.
+- **It can't reshape a body.** Healing only hurries what a body already does, so nobody can turn into an animal or wear another person's face.
 - **Nothing comes from nothing.** Magic only speeds reactions that could already happen. Real catalysts work the same way: they change how fast a reaction goes, never whether it can. A healed patient's body pays the material cost, so patients wake starving and thin. A plant still needs water, soil, and light, and forced crops strip a field.
 
 This is why healing and growth are learned rather than instinctive: the power is easy, but knowing which reactions to push, and in what order, is not. See [Casting — Healing](Casting.md#healing).
