@@ -453,7 +453,19 @@ Objects have auras too. Enchanted items and potions radiate their trapped charge
 
 Reading means quieting your own flow: a slow heart and steady breathing, so your own aura doesn't drown out what you're trying to feel. That's why it's harder than pushing. A reader who is panicking feels nothing but themselves.
 
-Hiding works through the same gates casters use to aim (see [Choosing the bone](#choosing-the-bone-vascular-switching)). The aura leaves through the skin, so a mage who pulls blood away from the skin and holds it deep in the body cuts their aura down. Holding those gates is constant effort, like holding a muscle tense, and a hidden mage gives themselves away the moment they relax or cast.
+**Anyone can learn to suppress their aura.** It takes two things at once:
+
+- **Closing the gates.** The aura leaves through the skin, so the mage pulls blood away from the skin and holds it deep in the body, using the same gates casters use to aim (see [Choosing the bone](#choosing-the-bone-vascular-switching)).
+- **Staying still and calm.** Working muscles pull oxygen from the blood, and every cage that opens is a chance for a mote to slip out (see [Breath](#breath)). A resting body with a slow heart keeps its lids closed.
+
+How well it works depends on training and on how much there is to hide:
+
+- **A beginner** can dim their aura for a few minutes while sitting quietly.
+- **A trained mage** can pass for an ordinary person for hours, walking and talking.
+- **A master** can seem to have no aura at all. That's its own giveaway, because everyone alive has one. The best of them leave a little showing.
+- **Bigger reserves are harder to hide.** The more charge someone holds, the more there is to keep in.
+
+**It breaks when they act.** Casting, running, fighting, fear, or pain opens the gates and the aura comes back all at once. Suppressing also costs a moment: the blood has to return to the bones before the mage can cast, so a hidden mage is slower on the first strike. Someone who has held it too long goes pale and cold in the hands, which a sharp eye can catch when a reader can't.
 
 A body wrapped in [Null Metal](Null%20Metal.md#superinsulator) reads as a blank. Because the metal stops every leaking mote, that blank is suspicious in its own right.
 
