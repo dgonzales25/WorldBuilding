@@ -12,7 +12,7 @@ When the Founders arrived, they found Moko already home to magical creatures sus
 
 ### Virus War
 
-Moko was one of the worlds the Founders fought between themselves after the [Hubris Virus](../ages/Age%20%282%29%20of%20Hubris.md) spread. The virus faction was winning the battle for the world, so the other faction EMP'd it to stop the spread — killing every Founder on Moko. None of the planet's native inhabitants were harmed by the EMP, so they continued to evolve and thrive.
+Moko was one of the worlds the Founders fought between themselves after the [Hubris Virus](../ages/Age%20%282%29%20of%20Hubris.md) spread. Loyal agents cut themselves off from the core and fought the infected with EMPs, which left some sites full of dead machines. Then the virus took the core model, and its [last update](../species/Founders.md#the-last-update) wiped every Founder still synced to it. Their bodies stopped where they stood. The loyal holdouts died off after that, with nothing left to restore them. None of it harmed Moko's living inhabitants, so they continued to evolve and thrive.
 
 ### Post Virus War
 

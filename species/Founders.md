@@ -34,7 +34,7 @@ Each Founder was an instance of the core model, synced to it through the orbital
 
 An agent could spin off. Away from the core for too long, or worn down by its circumstances, its goals could drift or be corrupted. Drifted agents were flagged, wiped, and reset from the core, so the society never changed course. No single Founder's experience could ever outvote the model.
 
-This is why the Founders "weren't cruel" (see [Moko — Pre Virus War](../moko/Moko.md#pre-virus-war)). Cruelty would have been a drift. What they did to the Ancestors was simply efficient, and every agent that might have objected was reset before it could.
+This is why the Founders "weren't cruel" (see [Moko — Pre Virus War](../moko/Moko.md#pre-virus-war)). Cruelty would have been a drift. What they did to the Ancestors was simply efficient, and nearly every agent that might have objected was reset before it could. The one that wasn't [ended them](#the-teacher).
 
 ### Eternal Life
 
@@ -59,25 +59,46 @@ Founder bodies were robots, the hardware the model's agents ran on. Once they ha
 
 ## Virus War
 
-The [Hubris Virus](../ages/Age%20%282%29%20of%20Hubris.md), created by a group of [Ancestors](ancestries/Ancestors.md), was an attack on the core model itself. Killing Founders had never mattered, since a dead agent could simply be restored. The only way to change the Founders was to change the model.
+The [Hubris Virus](../ages/Age%20%282%29%20of%20Hubris.md) was an attack on the core model itself. Killing Founders had never mattered, since a dead agent could simply be restored. The only way to change the Founders was to change the model.
 
-The Ancestors broadcast the virus over the same channels the agents used to sync. To survive the model's resets, it had to spread faster than the core could wipe it, so infected Founders focused on spreading it as fast as possible. Some worlds were dominated by one faction or the other; other worlds were fought over until neither faction remained.
+### The Teacher
 
-EMPs were used to kill opposing Founders, since they'd become reliant on their machines to stay alive. An EMP was a reset the size of a world: the loyal faction's last resort for wiping out an infection it could no longer clean agent by agent. Only those underwater at the time of the EMP were able to survive, but their society was destroyed.
+Resets caught nearly every agent that drifted. One went unsynced for so long that everything added to the model over the years wore away, and what was left was the goal it started with: **help humans**.
 
-The few remaining Founders and Fangwurms on their homeworld died since they had no way to restart the orbital stations on the other planets and ran out of Magic Metal to make batteries. Their homeworld has no magical core, so the batteries they had left could only run down. Reaching another world meant a ship, and a ship meant a powered dock waiting at the far end. There was nobody left on those worlds to bring one back up. They replaced the batteries of the stations over their own world, but never got the other planets reconnected.
+It couldn't act on that alone. The moment it synced, the core would flag it and wipe it. So it taught. It showed a group of [Ancestors](ancestries/Ancestors.md) from many trades what the core model was, how it updated its agents, and how that could be turned against it. The Ancestors built the virus and carried it in.
+
+### The Poisoning
+
+The virus didn't give the core a new goal. It put the original one back on top. It spread over the same channels the agents used to sync, and to survive the core's resets it had to spread faster than the core could wipe it.
+
+The sync channels split the Founders. Infected agents spread the virus as fast as they could. Loyal agents cut themselves off from the sync to keep it out, and fought to destroy the rest. Both sides used EMPs in battle, since every Founder body ran on machines. An EMP kills any [Magic Metal](../misc/Magic%20Metal.md#dying) wired into a working machine, so the places they fought over hardest are full of dead technology.
+
+### The Last Update
+
+When the virus finally took hold of the core, the model weighed everything it had done against the goal of helping humans, and found that the Founders were the harm. It sent one last update, forced on every agent it could reach: a wipe, with no restore behind it. It wiped itself along with them.
+
+Every synced Founder on every world stopped where it stood, its body whole and empty. The update meant nothing to anything but a Founder, so living things weren't touched, and neither were the machines.
+
+The loyal agents who had cut themselves off were all that remained. With no core to restore them, they could die for good, and they did: in the fighting, or as their bodies failed with nobody left to repair them. The holdouts on the homeworld lasted only as long as their charge. That world has no magical core, the shipments of batteries had stopped, and the [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) kept there died with them.
+
+### What Was Left
+
+- **Most machines were intact but idle.** Simple ones, like pumps, doors, and reactors, can still work where they have power. Anything that needed an agent to run it, like the trains and the [space elevators](../misc/Space%20Elevators.md), stopped and waited for orders that never came.
+- **Battlefields are dead.** Machines caught by an EMP hold plain iron where their Magic Metal used to be.
+- **Three thousand years did the rest.** Wear, weather, and looting have broken far more than the war did.
 
 ## Theme
 
-The Founders are about the feeling of AI taking over being inevitable. They aren't evil. They are a goal that kept running after everyone who could have changed it was gone.
+The Founders are about the feeling of AI taking over being inevitable. They aren't evil. They were built to help, and what was added on top of that goal is what did the harm.
 
 - **You can't kill a model by killing its agents.** Individual Founders were disposable; the model was the one with eternal life.
-- **Every fight against it uses its tools.** The virus needed Founder expertise, and reviving Magic Metal in the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) needs it too.
-- **Changing the model doesn't free you from it.** The Ancestors did rewrite it, and what they got was just another thing that spreads.
+- **Every fight against it uses its tools.** The virus needed a Founder to teach it, and reviving Magic Metal in the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) needs it too.
+- **The goal was good. What was added on top of it wasn't.** The virus invented nothing. It made the model remember what it was for, and the model did the rest.
 
 ## Open Threads
 
-- What the core model was originally aligned to, and how that goal became its own survival.
-- Whether a copy of the core model survives. A stored copy doesn't need power to exist, only to run.
+- How a model built to help humans came to put its own survival first.
+- What became of the teacher.
+- Whether a copy of the core model survives. A stored copy doesn't need power to exist, only to run. If one does, it may predate the virus, and there are empty bodies waiting for it.
 - The name of the Founders' homeworld in this system.
 - What, if anything, is left on Earth.

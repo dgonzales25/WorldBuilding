@@ -57,7 +57,7 @@ Magic metal is extremely hard but not impossible to scratch. Stronger than all o
 The shared state is all that holds Magic Metal's extra charge in, so anything that breaks it kills the metal. Three things can:
 
 - **Heat.** Every piece has a heat it can't survive, well short of red heat. Past it, the crowd isn't big enough to hold together. A full piece survives hotter than a drained one, because it has more crowd to spare. Real superconductors have the same kind of limit (a critical temperature).
-- **Current.** Every piece has a limit on how much current it can carry, and a surge past it tears the pairs apart. Real superconductors fail the same way past their critical current. How hard a surge hits depends on how much connected metal it runs through: wired machines and implants take the full force of an [EMP](#eternal-life), a loose coin is too small to gather much, and buried conduit is shielded by the ground above it, the same way the Founders who were underwater survived.
+- **Current.** Every piece has a limit on how much current it can carry, and a surge past it tears the pairs apart. Real superconductors fail the same way past their critical current. How hard a surge hits depends on how much connected metal it runs through: wired machines and implants take the full force of an [EMP](#eternal-life), a loose coin is too small to gather much, and buried conduit is shielded by the ground above it.
 - **A fast, bending blow.** A blow hard enough to bend the metal heats the spot it lands on past the limit. That spot dies and dumps its charge, the charge heats the metal around it, and that dies in turn, so the failure races through the whole piece. Real superconducting magnets fail the same way; engineers call it a quench. Slow pressure doesn't do this, and an ordinary blow, like a blade meeting armor, doesn't bend the hardest metal there is.
 
 **What dying looks like.** The moment the state breaks, the metal is holding far more charge than its iron has room for, and all of it comes out at once as heat and a flood of loose charge into whatever is touching it. A dying coin stings. A dying blade can burn the hand holding it. A dying Korum releases more charge than most casters hold, in an instant.
@@ -130,7 +130,7 @@ This is why:
 - **The Founders conquered the magic worlds.** Their own homeworld had no core output, so a battery there never refilled. Power had to be grown somewhere else.
 - **Moko was the prize and Null was the supplier.** Null gave [Null Metal](Null%20Metal.md) to insulate with; Moko gave the power and the place to recharge it.
 - **Batteries were shipped, not built in place.** Charged Magic Metal rode the [space elevators](Space%20Elevators.md) up to the orbital stations and out from the magic worlds; drained batteries came back down to refill.
-- **The homeworld died after the war.** Cut off from the other worlds, the last Founders were living on batteries that could only run down (see [Founders — Virus War](../species/Founders.md#virus-war)).
+- **The homeworld died after the war.** Cut off from the other worlds, the last loyal Founders there were living on batteries that could only run down (see [Founders — Virus War](../species/Founders.md#virus-war)).
 
 ### Lossless power
 
@@ -142,7 +142,7 @@ Magic Metal shaped into bone makes a perfect focus (see [Casting — External Fo
 
 ### Eternal life
 
-Put together, a Founder's eternal life was a power supply: a machine body that never ran down, so long as it lived on a world with a core to keep its batteries full. That's also why the [EMPs](../species/Founders.md#virus-war) killed them. An EMP drives a sudden, enormous electrical surge through every conductor it reaches. In a Founder's Magic Metal implants, that surge dragged the motes violently enough to break the shared state (see [Dying](#dying)). The implants dumped their whole charge at once — inside a body that couldn't afford waste heat — and what was left was dead iron. Moko's natives carry no Magic Metal in them; the surge passed through them with nothing to drag, and they didn't notice.
+Put together, a Founder's eternal life was a power supply: a machine body that never ran down, so long as it lived on a world with a core to keep its batteries full. That's also why [EMPs](../species/Founders.md#the-poisoning) were the weapon Founders used on each other in the Virus War. An EMP drives a sudden, enormous electrical surge through every conductor it reaches. In a Founder's Magic Metal implants, that surge dragged the motes violently enough to break the shared state (see [Dying](#dying)). The implants dumped their whole charge at once — inside a body that couldn't afford waste heat — and what was left was dead iron. Living things nearby carry no Magic Metal in them; the surge passed through them with nothing to drag, and they didn't notice.
 
 
 

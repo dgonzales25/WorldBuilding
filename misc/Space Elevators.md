@@ -32,7 +32,9 @@ Once nobody was running the loop, every station's batteries had a countdown.
 
 ### Moko
 
-All eight of [Moko's](../moko/Moko.md) elevators were built to the standard pattern. When the [EMP](../species/Founders.md#virus-war) killed every Founder on Moko, the loop stopped. Climbers were parked at the stations as standard procedure, and that's where they stayed. Their batteries have long since run down, so they can't come back. The anchors on the ground are dead too, but for a different reason. Their Magic Metal was wired into working machinery, so the EMP's surge broke it and left plain iron, which Moko's flow can't refill (see [Magic Metal — Dying](Magic%20Metal.md#dying)). The ropes are only carbon and took no harm. Bringing a climber down would mean repairing an anchor with live Magic Metal, then getting charged batteries up to the climber.
+All eight of [Moko's](../moko/Moko.md) elevators were built to the standard pattern. When the [last update](../species/Founders.md#the-last-update) wiped the Founders, the loop stopped. Climbers were parked at the stations as standard procedure, and that's where they stayed. Their batteries have long since run down, so they can't come back.
+
+The anchors on the ground are a mix. Some were fought over in the Virus War and hit by EMPs, which broke the Magic Metal in their machinery and left plain iron that Moko's flow can't refill (see [Magic Metal — Dying](Magic%20Metal.md#dying)). Others were never touched: still charged, and idle for want of anyone to run them. The ropes are only carbon and took no harm either way. Bringing a climber down would mean finding an idle anchor or repairing a dead one with live Magic Metal, then getting charged batteries up to the climber.
 
 | # | Hemisphere | Location | State |
 |---|---|---|---|
@@ -69,12 +71,12 @@ The Void anchor was the reason the processing station was built where it was: re
 
 Null was the shipyard because of what it made. A ship carrying Magic Metal between worlds is a battery on a countdown the moment it leaves a magic world, and the only thing that slows that leak is a casing of [Null Metal](Null%20Metal.md#superinsulator). Hulls, battery holds and wiring were all fitted with Null Metal where Null Metal was forged, and the fleet came home to the same docks between runs. Moko was the battery and Null was the port.
 
-That's also why Null's elevators died. Null has no core output of its own, and the trickle it catches from Moko does nothing for a battery, so its elevators and stations ran entirely on charged batteries hauled over from Moko. When the [EMP](../species/Founders.md#virus-war) killed every Founder on Moko, those shipments stopped. Nothing on Null was fried: the stations, climbers and ships just ran down, one by one, with nobody coming to refill them. The ships are intact, dark, and sealed in their Null Metal hulls.
+That's also why Null's elevators died. Null has no core output of its own, and the trickle it catches from Moko does nothing for a battery, so its elevators and stations ran entirely on charged batteries hauled over from Moko. When the [last update](../species/Founders.md#the-last-update) wiped the Founders, those shipments stopped. Nothing on Null was damaged: the stations, climbers and ships just ran down, one by one, with nobody coming to refill them. The ships are intact, dark, and sealed in their Null Metal hulls.
 
 That makes them the biggest prize in the system for anyone who works it out. Getting off Moko would take:
 
 1. Charged Magic Metal, which Moko is full of.
-2. A way to Null. Moko's own climbers are stranded at the top of their ropes, and the anchors below them are dead, so this means repairing an anchor and bringing a climber down first.
+2. A way to Null. Moko's own climbers are stranded at the top of their ropes, so this means finding or repairing a working anchor and bringing a climber down first.
 3. A way up one of Null's elevators, and enough batteries for the climb and to wake a ship.
 
 Whoever pulls that off has the only interplanetary travel in the system, and a ride to Cinder, Fae, or the Founders' homeworld.
@@ -91,6 +93,7 @@ All of [Fae's](../solar-system/Fae.md) elevators are destroyed. Fae's chaotic co
 
 ## Open Threads
 
+- Which of Moko's anchors are dead and which are only idle.
 - Where Moko's other elevators stand. The table above assumes two in Dorath, one on Void, and three at sea on the ocean-heavy hemisphere facing [Null](../null/Null.md). Neighboring anchors are about 70° of arc apart, so any continent holding two of them, Aethos included, spans both hemispheres or a quarter of the globe.
 - What destroyed the jungle elevator on Aethos, and when.
 - Whether the "satellites" in the [Plot](../plot/Plot.md) are Moko's stations. A station at the top of an elevator never moves in the sky: it hangs over its anchor while the stars turn around it.
