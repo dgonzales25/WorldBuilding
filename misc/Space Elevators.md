@@ -97,7 +97,7 @@ All of [Fae's](../solar-system/Fae.md) elevators are destroyed. Fae's chaotic co
 - Where Moko's other elevators stand. The table above assumes two in Dorath, one on Void, and three at sea on the ocean-heavy hemisphere facing [Null](../null/Null.md). Neighboring anchors are about 70° of arc apart, so any continent holding two of them, Aethos included, spans both hemispheres or a quarter of the globe.
 - What destroyed the jungle elevator on Aethos, and when.
 - Whether the "satellites" in the [Plot](../plot/Plot.md) are Moko's stations. A station at the top of an elevator never moves in the sky: it hangs over its anchor while the stars turn around it.
-- How Heaven keeps Cinder's batteries charged, and whether its angels know the ropes were Founder work.
+- Whether Heaven's angels know the ropes were Founder work.
 - What Hell's attack from below was, and what happened to the city built on that rope.
 - Who lives near Null's anchors, how many ships are docked above Null, and whether any sealed, full batteries were left in their holds.
 - Whether the station at Null-Moko L1 in the [Plot](../plot/Plot.md) was the ships' waypoint between the two worlds.

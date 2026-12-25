@@ -2,7 +2,7 @@
 
 ## Overview
 
-Cinder is a Venus-like world: a scorched, cloud-choked surface far too hostile for most life, wrapped in a high atmospheric band that's temperate enough to live in. Its two great societies never developed as one people — they've grown into rival civilizations that have never known peace. A third, smaller people, the Drifters, ride the winds between them and refuse to take a side.
+Cinder is a scorched world wrapped in thick cloud. Its surface sits around 50 °C, day and night, as hot as the worst deserts on Earth ever get and with no cool hour to recover in. That's too hostile for most life, but high above it is a band of air that's temperate enough to live in. Its two great societies never developed as one people — they've grown into rival civilizations that have never known peace. A third, smaller people, the Drifters, ride the winds between them and refuse to take a side.
 
 ## Societies
 
@@ -20,7 +20,7 @@ Seven of Cinder's eight Founder [space elevators](../misc/Space%20Elevators.md#c
 
 ## The War
 
-Heaven and Hell have been at open war for as long as either side can remember. Heaven considers wiping Hell out a holy duty; Hell wants nothing more than to claim the clouds for itself. Neither side has ever won outright — Hell can't survive long at cloud altitude, and Heaven's legions can't hold ground on a surface hot enough to kill most of them.
+Heaven and Hell have been at open war for as long as either side can remember. Heaven considers wiping Hell out a holy duty; Hell wants nothing more than to claim the clouds for itself. Neither side has ever won outright — Hell can't survive long at cloud altitude, and Heaven's legions can't hold ground on a surface where the heat kills most of them within days, if the fighting doesn't.
 
 ## History
 
