@@ -104,7 +104,7 @@ Knowledge of what Magic Metal was went with everything else. Coin kept circulati
 
 ### Age of Magic
 
-Rediscovery made money literal again. Devices built on Founder technology, [Dranus Dovo's](../characters/dranus_dovo.md) first among them, run on Magic Metal, and the easiest Magic Metal to get is coin. Machines are fed purses, and a working device is a coin that never comes back into circulation. Old houses are watching the grades they hold climb in value, and anyone who understands what a coin is has started asking what it's made from.
+Rediscovery made money literal again. Devices built on Founder technology, [Dranus Dovo's](../characters/dranus_dovo.md) first among them, run on Magic Metal, which gives them a constant supply of power from the planet's flow, and the easiest Magic Metal to get is coin. Machines are fed purses, and a working device is a coin that never comes back into circulation. Old houses are watching the grades they hold climb in value, and anyone who understands what a coin is has started asking what it's made from.
 
 ## Hooks
 
