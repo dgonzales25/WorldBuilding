@@ -11,14 +11,14 @@
 * Our adventures meet up at the Hexguard college
 * Years go by with some small things happening
 * They join an adventuring guild to gain some extra gold on the side
-* Small contract from former rouge teacher
+* Small contract from a client at the guild
 * Contracts come on a first one to pick it up gets it
-* Assassin hit on rouge teacher for swiping some magic metal in the shape of a bone after you come back from the quest (who is assassin?)
+* Assassin hit on the client for swiping some magic metal in the shape of a bone after you come back from the quest (who is assassin?)
 * Dies but tells you about the bone
 * Police find you at the scene of the crime and try to take you in
 * Found guilty of murder and sentenced to execution
 * Broken out by resistance
-* Help Head Artificer [Dranus Dovo](../characters/dranus_dovo.md) get a stolen magic metal item back from a crazed ex-faculty wizard. This is the illusion teacher who is part rogue. The Artificer gives the party good magical items enchanted with clairvoyance so he can hear and see. This is the final part of act 1.
+* Help Head Artificer [Dranus Dovo](../characters/dranus_dovo.md) get a stolen magic metal item back from the thief who took it. The Artificer gives the party good magical items enchanted with clairvoyance so he can hear and see. This is the final part of act 1.
 * Learn that Dranus is attempting to graft a magic metal skeleton to gain magical power
 * Attempt to find magic metal before Dranus does
 * Dranus isn't focusing on them but rather Vael's supply of magic metal
