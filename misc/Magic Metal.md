@@ -100,6 +100,18 @@ Run current through Magic Metal and it drags motes along. An electric **pump** c
 - **Route** them — moving charge by wire from a large store into wherever it's needed, such as a train's [skid](#canyons).
 - **Not create** them. Motes are only made in planetary cores. Off a magic world there are no new motes to pump, so a pump can't refill anything there.
 
+#### Jammers — scrambling an area
+
+A **jammer** is a pump built to do the opposite of lining motes up. Instead of a master, it drives charge through Magic Metal grit from thousands of different [heats](#forging). Every speck has its own tone, so the charge comes out pointing every which way, and the jammer floods the space around it with that. Anything lined up that enters gets scrambled, the way loud noise drowns out a voice. The Founders built two kinds: a **magical barrier**, a thin curtain of scrambled motes, and a **Null Field**, which fills a whole sphere.
+
+A jammer isn't a wall. Only [Null Metal](Null%20Metal.md#superinsulator) stops motes; a jammer just makes them useless.
+
+- **What fails:** beams and anything else cast through the air. They scatter within inches, so nobody can load a target at range. Aura readers feel only noise.
+- **What still works:** magic that never leaves the body, like [strengthening it](Casting.md#strengthening-the-body), since the caster's bones hold their own alignment at no distance at all. Casting by touch works, but badly.
+- **Thrown things keep flying.** A blade launched with magic loses its alignment on the way in, but not its speed.
+- **It costs a great deal.** Air resists so strongly that filling even a room takes steady, heavy power. A jammer runs on batteries, and only for as long as they last.
+- **It's full of charge.** The flood is raw motes, so a drained caster inside one [recovers](Casting.md#recovery) quickly. They just can't do much with it until they step out.
+
 Together these closed the loop of Founder engineering: the planet's flow fills Magic Metal, reactors turn it into electricity, and pumps send motes wherever they're needed.
 
 Nothing else can do this. Every other material scatters the drag as heat long before one flow could drive the other; only something that carries magic and electricity without loss can be the place where they meet.

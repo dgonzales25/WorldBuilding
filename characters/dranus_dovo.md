@@ -11,9 +11,9 @@ He is an eccentric billionaire who thinks he is always right.
 ## Buisness
 First major invention was a way to make customizable enchanted weapons. Can swap out enchantments packs to change the weapon to the users need. Gain a fortune from this idea and used it to build his company. To make one of these enchantment packs two things are needed, a small amount of magic metal to allow the weapon to conduct the magic and a source for the enchantment.
 
-Another notable invention is the magical barrier. Dranus was able to figure out how a founder artifact worked and was able to produce the artifact from breaking down other artifacts. A magical barrier prevents magical energy from moving through.
+Another notable invention is the magical barrier. Dranus was able to figure out how a founder artifact worked and was able to produce the artifact from breaking down other artifacts. A magical barrier is a jammer: a thin curtain of scrambled motes that ruins any spell passing through it (see [Magic Metal — Jammers](../misc/Magic%20Metal.md#jammers--scrambling-an-area)).
 
-Null Field - Prevents all magical energy in a spherical zone
+Null Field - The same idea filling a whole sphere. Nothing cast through the air holds together inside it, though magic kept within the body still works.
 
 ## Actions
 
