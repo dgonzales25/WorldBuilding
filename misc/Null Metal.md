@@ -22,7 +22,7 @@ The same fact cuts the other way: a Null blade can't be thrown with magic, or pu
 
 ### Superinsulator
 
-It can be made into a superinsulator for magical energy and electrical energy. With no slots, there's nothing to pass a mote along, so charge stops dead at its surface.
+It can be made into a superinsulator for magical energy and electrical energy. Its packed electrons push motes out, and with no slots there's no gap to let one in (see [Magic — Slots](Magic.md#slots)), so charge stops dead at its surface.
 
 **It blocks motes, not the pull.** The force between lined-up motes passes straight through Null Metal, and nothing else can stop it either. A force where like attracts like can't be shielded: anything put in the way gets lined up and adds to the pull instead of cancelling it (see [Magic — Cling](Magic.md#cling)). That's the same reason there's no shield against gravity. It rarely matters, because almost everything magic does starts with loading motes into something, and that's the part Null Metal stops. But a target that's already loaded can still be pushed or pulled through a Null shield.
 
