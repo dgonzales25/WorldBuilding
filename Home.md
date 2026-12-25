@@ -36,9 +36,7 @@ Money is diluted [Magic Metal](misc/Magic%20Metal.md): every coin is a small bat
 
 See [Language and Naming](misc/Language.md) for the standard the [Founders](species/Founders.md) imposed, its regional dialects, and the pattern for coining new names.
 
-## Plot
-
-See [Plot](plot/Plot.md) for the campaign outline.
+## Stories
 
 See [Magic Metal Discovery](plot/Magic%20Metal%20Discovery.md) for a short story set in the Age of the Founders.
 
