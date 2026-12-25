@@ -21,6 +21,8 @@ One of very few who can de-cypher how founder tech works.
 
 After being kicked out of Umbro's crew, starts his company by buying stolen [Founder](../species/Founders.md) artifacts from [Raxmar's](../moko/aethos/raxmar.md) other factions
 
+Is trying to graft a Magic Metal skeleton into his own body to gain magical power, the way the [Founders](../species/Founders.md#bodies) built [Magic Metal bones](../misc/Magic%20Metal.md#magic-for-a-species-without-it) into theirs. It takes far more metal than coin could ever supply.
+
 Later uses the fangwurms to turn anyone against him in the university into magic metal.
 
 ## History
