@@ -306,7 +306,7 @@ Motes themselves drift slowly, but the push travels almost instantly, the same w
 
 Iron is the key to storing magic in a living body. It has more slots than almost any other atom, and in blood each iron atom is wrapped in a hemoglobin protein, a cage that holds it apart from everything else. **Blood is countless protected slots, each holding a mote steady**: one person's blood holds about 30,000 billion billion iron atoms. Nothing else in a living body comes close.
 
-Creatures soak up the ground's upward flow through their skin and feet. As the flow passes through, empty slots in the blood catch passing motes. When a creature uses magic, the charged blood is sent into a bone, where the motes are released, lined up, and sent out (see [Casting](Casting.md)). There is a limit to how much magical energy can be held in the blood, though it can be increased with training.
+Creatures soak up the ground's upward flow through their skin and feet. As the flow passes through, empty slots in the blood catch passing motes. When a creature uses magic, the charged blood is sent into a bone and gives up its oxygen there, which opens the cages and lets the motes out to be lined up and sent (see [Casting — Breath](Casting.md#breath)). There is a limit to how much magical energy can be held in the blood, though it can be increased with training.
 
 Blood is how the life that came from Earth on [the Ark](The%20Ark.md) holds magic. Plants and Moko's native life hold it differently; see [Lineages](Lineages.md).
 
@@ -349,7 +349,6 @@ Spent magic refills fastest when a creature is nearly empty and slows as it fill
 - **Magical plasma.** A dense, lined-up crowd of motes is exactly what pairs up into a shared state (see [Pairs](#pairs)). Does a [magical plasma](Casting.md#progression) turn into a free-floating version of Magic Metal's shared state, and is it far steadier, or far more dangerous, than the casters who make it think?
 - **Magic Metal signatures.** Whether Magic Metal carries the signature of the blood it was made from is not yet decided (see [Magic Metal — Signatures](Magic%20Metal.md#signatures-not-yet-decided)).
 - **Ancestries.** Do some peoples have bone that aligns better, iron-richer blood, or signatures that sit close together within the group?
-- **Breath.** Real hemoglobin iron changes its spin state when it picks up oxygen. If that change frees a mote, breathing becomes part of casting: fast breathing loosens motes and leads toward a flare, slow breathing gives control.
 - **Fae.** Does Fae's gusting core scramble alignment, so that casting there is unreliable even for masters?
 - **Heavier motes.** Real families repeat in heavier copies: the electron has the muon and the tau. A heavier, unstable mote could be made in a core and decay long before reaching the surface. Fae's surges or Founder experiments could be where one turns up.
 - **Cold.** Heat is what flips patches and keeps them small. Real magnets hold their alignment better when cooled, and their patches grow. Very cold objects might hold alignment far longer, or grow patches large enough to line themselves up. Does this happen on [Null](../null/Null.md)?

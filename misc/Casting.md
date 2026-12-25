@@ -24,6 +24,24 @@ Because blood cells are born inside the bone, **they leave the marrow already li
 
 Marrow is also why charged bone outlasts the body around it. Naturally occurring [Magic Metal](Magic%20Metal.md#natural-magic-metal) doesn't come from blood creatures, though: they've only been on Moko a few thousand years. It comes from Moko's [native life](Lineages.md#fossils-and-natural-magic-metal), whose crystal bones can load an iron vein over geological time.
 
+### Breath
+
+**Oxygen is the lid on the cage.** Blood iron carries oxygen as well as motes, and the two share the same pocket. In real hemoglobin, oxygen sits right on the iron, and when it leaves, the iron's electrons rearrange and the whole pocket shifts shape. With oxygen in place, the mote is sealed in. When the oxygen comes off, the cage opens and the mote can get out.
+
+So a cast runs on breath:
+
+1. **The lungs close the lids.** Blood picks up oxygen, and every mote it carries is sealed in for the trip.
+2. **The bone opens them.** The caster floods a bone with blood and makes it give up its oxygen there. The cages open, and the bone draws the motes out and [lines them up](#bone-as-a-tone-filter).
+3. **The blood goes back for more air.** It can't be used again until it does.
+
+Blood gives up a little oxygen everywhere in the body, all day. That costs almost no charge, because without a bone drawing on it, a mote mostly stays put until the lid closes again.
+
+- **Slow breathing gives control.** A steady supply of air opens the cages at an even rate, and the calm keeps the nerves steady.
+- **Fast breathing gives power.** More air means more blood sealed, opened, and spent each minute. It also pushes the caster toward a [flare](Magic.md#cling).
+- **No air, no magic.** A caster holding their breath has only the oxygen already in their blood, which is enough for a cast or two. Choking, drowning, and smoke all shut a mage down, and a hand on the throat is the oldest counter to one.
+- **Thin air weakens casters.** High in the mountains there's less oxygen to work with. Bodies adapt by building more blood, as real ones do, so mountain-raised casters are strong when they come down.
+- **Coal smoke is a mage's poison.** The carbon monoxide in it grips blood iron about two hundred times harder than oxygen does, which is real. It jams the lid shut, so the charge is all still there and the caster can't reach it.
+
 ### Heart rate and output
 
 Charge moves at the speed of blood, so **blood flow sets the current**:
@@ -95,7 +113,7 @@ Reading a rival's signature, finding the right reactions for [healing](#healing)
 
 - **Blood.** All the power comes from the blood. Blood volume, health, and time to recover decide how much there is to spend.
 - **Bone.** Dense, healthy bone channels cleanly and takes heavy load without cracking. Training builds it (see [Bone wear](#bone-wear)).
-- **Heart and breath.** Blood flow sets how fast charge reaches the bone (see [Heart rate and output](#heart-rate-and-output)).
+- **Heart and breath.** Blood flow sets how fast charge reaches the bone (see [Heart rate and output](#heart-rate-and-output)), and air is what lets it out (see [Breath](#breath)).
 - **Stance and aim.** Lining a long bone up with the target, and bracing against [recoil](#5-physical-limits-and-risks).
 
 ### How they blend
@@ -320,6 +338,7 @@ That shapes how magical fights go:
 - **Overheating** — even blood and tissue have some resistance. Over-channeling heats the mage from the inside: nosebleeds, internal burns, heatstroke.
 - **Spasms** — nerves run on tiny electrical signals, and heavy channeling drags a little current into them (see [Magic — Magic and Electricity](Magic.md#magic-and-electricity)). Push too hard and the mage's muscles twitch, cramp, or seize — dangerous in the middle of a fight or a jump. Twitching nerves also can't hold an alignment, so the spell falls apart at the same moment.
 - **Lost focus** — pain, fear, and exhaustion shake the nerves that hold alignment (see [Holding the alignment](#holding-the-alignment)). An injured or panicking caster loses precision and range before they lose raw power.
+- **Running out of breath** — casting uses up oxygen, so a caster who outpaces their lungs gets dizzy, loses power, and finally can't cast at all (see [Breath](#breath)).
 - **Blood starvation** — shunting too much blood into the limbs for heavy casting drains it from the brain. Tunnel vision first, then blackout.
 - **Microfractures** — overcasting cracks bone from within (see [Bone wear](#bone-wear)).
 - **Broken bones** — a fracture ruins the bone's crystal lanes. Beams scatter, and the charge discharges painfully into the surrounding muscle. A broken arm takes a mage's best focus out of action until it heals, and a bad break can shift their [signature](#signatures) when it does.
