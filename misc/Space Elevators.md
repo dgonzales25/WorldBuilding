@@ -63,7 +63,7 @@ There's one on each side of the war. Vall's sits in the mountains and is treated
 
 #### Void
 
-The Void anchor was the reason the processing station was built where it was: refined Magic Metal went into the canyon conduits for the forges, or straight up the rope as batteries. Like everything else on Void, nobody who has gone looking for it has come back.
+The Void anchor was the reason the processing station was built where it was: finished Magic Metal went out by train to Dorath's forges, or straight up the rope as batteries. Like everything else on Void, nobody who has gone looking for it has come back.
 
 ### Null
 

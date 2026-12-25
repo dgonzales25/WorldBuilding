@@ -178,6 +178,14 @@ It takes the blood of about 400 people to make enough metal for a sword.
 ## History
 Making Magic Metal from blood was invented by [The Founders](../species/Founders.md) in their quest for eternal life. They learned it was possible from a natural deposit (see [Magic Metal Discovery](../plot/Magic%20Metal%20Discovery.md)).
 
+### How the Founders made it
+
+On [Moko](../moko/Moko.md) it was a chain, with each step kept apart from the others:
+
+1. **Gathering the iron.** [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) on [Void](../moko/void/void.md) ate the condemned and packed the charged iron from their blood into teeth. In [Dorath](../moko/dorath/dorath.md), [Blood Elves](../species/ancestries/Blood%20Elves.md) bled living people and livestock, over and over. That was slower, but it didn't kill.
+2. **Pressing.** Teeth and blood iron are loaded iron, not Magic Metal. The processing station on Void pressed many teeth together into each [heat](#forging), and [Dwarves](../species/ancestries/Dwarves.md) in Dorath did the same with the Blood Elves' iron. It had to be done in one go, because a finished heat can never be joined to another.
+3. **Shaping.** Trains carried Void's finished heats to Dorath's forges, where Dwarves worked them into skids, implants, and coin. What was meant for batteries went straight up the [elevator](Space%20Elevators.md#void) instead.
+
 ### Natural Magic Metal
 
 Natural Magic Metal forms where a [native](Lineages.md#crystal--mokos-native-life) skeleton was buried against a vein of iron. Moko's native life has no blood; its bones are chains of crystal that store magic. Buried deep, those crystals go on catching the planet's flow, line it up, and leak it into the iron beside them, and over ages the heat and weight of the ground press that loaded iron into Magic Metal. The vein's iron is ore, its atoms held apart in minerals the way blood holds them apart in cages, so it has room to load before the ground presses it into metal (see [Lineages — Fossils](Lineages.md#fossils-and-natural-magic-metal)). It turns up as a dark seam alongside the fossil, thickest where crystal touched iron.

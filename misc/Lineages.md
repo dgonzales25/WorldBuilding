@@ -188,7 +188,7 @@ Farmers can tell them apart without knowing why:
 
 ### Fangwurms
 
-[Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) on [Null](../null/Null.md) hunted [Flergs](../biomes/eurytopic/fauna/Flergs.md), which have no blood, so whatever a wild Fangwurm made of its prey wasn't Magic Metal. The Founders' modifications aimed that process at blood iron. On [Void](../moko/void/void.md) they ate the native life too, which fed them but made no metal, and the insects, which barely fed them at all.
+[Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) on [Null](../null/Null.md) hunted [Flergs](../biomes/eurytopic/fauna/Flergs.md), which have no blood, so a wild Fangwurm's teeth held nothing that could become Magic Metal. The Founders' modifications aimed that process at blood iron. On [Void](../moko/void/void.md) they ate the native life too, which fed them but gave them no iron, and the insects, which barely fed them at all.
 
 ### Where each lineage holds ground
 
@@ -203,7 +203,7 @@ The Founders didn't only farm the Ark's descendants; they rebuilt them. Most of 
 - **Redsap.** Hemoglobin spread through a plant's sap. The base every other plant line was built on.
 - **Yield lines.** Redsap crops tuned so that their own charge speeds the slowest step of their photosynthesis. Fast-growing, high-yield, and hard on the soil. [Wood Elves](../species/ancestries/Wood%20Elves.md) tended them, along with the drug strains.
 - **Boundary planting.** Redsap lines bred to drink blood, set around pastures and pens so that nothing walked out of them. The Founders didn't post a guard where a hedge would do. In the polite register of [Founder Standard](Language.md), they were *boundary plantings*; the farmers who inherited the hedges named them for what they do. [Vampire Vine](../biomes/jungle/flora/Vampire%20Vine.md), [Barb Mines](../biomes/swamp/flora/Barb%20Mines.md), [Claw Flowers](../biomes/forest/flora/Claw%20Flowers.md), [Trop Weed](../biomes/desert/flora/Trop%20Weed.md), and the [Tombstone Flower](../biomes/forest/flora/Tombstone%20Flower.md) are all likely descendants.
-- **Fangwurms.** Taken from [Null](../null/Null.md) and modified to make Magic Metal from blood.
+- **Fangwurms.** Taken from [Null](../null/Null.md) and modified to pack the charged iron from blood into their teeth, ready to be pressed into Magic Metal.
 
 ## Other Worlds
 
@@ -231,7 +231,7 @@ A proposed sorting of the species written so far.
 | [Trop Weed](../biomes/desert/flora/Trop%20Weed.md) | Sap (redsap) | Grows on blood. |
 | [Tombstone Flower](../biomes/forest/flora/Tombstone%20Flower.md) | Sap (redsap) | A scavenger on spilled blood. Its petals are the black of old, dried blood. |
 | [Flergs](../biomes/eurytopic/fauna/Flergs.md) | Borrowed (Null) | Absorbs magic only by contact. |
-| [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) | Borrowed (Null), engineered | Takes magic by eating; modified to make Magic Metal. |
+| [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) | Borrowed (Null), engineered | Takes magic by eating; modified to gather blood iron for Magic Metal. |
 | [Sky Jellies](../biomes/eurytopic/fauna/Sky%20jellies.md) | Cinder native | Not yet worked out. |
 
 ## Open Questions
