@@ -29,7 +29,7 @@ It can be made into a superinsulator for magical energy and electrical energy. W
 It is the **only** known magical insulator. Every other material conducts magic to some degree (see [Magic — Conductors](Magic.md#conductors)), which makes Null Metal the only way to fence charge in, route it, or keep it out:
 
 - **Founder technology** needed it anywhere magic had to be channelled — reactors, battery casings, the wiring that fed the [transit skids](Magic%20Metal.md#canyons). This is the reason the [Founders](../species/Founders.md) harvested the creatures of [Null](../null/Null.md).
-- **Batteries** of free motes would drain into whatever they touched without a Null Metal casing. Dead Founder batteries can be worth as much for their casing as anything inside.
+- **Batteries** of free motes would drain into whatever they touched without a Null Metal casing. Fully sealed in one, a battery holds its charge forever (see [Magic Metal — A battery that refills itself](Magic%20Metal.md#a-battery-that-refills-itself)). Dead Founder batteries can be worth as much for their casing as anything inside.
 - **Gloves, shackles, and armor** of Null Metal block casting through skin — used to hold captured casters, in anti-magic gear, and as protection for anyone working near a reactor.
 - In the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md), reviving Founder technology takes Magic Metal for power **and** Null Metal to wire it, and Null Metal is very hard to come by on [Moko](../moko/Moko.md).
 

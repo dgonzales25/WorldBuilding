@@ -123,7 +123,9 @@ Real physics puts the same limit on anything that runs on a natural flow, from a
 - **Big installations make dead zones.** A large Founder installation drained the ground around it. Casters nearby recovered slowly and native life thinned out, because everything around it was competing for the same thin flow.
 - **Founders couldn't run on the ground under their feet.** A machine body draws far more than the flow crossing one patch of ground supplies. Founders charged from a grid fed by wide fields of buried Magic Metal, or swapped in charged batteries, which is also why drained batteries were sent back down to sit and refill.
 
-**Off a magic world, it starves completely.** With no core beneath it, there is no flow to refill it, and it only drains. The thin wind of motes drifting between the worlds is far too weak to make up the difference; even the trickle [Null](../null/Null.md) catches from Moko, enough to sustain life adapted to it, does nothing for a battery. Every piece of Magic Metal taken off a magic world is on a countdown.
+**Off a magic world, it starves completely.** With no core beneath it, there is no flow to refill it, and it only drains. The thin wind of motes drifting between the worlds is far too weak to make up the difference; even the trickle [Null](../null/Null.md) catches from Moko, enough to sustain life adapted to it, does nothing for a battery. Every bare piece of Magic Metal taken off a magic world is on a countdown.
+
+**Sealed, it keeps its charge forever.** No mote can cross [Null Metal](Null%20Metal.md#superinsulator), so a battery fully cased in it loses nothing, on any world, for any length of time. It can't refill while it's sealed either. The seal only lasts until the battery is used: wiring it into a machine opens a path out, and from then on it runs down as the machine draws on it.
 
 This is why:
 

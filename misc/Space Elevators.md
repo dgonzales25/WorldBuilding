@@ -24,7 +24,7 @@ A rope is also very thin and very dark. From the ground, it fades out of sight w
 
 The climbers and the stations both run on Magic Metal batteries. The climber's reactor draws off its batteries to drive it up the rope (see [Magic Metal — Reactors](Magic%20Metal.md#reactors--magic-into-electricity)), and it carries spare batteries up as freight to power the station at the top.
 
-That freight was the point. Magic Metal only recharges on a world with a magical core, and only while it sits in the core's upward flow (see [Magic Metal — A battery that refills itself](Magic%20Metal.md#a-battery-that-refills-itself)). A station that far up gets almost none of that flow, so its batteries only drain. The elevators ran a constant loop: charged batteries up, drained batteries down to refill at the anchor. That loop is also how Magic Metal left the magic worlds at all. Batteries rode the elevator up, then went out on ships from the station.
+That freight was the point. Magic Metal only recharges on a world with a magical core, and only while it sits in the core's upward flow (see [Magic Metal — A battery that refills itself](Magic%20Metal.md#a-battery-that-refills-itself)). A station that far up gets almost none of that flow, so the batteries it runs on only drain. The elevators ran a constant loop: charged batteries up, drained batteries down to refill at the anchor. That loop is also how Magic Metal left the magic worlds at all. Batteries rode the elevator up, then went out on ships from the station.
 
 Once nobody was running the loop, every station's batteries had a countdown.
 
@@ -69,9 +69,9 @@ The Void anchor was the reason the processing station was built where it was: re
 
 [Null's](../null/Null.md) eight elevators are where the ships are. Every interplanetary ship the Founders had on this side of the system docked at the stations above Null, and as far as anyone could know, they're still there.
 
-Null was the shipyard because of what it made. A ship carrying Magic Metal between worlds is a battery on a countdown the moment it leaves a magic world, and the only thing that slows that leak is a casing of [Null Metal](Null%20Metal.md#superinsulator). Hulls, battery holds and wiring were all fitted with Null Metal where Null Metal was forged, and the fleet came home to the same docks between runs. Moko was the battery and Null was the port.
+Null was the shipyard because of what it made. Bare Magic Metal starts draining the moment it leaves a magic world, and the only thing that stops the leak is a casing of [Null Metal](Null%20Metal.md#superinsulator). A sealed battery arrives as full as it left, however long the trip. Hulls, battery holds and wiring were all fitted with Null Metal where Null Metal was forged, and the fleet came home to the same docks between runs. Moko was the battery and Null was the port.
 
-That's also why Null's elevators died. Null has no core output of its own, and the trickle it catches from Moko does nothing for a battery, so its elevators and stations ran entirely on charged batteries hauled over from Moko. When the [last update](../species/Founders.md#the-last-update) wiped the Founders, those shipments stopped. Nothing on Null was damaged: the stations, climbers and ships just ran down, one by one, with nobody coming to refill them. The ships are intact, dark, and sealed in their Null Metal hulls.
+That's also why Null's elevators died. Null has no core output of its own, and the trickle it catches from Moko does nothing for a battery, so its elevators and stations ran entirely on charged batteries hauled over from Moko. When the [last update](../species/Founders.md#the-last-update) wiped the Founders, those shipments stopped. Nothing on Null was damaged: the stations, climbers and ships just used up the batteries they were wired to, one by one, with nobody coming to replace them. The ships are intact and dark in their Null Metal hulls. A sealed battery nobody ever connected would still be as full as the day it was cased, so any spares left in their holds are waiting there at full charge.
 
 That makes them the biggest prize in the system for anyone who works it out. Getting off Moko would take:
 
@@ -99,6 +99,6 @@ All of [Fae's](../solar-system/Fae.md) elevators are destroyed. Fae's chaotic co
 - Whether the "satellites" in the [Plot](../plot/Plot.md) are Moko's stations. A station at the top of an elevator never moves in the sky: it hangs over its anchor while the stars turn around it.
 - How Heaven keeps Cinder's batteries charged, and whether its angels know the ropes were Founder work.
 - What Hell's attack from below was, and what happened to the city built on that rope.
-- Who lives near Null's anchors, how many ships are docked above Null, and whether any still hold a charge.
+- Who lives near Null's anchors, how many ships are docked above Null, and whether any sealed, full batteries were left in their holds.
 - Whether the station at Null-Moko L1 in the [Plot](../plot/Plot.md) was the ships' waypoint between the two worlds.
 - Whether a climber could be brought down, and who would try first: Dranus, the [Chosen of Aethos](../moko/aethos/vael.md#chosen-of-aethos), or the [Church of the Missing](../moko/Moko.md#church-of-the-missing).
