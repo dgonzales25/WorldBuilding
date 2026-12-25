@@ -418,6 +418,15 @@ Those leaking motes are lined up with their owner's signature, so someone else's
 
 What a reader feels is those leaked motes arriving in their own skin. The pull of someone's stored charge reaches further, but it acts on the reader's whole body at once and is far too faint to notice, like the gravity of a person standing beside you. Motes landing in the nerve-rich skin and shoving against its charge are what the nerves pick up. That's why [Null Metal](Null%20Metal.md#superinsulator), which stops motes but not the pull, can hide an aura.
 
+#### Presence and identity
+
+An aura gives away two different things, and they reach different distances. Leaked motes aren't aimed, so air scrambles their tones even faster than it scrambles a [beam](#range).
+
+- **Presence carries.** Scrambled motes still land on the skin, so a reader can feel *that* someone strong is there from across a room, and roughly how strong. They can't tell who.
+- **Identity is close-up.** Reading a signature, or anything finer than strength, needs motes that are still lined up. That means arm's reach, and touch is best.
+
+A mage in disguise can cross a crowded room and be noticed but not recognized. Shaking hands with someone who knows them is another matter.
+
 #### Strength
 
 Every stored mote has the same small chance of leaking (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)), so **the bigger someone's reserve, the stronger their aura.** That makes the aura the most direct way to gauge how powerful someone is.
@@ -429,12 +438,12 @@ Every stored mote has the same small chance of leaking (see [Magic — Free and 
 
 #### What it tells you
 
-A skilled reader gets more than size. An aura carries traces of who a person is and how they use magic:
+Within arm's reach, a skilled reader gets more than size. An aura carries traces of who a person is and how they use magic:
 
-- **Who they are.** The aura carries its owner's signature. A reader who has felt someone before can recognize them again, even in a crowd, and can tell whether a charged object belongs to them (see [Signatures](#signatures)).
+- **Who they are.** The aura carries its owner's signature. A reader who has felt someone before can recognize them again by standing close or brushing past them, and can tell whether a charged object belongs to them (see [Signatures](#signatures)).
 - **Where they cast from.** Charge pools in the bones a mage favors, so those parts of the aura run denser. A beam caster's forearms stand out, while someone who fights with wide fields carries it in the ribs and shoulders.
 - **How much they've spent.** A drained mage radiates weakly, and one who has just cast has flat spots where they pulled charge out. A reader can tell a powerful mage who is tired from a weak one who is rested.
-- **What they're doing right now.** Casting raises the pulse and pushes charge toward the bones (see [Casting raises the pulse](#casting-raises-the-pulse)), so a mage gathering a spell shows it in their aura before they move.
+- **What they're doing right now.** Casting raises the pulse and pushes charge toward the bones (see [Casting raises the pulse](#casting-raises-the-pulse)), so a mage gathering a spell shows it in their aura before they move. This one carries further than the rest: from across a room it feels like their presence swelling.
 - **Their control.** A calm, disciplined caster has a smooth, tightly aligned aura. A reflexive warrior or an untrained person under stress has one that surges and flickers with their heartbeat.
 - **Where they're from.** People raised in dense regions carry bigger reserves and refill faster, and over time a reader learns to recognize that (see [Environment](#environment)).
 
