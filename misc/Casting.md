@@ -20,9 +20,27 @@ Creatures soak up the planet's upward flow of motes through their skin, and the 
 
 Red bone marrow is where blood cells are made, and it's where the body keeps its deep reserve. Marrow builds fresh blood cells, charges them, and holds a deep reserve of its own. It's smaller than what's circulating, since most of the body's caged iron is in the blood, but it's held tighter and kept back for when the blood runs dry. A mage who has run their blood dry can still draw on marrow — slowly, and at a cost they feel for days.
 
-Because blood cells are born inside the bone, **they leave the marrow already lined up with the bone's own axis**, the caster's [signature](#signatures). Blood keeps flowing back through the bones for the rest of its life, so charge that came in from outside is slowly turned into line too.
+Because blood cells are born inside the bone, **they leave the marrow already lined up with the bone's own tone**, the caster's [signature](#signatures). Blood keeps flowing back through the bones for the rest of its life, so charge that came in from outside is slowly turned into line too.
 
 Marrow is also why charged bone outlasts the body around it. Naturally occurring [Magic Metal](Magic%20Metal.md#natural-magic-metal) doesn't come from blood creatures, though: they've only been on Moko a few thousand years. It comes from Moko's [native life](Lineages.md#fossils-and-natural-magic-metal), whose crystal bones can load an iron vein over geological time.
+
+### Breath
+
+**Oxygen is the lid on the cage.** Blood iron carries oxygen as well as motes, and the two share the same pocket. In real hemoglobin, oxygen sits right on the iron, and when it leaves, the iron's electrons rearrange and the whole pocket shifts shape. With oxygen in place, the mote is sealed in. When the oxygen comes off, the cage opens and the mote can get out.
+
+So a cast runs on breath:
+
+1. **The lungs close the lids.** Blood picks up oxygen, and every mote it carries is sealed in for the trip.
+2. **The bone opens them.** The caster floods a bone with blood and makes it give up its oxygen there. The cages open, and the bone draws the motes out and [lines them up](#bone-as-a-tone-filter).
+3. **The blood goes back for more air.** It can't be used again until it does.
+
+Blood gives up a little oxygen everywhere in the body, all day. That costs almost no charge, because without a bone drawing on it, a mote mostly stays put until the lid closes again.
+
+- **Slow breathing gives control.** A steady supply of air opens the cages at an even rate, and the calm keeps the nerves steady.
+- **Fast breathing gives power.** More air means more blood sealed, opened, and spent each minute. It also pushes the caster toward a [flare](Magic.md#cling).
+- **No air, no magic.** A caster holding their breath has only the oxygen already in their blood, which is enough for a cast or two. Choking, drowning, and smoke all shut a mage down, and a hand on the throat is the oldest counter to one.
+- **Thin air weakens casters.** High in the mountains there's less oxygen to work with. Bodies adapt by building more blood, as real ones do, so mountain-raised casters are strong when they come down.
+- **Coal smoke is a mage's poison.** The carbon monoxide in it grips blood iron about two hundred times harder than oxygen does, which is real. It jams the lid shut, so the charge is all still there and the caster can't reach it.
 
 ### Heart rate and output
 
@@ -95,7 +113,7 @@ Reading a rival's signature, finding the right reactions for [healing](#healing)
 
 - **Blood.** All the power comes from the blood. Blood volume, health, and time to recover decide how much there is to spend.
 - **Bone.** Dense, healthy bone channels cleanly and takes heavy load without cracking. Training builds it (see [Bone wear](#bone-wear)).
-- **Heart and breath.** Blood flow sets how fast charge reaches the bone (see [Heart rate and output](#heart-rate-and-output)).
+- **Heart and breath.** Blood flow sets how fast charge reaches the bone (see [Heart rate and output](#heart-rate-and-output)), and air is what lets it out (see [Breath](#breath)).
 - **Stance and aim.** Lining a long bone up with the target, and bracing against [recoil](#5-physical-limits-and-risks).
 
 ### How they blend
@@ -119,9 +137,9 @@ Bone is made of tiny mineral crystals laid along collagen fibers. In a long bone
 
 ### Bone as a tone filter
 
-Bone crystal holds trapped motes of its own, all on one tone, locked in as the crystal grew (see [Signatures](#signatures)). Motes passing down the crystal's lanes are pulled into line with that tone. **Motes leave the bone lined up along the caster's axis**: either in the caster's own tone or in its exact opposite, never in between. Real spinning particles behave the same way: sent past a magnet, each one comes out pointing either with the field or against it, and nothing in between (this is the Stern–Gerlach experiment). That axis is the caster's [signature](#signatures).
+Bone crystal holds trapped motes of its own, all on one tone, locked in as the crystal grew (see [Signatures](#signatures)). Motes passing down the crystal's lanes are pulled into line with that tone. **Motes leave the bone lined up**: either in the caster's own tone or in its exact opposite, never in between. Real spinning particles behave the same way: sent past a magnet, each one comes out pointing either with the field or against it, and nothing in between (this is the Stern–Gerlach experiment). The caster's own tone is their [signature](#signatures).
 
-**The nerves pick the end.** The steady charge the nerves keep on the bone (see [Mind and Body](#2-mind-and-body)) has a direction. The usual direction sends motes out in the caster's own tone; reversing it sends the opposite tone. The reversed pattern is less practiced, which is why pushing takes finer control than pulling (see [Push, pull, and hold](#push-pull-and-hold)).
+**The nerves pick which.** The steady charge the nerves keep on the bone (see [Mind and Body](#2-mind-and-body)) has a direction. The usual direction sends motes out in the caster's own tone; reversing it sends the opposite tone. The reversed pattern is less practiced, which is why pushing takes finer control than pulling (see [Push, pull, and hold](#push-pull-and-hold)).
 
 ### Bone geometry
 
@@ -136,7 +154,7 @@ Aiming decides where the motes go. Once the target is loaded, the push or pull a
 
 ### Push, pull, and hold
 
-Push and pull are the two ends of the same axis:
+Push and pull are the two tones a caster can send. On the [color wheel](Magic.md#tone), they're the caster's own color and the one straight across from it:
 
 - **Pull** — send motes in your own tone, the same as the ones in your bone and blood. Load the target with them and it's drawn toward you, most strongly toward the bone you're casting through.
 - **Push** — send them in the opposite tone. The target is repelled. Pushing is a native technique, not a trick. It's a little harder than pulling only because the caster has to reverse the usual nerve pattern on the bone (see [Bone as a tone filter](#bone-as-a-tone-filter)), which takes finer control.
@@ -152,25 +170,25 @@ Null Metal can't be pushed or pulled at all. It has no slots, so there's nothing
 
 ### Signatures
 
-Every person's bones turn motes toward **one tone that is theirs alone**. That tone and its exact opposite make an axis, and that axis is their signature: their own tone is the pull end, its opposite the push end. Because tone isn't a direction in space, a signature doesn't change when a person moves. Every bone in the body carries the same one, in any posture.
+Every person's bones turn motes toward **one tone that is theirs alone**. That tone is their signature: their own color on the [color wheel](Magic.md#tone). They pull with it, and push with the color straight across from it. Because tone isn't a direction in space, a signature doesn't change when a person moves. Every bone in the body carries the same one, in any posture.
 
 **Where it comes from.** Only motes can set a tone. A bone's shape and chemistry are directions in real space or no direction at all, and tone doesn't live in real space (see [Magic — Tone](Magic.md#tone)). So a signature isn't written in the bone's structure. It's written in the charge the bone holds: bone crystal traps a few motes as it forms and locks in whatever tone the charge around it has.
 
-- **It starts in the womb.** A baby's first bones form bathed in its mother's blood, which carries her axis, so they lock in a tone close to hers. Not exactly hers: the planet's random flow mixes in, and once the baby's own marrow takes over, the rest of its bones grow in its own blood. Every new bit of bone grows in blood that has just passed through the bones already there, so the whole skeleton settles on one tone.
-- **Blood carries it.** Blood is made in the marrow and runs through the bones constantly, which keeps its charge lined up on the same axis (see [Magic — Drawing](Magic.md#drawing)).
+- **It starts in the womb.** A baby's first bones form bathed in its mother's blood, which carries her tone, so they lock in a tone close to hers. Not exactly hers: the planet's random flow mixes in, and once the baby's own marrow takes over, the rest of its bones grow in its own blood. Every new bit of bone grows in blood that has just passed through the bones already there, so the whole skeleton settles on one tone.
+- **Blood carries it.** Blood is made in the marrow and runs through the bones constantly, which keeps its charge lined up on the same tone (see [Magic — Drawing](Magic.md#drawing)).
 
 **How it changes:**
 
-- **It runs in the mother's line.** Children land near their mother's axis, so relatives on the mother's side have nearby axes, and a family's signature wanders a little further each generation. A father passes on none of it. Twins grew in the same blood at the same time, so twins of any kind, identical or not, are close enough to be nearly interchangeable.
+- **It runs in the mother's line.** Children land near their mother's tone, so relatives on the mother's side have similar tones, and a family's signature wanders a little further each generation. A father passes on none of it. Twins grew in the same blood at the same time, so twins of any kind, identical or not, are close enough to be nearly interchangeable.
 - **It drifts.** Bone keeps rebuilding itself, and new crystal locks in the tone of the blood around it at the time. Charge the body hasn't finished turning into line, from drawing or a transfusion, nudges it, so a signature slowly wanders over the years.
 - **It can jump.** A badly broken bone heals with a large mass of new crystal, laid down fast in blood flooded with whatever charge was around: a healer's, a transfusion's, the stray charge of a fight. That new bone can lock in a tone well off the old one, and the blood running between bones drags the rest of the skeleton part of the way toward it. A major break can shift a signature noticeably. A soldier can come home from a war and find that things they once owned no longer recognize them.
-- **It's very hard to fake.** Most people can't change their axis at all. Imitating another person's signature is a rare and forbidden master skill.
+- **It's very hard to fake.** Most people can't change their tone at all. Imitating another person's signature is a rare and forbidden master skill.
 
 **In practice:**
 
 - **Forensics.** Objects charged in a fight or a crime still carry the caster's signature for a while. A trained reader can match a spell to a person.
 - **Forgers.** Someone who can match another's signature can take their keyed items, open their signature locks, and frame them at a crime scene. Every power in the world wants such a person, or wants them dead.
-- **Blood debt.** A transfusion fills a mage with charge on someone else's axis. Their body has to turn all of it into line as it circulates, which runs a fever for days. Blood from the mother's side of the family works best.
+- **Blood debt.** A transfusion fills a mage with charge in someone else's tone. Their body has to turn all of it into line as it circulates, which runs a fever for days. Blood from the mother's side of the family works best.
 
 ## 4. Moving Things
 
@@ -180,7 +198,7 @@ Every object but Null Metal conducts and has slots, so one mechanic covers every
 
 1. **Load the target.** The mage drives lined-up motes through their bone and into the target. The air between them resists strongly, so **charging at range is expensive and charging by touch is cheap**. A long-range beam wastes energy heating the air along its path.
 2. **Line it up.** The loaded motes pull the target's own randomly pointing motes into line with them (see [Magic — Alignment](Magic.md#alignment)). A mage doesn't have to fill an object, only line it up.
-3. **Push or pull.** The mage's charged bone repels or attracts the lined-up target, depending on which end of their axis they used.
+3. **Push or pull.** The mage's charged bone repels or attracts the lined-up target, depending on which of their two tones they used.
 4. **Recoil.** The same force acts back on the mage's skeleton (see [Physical Limits](#5-physical-limits-and-risks)).
 
 ### Resistance and capacity
@@ -198,7 +216,7 @@ The charge used to move things is free motes, so it drains into whatever the obj
 
 Resistance cuts both ways. The same resistance that makes an object hard to charge also slows its charge from draining away. A stone on dry ground holds a charge for a moment; an iron plate on wet mud loses it almost instantly. What the object is touching matters as much as what it's made of — a cart on dry wooden wheels drains slowly, a barefoot person on a wet deck drains fast.
 
-Enchantments don't drain this way, because they're trapped motes rather than free ones (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)).
+Potions and charged crystals don't drain this way, because they hold trapped motes rather than free ones (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)).
 
 ### Range
 
@@ -218,7 +236,7 @@ That waste heat is usable. Forcing motes through a high-resistance object will w
 
 Magic can make a body stronger, and the way it does is by **adding tension between bones**.
 
-Charging muscle directly doesn't work well. Flesh has low capacity, so it barely moves when pushed, and muscle is soft, so a push mostly squishes it. But a muscle's whole job is to pull two bones toward each other across a joint, and bones are rigid, already charged from the marrow, and already the body's focus. So a caster charges the bones on either side of a joint from the same end of their own axis, and **the two bones pull toward each other**, exactly the way the muscle does. Charging them from opposite ends pushes them apart and straightens the joint instead. Either way, magic works as a second muscle alongside the real one.
+Charging muscle directly doesn't work well. Flesh has low capacity, so it barely moves when pushed, and muscle is soft, so a push mostly squishes it. But a muscle's whole job is to pull two bones toward each other across a joint, and bones are rigid, already charged from the marrow, and already the body's focus. So a caster charges the bones on either side of a joint with the same tone, and **the two bones pull toward each other**, exactly the way the muscle does. Charging them with opposite tones pushes them apart and straightens the joint instead. Either way, magic works as a second muscle alongside the real one.
 
 This is some of the cheapest casting there is:
 
@@ -250,19 +268,19 @@ Healing works by speeding up chemical reactions (see [Healing](#healing)), so th
 
 ### Contests
 
-An object settles on one direction (see [Magic — Alignment](Magic.md#alignment)). When two mages load the same object along two different axes, it can't stay split. It turns to a blend of the two, so **every fight over an object is a tug of war**:
+An object settles on one tone (see [Magic — Alignment](Magic.md#alignment)). When two mages load the same object with two different tones, it can't stay split. It turns to a blend of the two, so **every fight over an object is a tug of war**:
 
-- **The object points between them, weighted toward whoever has more lined-up motes in it.** That comes down to how much charge each mage puts in, how cleanly they align it, and how close they are. Each mage feeds whichever end of their axis lies closer to where the object already points.
+- **The object's tone lands between theirs, weighted toward whoever has more lined-up motes in it.** That comes down to how much charge each mage puts in, how cleanly they align it, and how close they are.
 - **It slides, it doesn't snap.** As one side outfeeds the other, the object's tone turns toward them a little at a time, patch by patch as each tears loose from its snags. Real magnets turn the same way: their domain boundaries jump in tiny steps, but there are so many steps that the turn looks smooth.
-- **A contested object works badly for both.** A mage's push or pull only acts on the part of the object's alignment that lies along their own axis. An object turned partway between two axes answers each mage at partial strength, and one at right angles to a mage's axis doesn't answer them at all. A stolen object comes away gradually: it goes sluggish in the holder's grip long before it's fully the challenger's.
+- **A contested object works badly for both.** A mage's push or pull works fully only on an object at one of their own two tones. One turned partway between two mages answers each at partial strength, and one a quarter of the way around the [color wheel](Magic.md#tone) from a mage doesn't answer them at all. A stolen object comes away gradually: it goes sluggish in the holder's grip long before it's fully the challenger's.
 - **Holding is cheaper than taking.** Snags hold a lined-up object where it is, so a challenger has to push past them before the object starts to turn at all. The holder only has to keep it where it already sits.
 - **Touch beats range.** The mage with a hand on the object wins almost every even contest.
 
 **How close the signatures are** changes how a contest goes:
 
-- **Close axes** — taking an object is a small turn, so it's easy to steal. Close-signature mages also combine their power well when they work together, since their motes point nearly the same way. Matched casting teams are often family.
-- **Axes at right angles** — the hardest object to take. A challenger always feeds whichever end of their axis is closer, so any other angle leaves them less than a right angle to turn. At right angles both ends are equally far, and the challenger has to turn the object the whole way across.
-- **Distant axes working together** partly waste each other's effort when they cast at the same target: the object points between them, and neither gets its full strength.
+- **Close tones** — taking an object is a small turn, so it's easy to steal. Close-signature mages also combine their power well when they work together, since their motes point nearly the same way. Matched casting teams are often family.
+- **Distant tones** — the further around the wheel an object has to be turned, the harder it is to take.
+- **Distant tones working together** partly waste each other's effort when they cast at the same target: the object's tone lands between them, and neither gets its full strength.
 
 #### Keyed items
 
@@ -278,7 +296,7 @@ Objects can't do anything about being charged. Living creatures can. Every creat
 
 #### Sensing
 
-A creature feels magic being worked on it. Motes on another axis pushing into its body shove against the charge already in its blood, the same faint push that makes an [aura](#aura-reading) readable, but aimed and much stronger. Charge being drawn out feels like the reverse: a cold, sinking pull at the skin.
+A creature feels magic being worked on it. Motes in another tone pushing into its body shove against the charge already in its blood, the same faint push that makes an [aura](#aura-reading) readable, but aimed and much stronger. Charge being drawn out feels like the reverse: a cold, sinking pull at the skin.
 
 - **Untrained people** feel it as a prickle on the skin, the hair standing up, a sudden sense of being watched or leaned on. They may not know what it is, but they know something is happening.
 - **Trained casters** feel where it's coming from and how hard, and usually whose signature it is.
@@ -316,10 +334,11 @@ That shapes how magical fights go:
 
 ## 5. Physical Limits and Risks
 
-- **Recoil** — pushing an object pushes back on the mage's own charged bone, with equal force, and pulling one draws the mage toward it. Heavy casting takes a braced stance, and a mage who throws a boulder without bracing goes flying the other way. It's the same reason the Founders' rail had to be [buried in solid rock](Magic%20Metal.md#canyons).
+- **Recoil** — pushing an object pushes back on the mage's own charged bone, with equal force, and pulling one draws the mage toward it. Heavy casting takes a braced stance, and a mage who throws a boulder without bracing goes flying the other way. It's the same reason the Founders' rails had to be [set into solid rock](Magic%20Metal.md#canyons).
 - **Overheating** — even blood and tissue have some resistance. Over-channeling heats the mage from the inside: nosebleeds, internal burns, heatstroke.
 - **Spasms** — nerves run on tiny electrical signals, and heavy channeling drags a little current into them (see [Magic — Magic and Electricity](Magic.md#magic-and-electricity)). Push too hard and the mage's muscles twitch, cramp, or seize — dangerous in the middle of a fight or a jump. Twitching nerves also can't hold an alignment, so the spell falls apart at the same moment.
 - **Lost focus** — pain, fear, and exhaustion shake the nerves that hold alignment (see [Holding the alignment](#holding-the-alignment)). An injured or panicking caster loses precision and range before they lose raw power.
+- **Running out of breath** — casting uses up oxygen, so a caster who outpaces their lungs gets dizzy, loses power, and finally can't cast at all (see [Breath](#breath)).
 - **Blood starvation** — shunting too much blood into the limbs for heavy casting drains it from the brain. Tunnel vision first, then blackout.
 - **Microfractures** — overcasting cracks bone from within (see [Bone wear](#bone-wear)).
 - **Broken bones** — a fracture ruins the bone's crystal lanes. Beams scatter, and the charge discharges painfully into the surrounding muscle. A broken arm takes a mage's best focus out of action until it heals, and a bad break can shift their [signature](#signatures) when it does.
@@ -357,7 +376,7 @@ Every kind of magic can be learned by anyone. There's no inborn gift that opens 
 | Kind | Difficulty | Why |
 |---|---|---|
 | Pulling solids | Easiest | Load by touch, line up, attract. A solid keeps its shape, can be charged by touch, and holds its charge once airborne. This is where everyone starts: a child's first magic is drawing a pebble to their hand. |
-| Pushing | Easy–moderate | The same as pulling, from the other end of the axis. Sending motes against the ones in your own bone takes finer control (see [Push, pull, and hold](#push-pull-and-hold)). |
+| Pushing | Easy–moderate | The same as pulling, with the opposite tone. Sending motes against the ones in your own bone takes finer control (see [Push, pull, and hold](#push-pull-and-hold)). |
 | Range | Grows with training | Every caster starts at a few feet. Reach stretches as the mind holds alignment more steadily and the bones grow denser (see [Range](#range)). |
 | Strengthening the body | Easy–moderate | The crude version happens by reflex. Timing the pull to each muscle, joint by joint, is what takes training (see [Strengthening the body](#strengthening-the-body)). |
 | Liquids | Moderate | Water charges easily but has no shape of its own, and its motes mix and scramble as it flows. Charge spreads through the whole connected body of liquid and drains into anything wet, so the mage has to split off a parcel and keep it together. |
@@ -367,7 +386,7 @@ Every kind of magic can be learned by anyone. There's no inborn gift that opens 
 | Gas | Hard | Air has very high resistance and almost no capacity. It scrambles alignment constantly and barely moves when pushed, so a useful gust means lining up a huge volume at once. |
 | Hold | Hard | A push or pull balanced against another force and corrected constantly, because it never balances by itself (see [Push, pull, and hold](#push-pull-and-hold)). |
 | Magical plasma | Extremely rare | Motes stripped loose from their traps and held together as a dense mass, like a concentrated version of magic dust. The motes are lined up, so they all attract each other: the mass keeps collapsing until its motes are packed too tight to crowd any closer (the same thing that holds up a white dwarf star), and it drags nearby matter into line with it. Shaping it and keeping it from pulling in everything around it takes a [hold](#push-pull-and-hold) around something that's fighting back. Any mage could learn it, but few do: the technique is hard to work out alone, and the people who know it rarely teach it. |
-| Signature forgery | Extremely rare | Turning your own motes to match someone else's axis. Forbidden nearly everywhere (see [Signatures](#signatures)). |
+| Signature forgery | Extremely rare | Turning your own motes to match someone else's tone. Forbidden nearly everywhere (see [Signatures](#signatures)). |
 
 The difficulty follows from the physics, not from who the mage is. Solids are easy because they hold still and hold alignment. Every step down the list adds something the mage has to manage at the same time: a shape that won't stay put, a rival's signature, a living process that can't be rushed, a medium that barely takes a charge, or a balance that has to be held from every side.
 
@@ -395,9 +414,18 @@ Plant growth works the same way. The grower has to know which reactions to push 
 
 **Everyone has an aura because everyone leaks.** The blood holds trapped motes, and trapped motes always seep out a little (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). Every day, a living body gives off a small, steady stream of magical energy through its skin. That constant output is the aura. It isn't a separate power; it's the side effect of carrying charge at all.
 
-Those leaking motes are lined up with their owner's signature, so someone else's aura pushes or pulls faintly against your own charge, depending on how your two axes sit. Aura reading is learning to feel that push.
+Those leaking motes are lined up with their owner's signature, so someone else's aura pushes or pulls faintly against your own charge, depending on how close your two tones are. Aura reading is learning to feel that push.
 
 What a reader feels is those leaked motes arriving in their own skin. The pull of someone's stored charge reaches further, but it acts on the reader's whole body at once and is far too faint to notice, like the gravity of a person standing beside you. Motes landing in the nerve-rich skin and shoving against its charge are what the nerves pick up. That's why [Null Metal](Null%20Metal.md#superinsulator), which stops motes but not the pull, can hide an aura.
+
+#### Presence and identity
+
+An aura gives away two different things, and they reach different distances. Leaked motes aren't aimed, so air scrambles their tones even faster than it scrambles a [beam](#range).
+
+- **Presence carries.** Scrambled motes still land on the skin, so a reader can feel *that* someone strong is there from across a room, and roughly how strong. They can't tell who.
+- **Identity is close-up.** Reading a signature, or anything finer than strength, needs motes that are still lined up. That means arm's reach, and touch is best.
+
+A mage in disguise can cross a crowded room and be noticed but not recognized. Shaking hands with someone who knows them is another matter.
 
 #### Strength
 
@@ -410,22 +438,34 @@ Every stored mote has the same small chance of leaking (see [Magic — Free and 
 
 #### What it tells you
 
-A skilled reader gets more than size. An aura carries traces of who a person is and how they use magic:
+Within arm's reach, a skilled reader gets more than size. An aura carries traces of who a person is and how they use magic:
 
-- **Who they are.** The aura carries its owner's signature. A reader who has felt someone before can recognize them again, even in a crowd, and can tell whether a charged object belongs to them (see [Signatures](#signatures)).
+- **Who they are.** The aura carries its owner's signature. A reader who has felt someone before can recognize them again by standing close or brushing past them, and can tell whether a charged object belongs to them (see [Signatures](#signatures)).
 - **Where they cast from.** Charge pools in the bones a mage favors, so those parts of the aura run denser. A beam caster's forearms stand out, while someone who fights with wide fields carries it in the ribs and shoulders.
 - **How much they've spent.** A drained mage radiates weakly, and one who has just cast has flat spots where they pulled charge out. A reader can tell a powerful mage who is tired from a weak one who is rested.
-- **What they're doing right now.** Casting raises the pulse and pushes charge toward the bones (see [Casting raises the pulse](#casting-raises-the-pulse)), so a mage gathering a spell shows it in their aura before they move.
+- **What they're doing right now.** Casting raises the pulse and pushes charge toward the bones (see [Casting raises the pulse](#casting-raises-the-pulse)), so a mage gathering a spell shows it in their aura before they move. This one carries further than the rest: from across a room it feels like their presence swelling.
 - **Their control.** A calm, disciplined caster has a smooth, tightly aligned aura. A reflexive warrior or an untrained person under stress has one that surges and flickers with their heartbeat.
 - **Where they're from.** People raised in dense regions carry bigger reserves and refill faster, and over time a reader learns to recognize that (see [Environment](#environment)).
 
-Objects have auras too. Enchanted items and potions radiate their trapped charge, and a reader can tell a fresh enchantment from one that's nearly spent, or a keyed item from an unclaimed one.
+Objects have auras too. Potions and charged crystals radiate their trapped charge, and a reader can tell a fresh one from one that's nearly spent, or a keyed item from an unclaimed one. [Magic Metal](Magic%20Metal.md#how-much-it-can-supply) at rest is the exception: it leaks nothing, so a coin or a blade made of it has no aura.
 
 #### Reading and hiding
 
 Reading means quieting your own flow: a slow heart and steady breathing, so your own aura doesn't drown out what you're trying to feel. That's why it's harder than pushing. A reader who is panicking feels nothing but themselves.
 
-Hiding works through the same gates casters use to aim (see [Choosing the bone](#choosing-the-bone-vascular-switching)). The aura leaves through the skin, so a mage who pulls blood away from the skin and holds it deep in the body cuts their aura down. Holding those gates is constant effort, like holding a muscle tense, and a hidden mage gives themselves away the moment they relax or cast.
+**Anyone can learn to suppress their aura.** It takes two things at once:
+
+- **Closing the gates.** The aura leaves through the skin, so the mage pulls blood away from the skin and holds it deep in the body, using the same gates casters use to aim (see [Choosing the bone](#choosing-the-bone-vascular-switching)).
+- **Staying still and calm.** Working muscles pull oxygen from the blood, and every cage that opens is a chance for a mote to slip out (see [Breath](#breath)). A resting body with a slow heart keeps its lids closed.
+
+How well it works depends on training and on how much there is to hide:
+
+- **A beginner** can dim their aura for a few minutes while sitting quietly.
+- **A trained mage** can pass for an ordinary person for hours, walking and talking.
+- **A master** can seem to have no aura at all. That's its own giveaway, because everyone alive has one. The best of them leave a little showing.
+- **Bigger reserves are harder to hide.** The more charge someone holds, the more there is to keep in.
+
+**It breaks when they act.** Casting, running, fighting, fear, or pain opens the gates and the aura comes back all at once. Suppressing also costs a moment: the blood has to return to the bones before the mage can cast, so a hidden mage is slower on the first strike. Someone who has held it too long goes pale and cold in the hands, which a sharp eye can catch when a reader can't.
 
 A body wrapped in [Null Metal](Null%20Metal.md#superinsulator) reads as a blank. Because the metal stops every leaking mote, that blank is suspicious in its own right.
 
@@ -447,14 +487,14 @@ Rough values for everyday materials. Every object varies — purity, grain, mois
 
 ### Throwing a sword
 
-1. **Charge by touch.** The mage grips the sword and drives motes in through the palm from the push end of their axis. No air in the way, and iron has low resistance, so this is fast and barely warms the blade. Holding it doesn't drain it — the mage's own hand is charged at the same level, so the motes have nowhere lower to go. A blade charged this way strains away from the palm, and the mage holds it like a drawn bowstring.
-2. **Throw and push together.** The mage throws normally, and at release flares along the forearm from the same push end, behind the blade. Magic amplifies motion that's already happening (see [Magic — Coupling](Magic.md#coupling)), so a real throw plus a push beats a push alone.
+1. **Charge by touch.** The mage grips the sword and drives motes in through the palm in their push tone. No air in the way, and iron has low resistance, so this is fast and barely warms the blade. Holding it doesn't drain it — the mage's own hand is charged at the same level, so the motes have nowhere lower to go. A blade charged this way strains away from the palm, and the mage holds it like a drawn bowstring.
+2. **Throw and push together.** The mage throws normally, and at release flares along the forearm in the same push tone, behind the blade. Magic amplifies motion that's already happening (see [Magic — Coupling](Magic.md#coupling)), so a real throw plus a push beats a push alone.
 3. **Flight.** The push falls off fast with distance, so almost all of it happens in the first arm's length — the forearm works like a short gun barrel. Once airborne, the sword holds its charge because air resists so strongly.
 4. **Impact.** The sword's charge dumps into whatever it hits, as a faint sting on top of the blade.
 
 **Recoil** is the same as throwing a sword by hand, plus the push — a braced stance is enough.
 
-**Why defenders can parry it:** once the sword leaves the thrower's hand, nobody is holding it. It arrives still lined up with the thrower's signature, but with no one touching it to defend that alignment. A defender's flare floods it with their own motes at zero distance, far outweighing the charge it was thrown with, so the blend swings almost entirely to the push end of the defender's axis (see [Contests](#contests)), and the blade is shoved aside. Flaring from the wrong end is the classic beginner's mistake: the blade lines up with the defender's own bones and is pulled straight in. That's why parrying is trained, not instinctive. A blade still in an enemy's hand is much harder to turn, because the enemy is holding it.
+**Why defenders can parry it:** once the sword leaves the thrower's hand, nobody is holding it. It arrives still lined up with the thrower's signature, but with no one touching it to defend that alignment. A defender's flare floods it with their own motes at zero distance, far outweighing the charge it was thrown with, so the blend swings almost entirely to the defender's push tone (see [Contests](#contests)), and the blade is shoved aside. Flaring in the wrong tone is the classic beginner's mistake: the blade lines up with the defender's own bones and is pulled straight in. That's why parrying is trained, not instinctive. A blade still in an enemy's hand is much harder to turn, because the enemy is holding it.
 
 A [Null Metal](Null%20Metal.md#unblockable) blade can't be thrown this way at all — it can't take a charge — but for the same reason it can't be parried with magic either.
 
@@ -464,14 +504,14 @@ A [Null Metal](Null%20Metal.md#unblockable) blade can't be thrown this way at al
 
 The boulder is heavy, sitting on the ground, and made of stone.
 
-1. **Charge by touch.** Palms flat on the rock, charging from the push end of the axis. Stone resists, so charging is slow and warms the surface under the mage's hands.
+1. **Charge by touch.** Palms flat on the rock, charging in the push tone. Stone resists, so charging is slow and warms the surface under the mage's hands.
 2. **Fight the drain.** The whole time, charge bleeds from the boulder into the ground, and the contact scrambles its alignment. Stone's high resistance slows that drain — the same property that makes it slow to charge. On dry ground the mage can build a charge faster than it leaks; on wet ground the boulder bleeds almost as fast as it fills.
 3. **Push.** A short flare through the forearms or a shoulder blade into the rock. Friction with the ground still has to be beaten, so the push has to be strong enough to break it loose, not just nudge it.
 4. **Rock it.** The trick experienced mages use: tip the boulder up onto an edge first, physically or with a small push. Less of it touches the ground, so it drains slower, and the next push lands on a half-charged rock that's already moving.
 
 **Recoil** is the real limit here. Pushing a boulder pushes the mage back just as hard, so they brace a leg behind them like someone shoving a cart. On loose gravel or ice, the mage slides backward instead of the boulder sliding forward.
 
-**Pulling it instead** works the same way from the other end of the axis, and the recoil drags the mage toward the boulder, so they brace the other way.
+**Pulling it instead** works the same way with the pull tone, and the recoil drags the mage toward the boulder, so they brace the other way.
 
 **Pushing a person instead:** living flesh charges easily but has low capacity, so a bare person barely moves — and a barefoot person on a wet deck drains the charge almost instantly. A person's blood is also already lined up with their own signature, and they [feel it coming and fight back](#living-targets), which a boulder doesn't. An armored knight is the easier target: the steel takes the charge, and the knight goes with it.
 
@@ -493,7 +533,7 @@ The woodcutter isn't moving the axe with magic at all. They're making their own 
 
 A magical jump is a push against the ground, and the mage is the thing that moves.
 
-1. **Charge the ground.** The mage drives motes from the push end of their axis down through their leg bones into the patch of ground under their feet.
+1. **Charge the ground.** The mage drives motes in their push tone down through their leg bones into the patch of ground under their feet.
 2. **Push off it.** A flare down the shins and thighs repels the mage from that charged patch. The planet can't move, so all of the force goes into the mage, straight up.
 3. **Land.** The same trick in reverse cushions a fall: charge the ground below and push against it on the way down, bleeding off speed over the last few feet.
 

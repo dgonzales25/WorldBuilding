@@ -46,7 +46,11 @@ Motes sit in **slots**: gaps in an atom's outer electrons where a mote can settl
 
 How many slots an object has for its weight is its **capacity**: how many of its motes can be lined up, and so how strongly magic can move it for how heavy it is.
 
-[Null Metal](Null%20Metal.md) has no slots at all. It can't hold a mote, can't be lined up, and can't pass magic along.
+**Packed electrons push motes out, and slots are the only gaps where one fits.** That one rule covers every case:
+
+- **Ordinary matter** has slots, so motes hop through it from one to the next.
+- **Empty space** has no electrons to push, so nothing stops a mote there. It drifts freely.
+- **[Null Metal](Null%20Metal.md)** is packed solid with electrons and has no gaps, so a mote can't get in at all. It can't hold a mote, can't be lined up, and can't pass magic along.
 
 ### Antimotes
 
@@ -60,16 +64,22 @@ Every particle that carries a count has an antiparticle with the opposite count.
 
 ## Tone
 
-Every mote carries a **tone**: a direction, but not one in the room. It points in an internal space of its own, the way real protons and neutrons carry a direction physicists call isospin. A tone can point any way in that space, but turning the object a mote sits in doesn't turn its tone. A sword's motes keep the same tone however the sword tumbles. **The force between two motes depends on the angle between their tones:**
+Every mote carries a **tone**: a direction, but not one in the room. It points in an internal space of its own, the way real protons and neutrons carry a direction physicists call isospin. A tone can point any way in that space, but turning the object a mote sits in doesn't turn its tone. A sword's motes keep the same tone however the sword tumbles.
+
+**Picture tone as a color on a color wheel.** Every mote is some color. The same color pulls, the color straight across the wheel pushes, and the ones a quarter of the way around do neither. The colors only stand for the idea; nobody sees them. (Strictly, tones cover the surface of a globe rather than the rim of a wheel, but the wheel is enough for everything here.)
+
+**The force between two motes depends on how far apart their tones are:**
 
 - **The same tone:** they pull together, as hard as two motes can.
-- **Opposite tones:** they push apart, just as hard.
-- **Tones at right angles:** they don't push or pull each other at all. They do still turn each other toward their own tones, and that turning is strongest at right angles (see [Alignment](#alignment)).
-- **In between:** a partial push or pull, depending on the angle.
+- **Opposite tones,** straight across the wheel: they push apart, just as hard.
+- **Tones a quarter-wheel apart:** they don't push or pull each other at all. They do still turn each other toward their own tones, and that turning is strongest here (see [Alignment](#alignment)).
+- **In between:** a partial push or pull, depending on how far apart they are.
 
 The force always acts along the straight line between the two motes. It pulls or pushes, but it never twists. It's the one force behind every effect magic has on matter.
 
 **Between two motes it's almost nothing.** One mote pulling on another does far less than anyone could ever feel (see [Glints](#glints) for why). Magic is weak one mote at a time and strong only in bulk, the way gravity is: gravity is the weakest force there is between two particles, yet it holds planets together, because every bit of mass adds to it. Magic adds up the same way, with one difference: only motes with lined-up tones add up. Random tones cancel.
+
+**The whole object shares one tone.** A magnet has two poles, one at each end. A lined-up object has none: its tone runs all the way through it, so every part of a sword pulls or pushes the same way, whichever way it's turned.
 
 **Why tone isn't a direction in space.** If it were, a mote's direction would turn whenever the thing holding it turned. Tilting an arm would change a caster's signature, and a pushed object would twist around until it was being pulled, the way a real magnet flips over and snaps to another. Because tone doesn't turn, a push stays a push and a signature stays a person's own.
 
@@ -88,7 +98,7 @@ Because it only reaches neighbors, it only works where neighbors stay put in ord
 Casting lines the patches up, and once they're lined up they stay. To turn a patch back, heat has to turn every mote in it together and tear it loose from its snags. A small patch gets turned by ordinary jostling all the time; a large one almost never does. It's the same reason the specks on real magnetic tape hold a recording for years, while specks that are too small lose it almost at once. Three consequences follow:
 
 - **A little alignment spreads.** Motes loaded into an object pull the object's own patches into line with them, and the spare tone leaves with the glints they throw off. A caster doesn't have to fill an object, only line up what's already there.
-- **Competing alignments blend.** An object can't stay split for long: patches pull their neighbors into line across every boundary, so it settles on one direction. But that direction isn't either side's. It points between them, weighted toward whichever side loaded more. If one side keeps feeding in more, the object turns toward them gradually, patch by patch as each tears loose from its snags. Two equal loads on opposite ends of the same axis cancel, and the object is left pointing nowhere.
+- **Competing alignments blend.** An object can't stay split for long: patches pull their neighbors into line across every boundary, so it settles on one direction. But that direction isn't either side's. It points between them, weighted toward whichever side loaded more. If one side keeps feeding in more, the object turns toward them gradually, patch by patch as each tears loose from its snags. Two equal loads of exactly opposite tones cancel, and the object is left pointing nowhere.
 - **Holding is cheaper than taking.** Lined-up patches hold each other in line, and snags hold them where they are, so a lined-up object resists being turned, the way a real magnet resists being flipped back (physicists call this hysteresis). A challenger has to push past the snags before the object starts to turn at all.
 
 Alignment fades. Heat turns the smallest patches first and the larger ones more slowly, and contact with random matter feeds in motes of random tone, so a lined-up object drifts back to random unless something keeps it aligned. How fast depends on patch size, and patch size depends on how orderly the material is. Metal's long, neat rows grow large patches that hold for a long time. Stone's jumbled grains make small ones that let go quickly. Liquids and air can't keep patches at all, because their atoms never stay put (see [Conductors](#conductors)). [Magic Metal](Magic%20Metal.md) is the far end of the scale: its whole shared state is one patch, and it never lets go.
@@ -120,6 +130,7 @@ The source of magical energy is the core of a planet. Motes are made there at **
 
 - [Moko](../moko/Moko.md) — a large, hot, churning core. Strong, steady output.
 - [Null](../null/Null.md) — Moko's moon, with a core that has cooled. Small worlds cool first: a world keeps its heat in its bulk and loses it through its surface, and the smaller it is, the more surface it has for its bulk. Earth's Moon lost its magnetic field more than a billion years ago for this reason, while Earth kept its own. Null's seeds are still there, but nothing strikes them hard enough anymore. No output of its own; it lives on the trickle drifting over from Moko.
+- [Cinder](../cinder/Cinder.md) — a hot, churning core with steady output. Magic Metal works there as it does on Moko, and even its hot surface is far below the heat that would [kill it](Magic%20Metal.md#dying).
 - [Fae](../solar-system/Fae.md) — a chaotic core that churns in surges and eddies. Each surge carries hotter material into the deep zone where motes are made, and because output climbs so steeply with heat (see [Steep with heat](#steep-with-heat)), a small swing in temperature makes a large swing in magic. Its output gusts instead of flowing steadily. This is the physical root of Fae's wild magic.
 - **The Founders' homeworld** — no iron core. Its seeds sank to its middle like everyone else's, but they sit in a center far cooler than a world with a core. When a world's iron sinks to form a core, the fall releases enormous heat; forming Earth's core heated the whole planet by well over a thousand degrees. A world whose iron stayed locked in its rock never got that heat. It still has the heat it was built with and the heat of its own radioactive rock, but because output is so steep with heat, that's enough to make almost nothing.
 
@@ -127,11 +138,11 @@ The source of magical energy is the core of a planet. Motes are made there at **
 
 A seed is a speck of exotic matter, far heavier than any atom: a twist in the field glints belong to, tied so it can't come undone. Seeds were made in the heat just after the Big Bang, and they're the only thing that can break the mote count. When particles strike a seed hard enough, the energy of the collision can come out as a mote with no antimote to balance it, which nothing else allows. The heat pays for each new mote's mass, and nothing else is used up. That's why only heat makes motes.
 
-Real physics predicts something very like this. Theories that unite the forces predict **magnetic monopoles**: very heavy leftovers from the Big Bang, each a twist in a field that can't come undone. In 1981 and 1982 Valery Rubakov and Curtis Callan showed that a monopole would break a count that everything else keeps: protons passing close to one would decay. No one has ever found one. Searches running since the 1980s have recorded at most a single possible sighting, by Blas Cabrera in 1982, and it was never repeated.
+Real physics predicts something very like this. Theories that unite the forces predict **magnetic monopoles**: very heavy leftovers from the Big Bang, each a twist in a field that can't come undone. In 1981 and 1982 Valery Rubakov and Curtis Callan showed that a monopole would break a count that everything else keeps: protons passing close to one would decay. No one has ever found one. A few searches have recorded a possible sighting, the most famous by Blas Cabrera in 1982, but none was ever repeated.
 
-- **Every world here got a share.** This system formed from a cloud of gas that happened to hold seeds. A seed drags through rock and loses a little speed with every atom it passes, and it's far too heavy for anything to hold it up. So the seeds sank through the young worlds and settled at the middle of each one, the way iron sinks to form a core. Each world caught seeds in proportion to how much material it gathered as it formed, so a big world holds more than a small one. But heat matters far more than the count. Twice the seeds makes twice the motes, while a core only a little hotter makes many times more (see [Steep with heat](#steep-with-heat)). So a world's magic depends mostly on how hot its core is, and a small world like Null, whose core has cooled, makes none at all.
+- **Every world here got a share.** This system formed from a cloud of gas and dust, and the dust happened to hold seeds. A seed drags through rock and loses a little speed with every atom it passes, and it's far too heavy for anything to hold it up. So the seeds sank through the young worlds and settled at the middle of each one, the way iron sinks to form a core. Each world caught seeds in proportion to how much material it gathered as it formed, so a big world holds more than a small one. But heat matters far more than the count. Twice the seeds makes twice the motes, while a core only a little hotter makes many times more (see [Steep with heat](#steep-with-heat)). So a world's magic depends mostly on how hot its core is, and a small world like Null, whose core has cooled, makes none at all.
 - **Most star systems have none.** Seeds are so rare that most clouds of gas never held any, and the one Earth formed from didn't. Earth's core is hot, but there's nothing in it for the heat to work on. That's why the life the [Ark](The%20Ark.md) carried had no magic until it reached Moko.
-- **The sun makes none that get out.** It caught seeds from the same cloud, and its center is far hotter than any planet's. But that heat strips every atom bare, and a bare atom has no [slots](#slots). Motes move through matter only by hopping from slot to slot, the same rule that makes [Null Metal](Null%20Metal.md) an insulator (see [Conductors](#conductors)), so motes made at the sun's center have nowhere to go. They pile up around the seeds until that store is full, and then production stops (see [A store that keeps itself full](#a-store-that-keeps-itself-full)).
+- **The sun has none, so it makes no magic.** The seeds were caught in grains of rock and iron, and they arrived in dust that fell in late, after the sun had already formed. That dust built the planets, and the seeds went with it. The sun's center is far hotter than any planet's core, but like Earth's core, it has nothing in it for the heat to work on.
 - **Colliders can't make them.** A seed is far too heavy for any collider to make: a real monopole would weigh about as much as a cluster of bacteria, packed into a single particle. Without a seed, no collision can break the count. A collider could in principle make a mote and an antimote together, or a glint, since that leaves the count unchanged. But magic's family touches ordinary matter only through its weak link, so it would almost never happen, and anything made would fly out of the detector unseen, like a neutrino, showing up only as a sliver of missing energy. Real searches for hidden particles like these still leave plenty of room, so Earth's physicists never had reason to find them.
 
 ### Steep with heat
@@ -146,7 +157,7 @@ So the core doesn't push motes out. It's a store that keeps itself full, and eve
 
 The flow arrives with **random tones**. Raw magic points every which way and belongs to no one; it only does anything once something lines it up.
 
-Because rock conducts (see [Conductors](#conductors)), the crust doesn't hold back the core's output; what sets it is how full the core's heat keeps it. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
+**The core sets how hard the motes are driven, and the crust sets how many get through.** A hotter core keeps itself fuller, which drives more motes upward. On the way they have to cross the crust, and its cold, jumbled stone resists them more than anything else on the path (see [Conductors](#conductors)). Rock conducts, so it slows the flow without ever stopping it. The surface gets a fairly even background flow, stronger where the crust runs thin (the poles) or where fresh material has come up from deep down. Lava carries more motes because it rose from deeper in the planet recently; deep caves sit closer to the source than the open surface does.
 
 Motes that escape into space don't vanish. They drift outward as a thin wind between the worlds. That wind is what Null catches from Moko.
 
@@ -187,7 +198,7 @@ Because nothing in nature insulates, released magic floods into whatever it touc
 Conducting and storing are different things.
 
 - **Free motes** hop through conductors and spread themselves out quickly, the way current runs through a wire. A flare is free motes, and it drains into whatever it touches.
-- **Trapped motes** sit in protected slots: pockets where an atom is held apart from its neighbors, so the mote inside isn't knocked loose and its tone isn't scrambled. The iron in blood, caged in hemoglobin, is the most important trap there is (see [Processing](#processing)). Some crystals have them too. Trapped motes leak out at their own slow rate no matter what the object is touching, which is why an enchanted sword lying on the ground keeps its enchantment.
+- **Trapped motes** sit in protected slots: pockets where an atom is held apart from its neighbors, so the mote inside isn't knocked loose and its tone isn't scrambled. The iron in blood, caged in hemoglobin, is the most important trap there is (see [Processing](#processing)). Some crystals have them too. Trapped motes leak out at their own slow rate no matter what the object is touching, which is why a potion on a shelf or a crystal in a riverbed keeps its charge.
 
 Trapped motes leak one at a time. A mote in a trap can't climb over the trap's wall, but it can slip through it, the way real particles tunnel through barriers (see [Tunneling](#tunneling)). Every trapped mote has the same small chance of slipping out in any given moment. That chance doesn't depend on how full the store is or what it's touching, and nothing is pushing the motes out: lined-up motes attract each other, so if anything a full store holds itself together. Three things follow:
 
@@ -195,7 +206,7 @@ Trapped motes leak one at a time. A mote in a trap can't climb over the trap's w
 - **Tighter traps last far longer.** A slightly thicker wall makes slipping through it far less likely, so half-lives range from moments to ages. Crystal traps are among the tightest (see [Lineages — Crystal bones](Lineages.md#crystal-bones)); a potion fades much sooner. Real half-lives span the same kind of range, from a split second to billions of years.
 - **The more stored, the more radiates.** That radiation can be measured to gauge someone's magical reserves. In living creatures it's called an aura (see [Casting — Aura reading](Casting.md#aura-reading)).
 
-A mote that slips out of a trap comes out moving, and it slows down among the atoms around it, warming them (see [Glints](#glints)). That's why [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) stay warm.
+A mote that slips out of a trap comes out moving, and it slows down among the atoms around it, warming them (see [Glints](#glints)). That's why [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) stay warm for centuries.
 
 **Magic dust:** a flare pushes motes out without a focus. Those loose motes latch onto floating dust, and because they come from one creature's blood they share its tone, so the charged grains pull together into a drifting haze that clings to clothes and skin. The haze falls apart and settles as the motes leak back into the background.
 
@@ -212,10 +223,11 @@ In [Magic Metal](Magic%20Metal.md) it's different. The pairs sit in the iron's e
 - **Magic into electricity** — motes fed through Magic Metal drag electrons into a current. This is a Founder **reactor**.
 - **Electricity into magic** — current run through Magic Metal drags motes along. This is an electric **pump**. It can move and concentrate motes, but never make them; only a planet's core does that (see [Motes](#motes)). A current carries no tone, so a pump can't line motes up by itself. It can only copy a tone from a master piece of Magic Metal (see [Magic Metal — Pumps](Magic%20Metal.md#pumps--electricity-into-magic)).
 
-Outside Magic Metal, the drag only matters at enormous currents:
+Outside Magic Metal, the drag only matters in a few places:
 
 - **Lightning** carries enough current that its drag on motes is real. Ground a bolt has struck holds stray magical charge for a while, and the glass tubes lightning fuses in sand can keep a little.
 - **Nerves** run on tiny electrical signals. Casting depends on that: steady nerve signals are how a caster holds their alignment (see [Casting — Mind and Body](Casting.md#2-mind-and-body)). It also runs the other way: heavy channeling drags a little current into the nerves, which is why over-channeling brings twitching and muscle spasms (see [Casting — Physical Limits](Casting.md#5-physical-limits-and-risks)).
+- **[Sky Jellies](../biomes/eurytopic/fauna/Sky%20jellies.md)** get around the waste by stacking thousands of thin layers of flesh, each adding a tiny push, until the current is strong enough to split water. Nearly all the magic still goes to heat.
 
 What doesn't happen: the drag needs both flows in the same conductor. [Null Metal](Null%20Metal.md), which carries neither, can't host it at all.
 
@@ -241,10 +253,10 @@ Put together, the easiest draw there is is a drained caster with a piece of char
 
 Other limits:
 
-- **Only spare charge can be drawn.** Charge only runs from fuller to emptier. A rock, a table, or the ground underfoot sits at the background level, so it has nothing to give a caster who isn't drained, and even a drained one gets charge out of it no faster than ordinary [recovery](Casting.md#recovery). What's worth drawing from is anything filled above the background, like an enchanted item or a charged object; a living creature's blood; and Magic Metal, which sits at the background level but holds an enormous amount there (see [Magic Metal — How much it can supply](Magic%20Metal.md#how-much-it-can-supply)).
+- **Only spare charge can be drawn.** Charge only runs from fuller to emptier. A rock, a table, or the ground underfoot sits at the background level, so it has nothing to give a caster who isn't drained, and even a drained one gets charge out of it no faster than ordinary [recovery](Casting.md#recovery). What's worth drawing from is anything filled above the background, like a potion or a charged object; a living creature's blood; and Magic Metal, which sits at the background level but holds an enormous amount there (see [Magic Metal — How much it can supply](Magic%20Metal.md#how-much-it-can-supply)).
 - **Contact area matters.** More empty slots against the source means more charge crossing at once. A fingertip draws slowly; a closed fist or a palm flat on the source draws quickly.
 - **The caster can only take what they have room for.** Like [recovery](Casting.md#recovery), drawing slows as the caster fills, and stops when they're full.
-- **Trapped charge comes out slower than free charge.** A store of free motes empties into a drawing hand almost at once. Trapped motes have to leave their traps first, so enchantments and potions give up their charge gradually. Magic Metal is the exception: it [superconducts](Magic%20Metal.md#superconductivity), so a drawing hand takes charge out of it as easily as the planet puts charge in.
+- **Trapped charge comes out slower than free charge.** A store of free motes empties into a drawing hand almost at once. Trapped motes have to leave their traps first, so potions and crystals give up their charge gradually. Magic Metal is the exception: it [superconducts](Magic%20Metal.md#superconductivity), so a drawing hand takes charge out of it as easily as the planet puts charge in.
 - **Drawn charge points the wrong way.** Charge that comes in from outside isn't lined up with the caster's own [signature](Casting.md#signatures). The blood holds it as it arrives, and it's turned into line as the blood circulates through the caster's bones. Casting freshly drawn charge straight back out works, but the bone has to turn it on the way through, which wastes some as heat.
 - **Living things resist.** A creature's blood is a store like any other, and a caster touching skin can draw on it. But the source can close the gates to its own skin, the same way a mage [hides an aura](Casting.md#reading-and-hiding), and a conscious, unwilling target is hard to draw from (see [Casting — Living targets](Casting.md#living-targets)). Someone asleep or drained is not.
 
@@ -266,7 +278,7 @@ In the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) this is a working r
 
 ## Coupling
 
-Besides pushing and pulling, which works on anything with slots, still or moving (see [Casting — Moving Things](Casting.md#4-moving-things)), everything magic does to matter is feeding something already there: a reaction that can run, an object that's moving, a force already at work. Magic never creates matter, and it never makes a reaction go that couldn't go on its own.
+Besides pushing and pulling, which works on anything with slots, still or moving (see [Casting — Moving Things](Casting.md#4-moving-things)), everything magic does to matter is feeding something already there: a reaction that can run, an object that's moving, a force already at work. Magic never creates matter, and it never makes a reaction go that couldn't go on its own. (An electric current can, and magic can drive a current, but then the electricity does the work and the magic pays for all of it; see [Magic and Electricity](#magic-and-electricity).)
 
 Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air has nothing for the motes to couple to, so no fire appears. Heating kindling until it catches doesn't break the rule, because the kindling was always able to burn (see [Casting — Heating](Casting.md#heating)). A sword swing is already moving, so motes can make it hit harder. This is why every spell needs a source.
 
@@ -279,6 +291,7 @@ This is what healing and plant growth are:
 - **Healing** is speeding up the body's own repair reactions in the right order: clotting, then knitting tissue, then rebuilding.
 - **Plant growth** is speeding up photosynthesis and cell division.
 - **Getting it wrong is dangerous.** Speeding the wrong reaction burns, poisons, or causes tumors and wild overgrowth.
+- **It can't reshape a body.** Healing only hurries what a body already does, so nobody can turn into an animal or wear another person's face.
 - **Nothing comes from nothing.** Magic only speeds reactions that could already happen. Real catalysts work the same way: they change how fast a reaction goes, never whether it can. A healed patient's body pays the material cost, so patients wake starving and thin. A plant still needs water, soil, and light, and forced crops strip a field.
 
 This is why healing and growth are learned rather than instinctive: the power is easy, but knowing which reactions to push, and in what order, is not. See [Casting — Healing](Casting.md#healing).
@@ -291,7 +304,7 @@ See [Casting](Casting.md) for the full mechanics: how blood, marrow, bone, and a
 
 Because everything conducts and raw motes point every which way, the hard part of magic isn't putting energy out. It's **steering it and lining it up**. Released motes want to flood into everything nearby with scrambled tones; skill is forcing them down one path, all pointing the same way, to one target. That's what a **focus** does. A flare without a focus has no path, sprays in every direction, and ends up as magic dust.
 
-Every person's bones line motes up along an axis that belongs to them alone, their **signature** (see [Casting — Signatures](Casting.md#signatures)). Push and pull are the two ends of that axis. Because an object settles on one direction, two casters working on the same object pull its tone between their axes, and it turns toward whichever is feeding it more (see [Casting — Contests](Casting.md#contests)).
+Every person's bones line motes up on a tone that belongs to them alone, their **signature** (see [Casting — Signatures](Casting.md#signatures)). A caster can send only two tones: their own, which pulls, and the one straight across the [color wheel](#tone), which pushes. Because an object settles on one tone, two casters working on the same object drag it to somewhere between theirs, and it turns toward whichever is feeding it more (see [Casting — Contests](Casting.md#contests)).
 
 Living creatures make hard targets. A creature's blood is already lined up with its own signature, so a caster has to overpower all of it, and the creature feels it happening and can fight back. Defending close to the body is cheap and reaching across distance is expensive (see [Casting — Living targets](Casting.md#living-targets)).
 
@@ -301,7 +314,7 @@ Motes themselves drift slowly, but the push travels almost instantly, the same w
 
 Iron is the key to storing magic in a living body. It has more slots than almost any other atom, and in blood each iron atom is wrapped in a hemoglobin protein, a cage that holds it apart from everything else. **Blood is countless protected slots, each holding a mote steady**: one person's blood holds about 30,000 billion billion iron atoms. Nothing else in a living body comes close.
 
-Creatures soak up the ground's upward flow through their skin and feet. As the flow passes through, empty slots in the blood catch passing motes. When a creature uses magic, the charged blood is sent into a bone, where the motes are released, lined up, and sent out (see [Casting](Casting.md)). There is a limit to how much magical energy can be held in the blood, though it can be increased with training.
+Creatures soak up the ground's upward flow through their skin and feet. As the flow passes through, empty slots in the blood catch passing motes. When a creature uses magic, the charged blood is sent into a bone and gives up its oxygen there, which opens the cages and lets the motes out to be lined up and sent (see [Casting — Breath](Casting.md#breath)). There is a limit to how much magical energy can be held in the blood, though it can be increased with training.
 
 Blood is how the life that came from Earth on [the Ark](The%20Ark.md) holds magic. Plants and Moko's native life hold it differently; see [Lineages](Lineages.md).
 
@@ -315,17 +328,19 @@ Casting through skin is blocked by [Null Metal](Null%20Metal.md#superinsulator).
 
 **Lined-up matter faintly pulls on whatever is near it.** Its motes nudge the motes of nearby things to line up the same way, and motes pointing the same way attract. The far pull is too faint to turn single motes, but it doesn't have to: a whole [patch](#alignment) turns as one, so it feels the pull on every mote in it at once. Real magnets pick up paperclips the same way, by turning the paperclip's domains, not its atoms one by one. So any strongly aligned object — Magic Metal on a magic world, a keyed item, a living creature's charged blood — gives off a faint, constant pull, the way a real magnet grabs plain iron.
 
-On its own this force is faint, on the order of a pound. It's rarely strong enough to notice in the moment, but it never stops. Dust that lands on charged Magic Metal stays, clinging in a fine fur that won't brush off, and grit held pressed against it for centuries cements into a hard crust (see [Magic Metal — Canyons](Magic%20Metal.md#canyons)). Keyed belongings tug faintly toward their owners, and a mage's own tools sit a little more firmly in their hand.
+On its own this force is slight, and how slight depends on how much charge is lined up. Magic Metal is the strongest case: a person near a good-sized piece can feel a gentle tug, and small, light things nearby lean or slide toward it. A coin, a keyed item, or a living body pulls far less, usually too little to notice in the moment. Nothing heavy moves, but the pull never stops. Dust that lands on charged Magic Metal stays, clinging in a fine fur that won't brush off, and grit held pressed against it for centuries cements into a hard crust (see [Magic Metal — Canyons](Magic%20Metal.md#canyons)). Keyed belongings tug faintly toward their owners, and a mage's own tools sit a little more firmly in their hand.
 
 Random, unaligned matter doesn't do this, which is why ordinary rocks and tables sit together quietly. [Null Metal](Null%20Metal.md) can't be lined up at all, so this pull doesn't touch it.
 
-**Flaring** changes the scale entirely. A creature can push a flood of motes out through itself for a brief moment, spiking the force by orders of magnitude. From the same end of its axis as its own blood, a flare grabs: it pulls loose objects in. From the opposite end, it shoves, enough to physically deflect an incoming weapon. This takes skill and can't be sustained; it's a controlled overload of the everyday force, not a different one (see [Casting — Throwing a sword](Casting.md#throwing-a-sword)).
+**Flaring** changes the scale entirely. A creature can push a flood of motes out through itself for a brief moment, spiking the force by orders of magnitude. In the creature's own tone, a flare grabs: it pulls loose objects in. In the opposite tone, it shoves, enough to physically deflect an incoming weapon. This takes skill and can't be sustained; it's a controlled overload of the everyday force, not a different one (see [Casting — Throwing a sword](Casting.md#throwing-a-sword)).
 
 ## Magic items
 
-Enchanted magical items hold trapped motes, radiate them, and slowly lose their magic properties unless recharged by something or someone.
+Magic can't be put on an object as a lasting spell. An item only holds charge, and what happens to that charge is up to whoever uses it. There are three kinds:
 
-Potions are also magical items that slowly lose their magic potency over time.
+- **Charged items,** like crystals, hold trapped motes. They slowly leak and run down unless something recharges them.
+- **[Keyed items](Casting.md#keyed-items)** are lined up with their owner's tone, and answer that person more easily until it fades.
+- **Potions** hold charge in a liquid, and lose their potency over time.
 
 Items made from [Magic Metal](Magic%20Metal.md) will not lose their magical ability on a world with a magical core, because the planet's flow keeps them topped up. Taken off such a world, they starve and drain like anything else.
 
@@ -344,7 +359,6 @@ Spent magic refills fastest when a creature is nearly empty and slows as it fill
 - **Magical plasma.** A dense, lined-up crowd of motes is exactly what pairs up into a shared state (see [Pairs](#pairs)). Does a [magical plasma](Casting.md#progression) turn into a free-floating version of Magic Metal's shared state, and is it far steadier, or far more dangerous, than the casters who make it think?
 - **Magic Metal signatures.** Whether Magic Metal carries the signature of the blood it was made from is not yet decided (see [Magic Metal — Signatures](Magic%20Metal.md#signatures-not-yet-decided)).
 - **Ancestries.** Do some peoples have bone that aligns better, iron-richer blood, or signatures that sit close together within the group?
-- **Breath.** Real hemoglobin iron changes its spin state when it picks up oxygen. If that change frees a mote, breathing becomes part of casting: fast breathing loosens motes and leads toward a flare, slow breathing gives control.
 - **Fae.** Does Fae's gusting core scramble alignment, so that casting there is unreliable even for masters?
 - **Heavier motes.** Real families repeat in heavier copies: the electron has the muon and the tau. A heavier, unstable mote could be made in a core and decay long before reaching the surface. Fae's surges or Founder experiments could be where one turns up.
 - **Cold.** Heat is what flips patches and keeps them small. Real magnets hold their alignment better when cooled, and their patches grow. Very cold objects might hold alignment far longer, or grow patches large enough to line themselves up. Does this happen on [Null](../null/Null.md)?

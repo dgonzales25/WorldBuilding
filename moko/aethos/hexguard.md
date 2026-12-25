@@ -10,7 +10,7 @@ Predominantly [Human](../../species/ancestries/Humans.md), and it shows: Hexguar
 A democracy but the wealthy class controls all the seats so the poor are unrepresented in the government. 
 
 ## Mage college
-Finest magical universities on Earth. 
+Finest magical universities on Moko. 
 Founded and Funded Lead by [Dranus Dovo](../../characters/dranus_dovo.md) 
 Has different magical schools for each type of magic and uses the school to funnel students into his company
 

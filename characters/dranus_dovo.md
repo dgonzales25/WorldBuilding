@@ -9,17 +9,19 @@ Dranus is obsessed with power. He can hide it relatively well but he will do any
 He is an eccentric billionaire who thinks he is always right.
 
 ## Buisness
-First major invention was a way to make customizable enchanted weapons. Can swap out enchantments packs to change the weapon to the users need. Gain a fortune from this idea and used it to build his company. To make one of these enchantment packs two things are needed, a small amount of magic metal to allow the weapon to conduct the magic and a source for the enchantment.
+His first major invention was the edged weapon: an ordinary steel blade with a thin strip of [Magic Metal](../misc/Magic%20Metal.md) pressed into its cutting edge. The strip is harder than any other metal, never dulls, and stays charged, so whoever holds it always has a reserve to [draw](../misc/Magic.md#drawing) on. A solid Magic Metal sword is out of almost anyone's reach, but an edge takes only a coin's worth. He made a fortune from the idea and used it to build his company.
 
-Another notable invention is the magical barrier. Dranus was able to figure out how a founder artifact worked and was able to produce the artifact from breaking down other artifacts. A magical barrier prevents magical energy from moving through.
+Another notable invention is the magical barrier. Dranus was able to figure out how a founder artifact worked and was able to produce the artifact from breaking down other artifacts. A magical barrier is a jammer: a thin curtain of scrambled motes that ruins any spell passing through it (see [Magic Metal — Jammers](../misc/Magic%20Metal.md#jammers--scrambling-an-area)).
 
-Null Field - Prevents all magical energy in a spherical zone
+Null Field - The same idea filling a whole sphere. Nothing cast through the air holds together inside it, though magic kept within the body still works.
 
 ## Actions
 
 One of very few who can de-cypher how founder tech works.
 
 After being kicked out of Umbro's crew, starts his company by buying stolen [Founder](../species/Founders.md) artifacts from [Raxmar's](../moko/aethos/raxmar.md) other factions
+
+Is trying to graft a Magic Metal skeleton into his own body to gain magical power, the way the [Founders](../species/Founders.md#bodies) built [Magic Metal bones](../misc/Magic%20Metal.md#magic-for-a-species-without-it) into theirs. It takes far more metal than coin could ever supply.
 
 Later uses the fangwurms to turn anyone against him in the university into magic metal.
 

@@ -27,7 +27,7 @@ Blood here means iron held one atom at a time in hemoglobin, the trap that makes
 
 **Not all Ark life has blood.** The Ark carried the small things a farm can't run without, and most of them never had hemoglobin:
 
-- **Insects** breathe through tubes and carry no oxygen in their blood at all. They hold only the background charge any material does, can't cast, and barely register to [aura](Casting.md#aura-reading) sense. This is why [Void's](../moko/void/void.md) insects survived when [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) stripped every magical creature off the continent, and why the faint pull of the canyon seam doesn't trouble them: there's almost nothing in them to line up.
+- **Insects** breathe through tubes and carry no oxygen in their blood at all. They hold only the background charge any material does, can't cast, and barely register to [aura](Casting.md#aura-reading) sense. This is why [Void's](../moko/void/void.md) insects survived when [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) stripped every magical creature off the continent, and why the faint pull of the stranded trains there doesn't trouble them: there's almost nothing in them to line up.
 - **Most shellfish and snails** carry copper in their blood instead of iron. Copper has far fewer slots, so they're nearly as blank as insects.
 - **Many worms, leeches among them,** carry hemoglobin loose in their blood rather than in cells. They hold a little charge and can do a little with it. [Splitters](../biomes/coast/fauna/Splitters.md) descend from this line.
 - **Bloodsuckers** like [Blood Wings](../biomes/swamp/fauna/Blood%20wings.md) have no hemoglobin of their own, but the blood they swallow keeps its charge in their gut, still caged. A fed mosquito is carrying someone else's battery.
@@ -139,7 +139,7 @@ A chain of crystal segments grown in line works like a single long channel, the 
 
 ### Signature — fixed for life
 
-Each new segment, and each new layer on an old one, grows seeded from the crystal next to it and locks in the tone of the charge that crystal holds. A young native's first crystal grows in its parent's charge, so it starts near its parent's tone. So **the whole skeleton shares one signature, and it barely moves over a native's whole life.** A broken segment regrows seeded from its neighbors and comes back on the same axis, so a native's signature can't jump the way a badly broken bone shifts a person's. The break itself is still bad: a cracked segment dumps its charge into the flesh around it in one painful burst.
+Each new segment, and each new layer on an old one, grows seeded from the crystal next to it and locks in the tone of the charge that crystal holds. A young native's first crystal grows in its parent's charge, so it starts near its parent's tone. So **the whole skeleton shares one signature, and it barely moves over a native's whole life.** A broken segment regrows seeded from its neighbors and comes back on the same tone, so a native's signature can't jump the way a badly broken bone shifts a person's. The break itself is still bad: a cracked segment dumps its charge into the flesh around it in one painful burst.
 
 The layers can be read. A cut segment shows its growth rings, and someone who knows natives can tell an animal's age from them.
 
@@ -156,9 +156,10 @@ Crystal bones outlast the bodies around them. They sit in the ground for years, 
 Buried deep enough for long enough, a native skeleton can make [Magic Metal](Magic%20Metal.md#natural-magic-metal) without any blood at all, if it comes to rest against a **vein of iron**.
 
 1. **The crystals keep catching the flow.** Deep underground the planet's flow runs denser than at the surface (see [Magic — Source](Magic.md#source)), and a buried skeleton's crystals keep trapping it, as they did in life.
-2. **The crystals line it up.** Motes that pass through crystal come out pointing along its axis, the same way bone [filters tone](Casting.md#bone-as-a-tone-filter).
+2. **The crystals line it up.** Motes that pass through crystal come out in its tone, the same way bone [filters tone](Casting.md#bone-as-a-tone-filter).
 3. **The iron catches what leaks.** Trapped motes always leak (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). In ordinary rock they scatter and are lost. Against iron, which has more slots than almost anything and conducts cleanly, they land in the iron still lined up.
-4. **The ground does the forging.** Burial heat and the weight of the rock above press the loaded iron together until its motes bind into pairs (see [Magic — Pairs](Magic.md#pairs)).
+4. **Hydrogen frees the iron.** Ore is iron bound up with oxygen, and pressure alone can't turn it into metal. Deep down, hot water reacting with certain rocks gives off hydrogen, which pulls the oxygen out. Real rocks do this, and natural iron-nickel metal is found where it happens. The crystals' lined-up charge [speeds the reaction up](Magic.md#tunneling) right where they touch the vein.
+5. **The ground does the forging.** Burial heat and the weight of the rock above press the loaded iron together until its motes bind into pairs (see [Magic — Pairs](Magic.md#pairs)).
 
 Over ages, the skeleton works like a funnel: it collects the planet's scrambled flow, lines it up, and pours it into the iron beside it. Plain iron in the same rock never gets there, because what it catches on its own points every which way. What's left is a seam of Magic Metal running alongside the fossil, thickest where the crystals touched the vein. This is what the Doctor finds in [Magic Metal Discovery](../plot/Magic%20Metal%20Discovery.md).
 
@@ -188,7 +189,7 @@ Farmers can tell them apart without knowing why:
 
 ### Fangwurms
 
-[Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) on [Null](../null/Null.md) hunted [Flergs](../biomes/eurytopic/fauna/Flergs.md), which have no blood, so whatever a wild Fangwurm made of its prey wasn't Magic Metal. The Founders' modifications aimed that process at blood iron. On [Void](../moko/void/void.md) they ate the native life too, which fed them but made no metal, and the insects, which barely fed them at all.
+[Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) on [Null](../null/Null.md) hunted [Flergs](../biomes/eurytopic/fauna/Flergs.md), which have no blood, so a wild Fangwurm's teeth held nothing that could become Magic Metal. The Founders' modifications aimed that process at blood iron. On [Void](../moko/void/void.md) they ate the native life too, which fed them but gave them no iron, and the insects, which barely fed them at all.
 
 ### Where each lineage holds ground
 
@@ -203,12 +204,12 @@ The Founders didn't only farm the Ark's descendants; they rebuilt them. Most of 
 - **Redsap.** Hemoglobin spread through a plant's sap. The base every other plant line was built on.
 - **Yield lines.** Redsap crops tuned so that their own charge speeds the slowest step of their photosynthesis. Fast-growing, high-yield, and hard on the soil. [Wood Elves](../species/ancestries/Wood%20Elves.md) tended them, along with the drug strains.
 - **Boundary planting.** Redsap lines bred to drink blood, set around pastures and pens so that nothing walked out of them. The Founders didn't post a guard where a hedge would do. In the polite register of [Founder Standard](Language.md), they were *boundary plantings*; the farmers who inherited the hedges named them for what they do. [Vampire Vine](../biomes/jungle/flora/Vampire%20Vine.md), [Barb Mines](../biomes/swamp/flora/Barb%20Mines.md), [Claw Flowers](../biomes/forest/flora/Claw%20Flowers.md), [Trop Weed](../biomes/desert/flora/Trop%20Weed.md), and the [Tombstone Flower](../biomes/forest/flora/Tombstone%20Flower.md) are all likely descendants.
-- **Fangwurms.** Taken from [Null](../null/Null.md) and modified to make Magic Metal from blood.
+- **Fangwurms.** Taken from [Null](../null/Null.md) and modified to pack the charged iron from blood into their teeth, ready to be pressed into Magic Metal.
 
 ## Other Worlds
 
 - **The Founders' homeworld** has no flow at all. It holds seeds like every world here, but it has no iron core, so its center never got hot enough to work them (see [Magic — Source](Magic.md#source)). Ark life there carries no magic, which is why the Humans only began to change once they reached Moko.
-- **[Null](../null/Null.md)** gets only a trickle from Moko, so its life doesn't keep a store of its own. It **borrows**: [Flergs](../biomes/eurytopic/fauna/Flergs.md) stick charged things to their bodies and absorb them by contact; wild [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) take charge by eating; and other creatures gave up storing magic altogether, which is what made them the raw material for [Null Metal](Null%20Metal.md).
+- **[Null](../null/Null.md)** gets only a trickle from Moko, so its life doesn't keep a store of its own. It **borrows**: [Flergs](../biomes/eurytopic/fauna/Flergs.md) stick charged things to their bodies and absorb them by contact; wild [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) take charge by eating; and other creatures gave up storing magic altogether.
 - **[Cinder](../cinder/Cinder.md)** has its own native line, of which only [Sky Jellies](../biomes/eurytopic/fauna/Sky%20jellies.md) are described so far.
 - **[Fae](../solar-system/Fae.md)** has a gusting core. Life there would need stores that fill fast during surges and hold through the lulls.
 
@@ -231,14 +232,14 @@ A proposed sorting of the species written so far.
 | [Trop Weed](../biomes/desert/flora/Trop%20Weed.md) | Sap (redsap) | Grows on blood. |
 | [Tombstone Flower](../biomes/forest/flora/Tombstone%20Flower.md) | Sap (redsap) | A scavenger on spilled blood. Its petals are the black of old, dried blood. |
 | [Flergs](../biomes/eurytopic/fauna/Flergs.md) | Borrowed (Null) | Absorbs magic only by contact. |
-| [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) | Borrowed (Null), engineered | Takes magic by eating; modified to make Magic Metal. |
+| [Fangwurms](../biomes/eurytopic/fauna/Fangwurms.md) | Borrowed (Null), engineered | Takes magic by eating; modified to gather blood iron for Magic Metal. |
 | [Sky Jellies](../biomes/eurytopic/fauna/Sky%20jellies.md) | Cinder native | Not yet worked out. |
 
 ## Open Questions
 
 - **What the crystal is made of.** Which mineral, and which metal sits in its pockets.
 - **Phoenix Eggs.** Are [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) fossil crystals from very large, very old natives that never touched iron, packed tighter by the ground over ages until they were unstable?
-- **Fossil signatures.** Natural Magic Metal was loaded by one skeleton along one axis. If Magic Metal [signatures](Magic%20Metal.md#signatures-not-yet-decided) are ever adopted, does a fossil seam answer a dead native's signature that no living thing shares?
+- **Fossil signatures.** Natural Magic Metal was loaded by one skeleton in one tone. If Magic Metal [signatures](Magic%20Metal.md#signatures-not-yet-decided) are ever adopted, does a fossil seam answer a dead native's signature that no living thing shares?
 - **Native minds.** Are any natives intelligent enough to cast on purpose rather than by instinct?
 - **Eating.** How much nourishment do Ancestors get from native food, and can natives digest Ark life?
 - **Native names.** Native species get plain vernacular names like everything else (see [Language — Vernacular Compounding](Language.md#vernacular-compounding)), but does anyone on Moko know which life is native and which came on the Ark?

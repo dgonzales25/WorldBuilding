@@ -24,7 +24,7 @@ A rope is also very thin and very dark. From the ground, it fades out of sight w
 
 The climbers and the stations both run on Magic Metal batteries. The climber's reactor draws off its batteries to drive it up the rope (see [Magic Metal — Reactors](Magic%20Metal.md#reactors--magic-into-electricity)), and it carries spare batteries up as freight to power the station at the top.
 
-That freight was the point. Magic Metal only recharges on a world with a magical core, and only while it sits in the core's upward flow (see [Magic Metal — A battery that refills itself](Magic%20Metal.md#a-battery-that-refills-itself)). A station that far up gets almost none of that flow, so its batteries only drain. The elevators ran a constant loop: charged batteries up, drained batteries down to refill at the anchor. That loop is also how Magic Metal left the magic worlds at all. Batteries rode the elevator up, then went out on ships from the station.
+That freight was the point. Magic Metal only recharges on a world with a magical core, and only while it sits in the core's upward flow (see [Magic Metal — A battery that refills itself](Magic%20Metal.md#a-battery-that-refills-itself)). A station that far up gets almost none of that flow, so the batteries it runs on only drain. The elevators ran a constant loop: charged batteries up, drained batteries down to refill at the anchor. That loop is also how Magic Metal left the magic worlds at all. Batteries rode the elevator up, then went out on ships from the station.
 
 Once nobody was running the loop, every station's batteries had a countdown.
 
@@ -32,7 +32,9 @@ Once nobody was running the loop, every station's batteries had a countdown.
 
 ### Moko
 
-All eight of [Moko's](../moko/Moko.md) elevators were built to the standard pattern. When the [EMP](../species/Founders.md#virus-war) killed every Founder on Moko, the loop stopped. Climbers were parked at the stations as standard procedure, and that's where they stayed. Their batteries have long since run down, so they can't come back. The anchors on the ground never lost power: they sit in Moko's flow like any other Magic Metal and are still fully charged. Bringing a climber down would mean getting charged batteries up to it first.
+All eight of [Moko's](../moko/Moko.md) elevators were built to the standard pattern. When the [last update](../species/Founders.md#the-last-update) wiped the Founders, the loop stopped. Climbers were parked at the stations as standard procedure, and that's where they stayed. Their batteries have long since run down, so they can't come back.
+
+The anchors on the ground are a mix. Some were fought over in the Virus War and hit by EMPs, which broke the Magic Metal in their machinery and left plain iron that Moko's flow can't refill (see [Magic Metal — Dying](Magic%20Metal.md#dying)). Others were never touched: still charged, and idle for want of anyone to run them. The ropes are only carbon and took no harm either way. Bringing a climber down would mean finding an idle anchor or repairing a dead one with live Magic Metal, then getting charged batteries up to the climber.
 
 | # | Hemisphere | Location | State |
 |---|---|---|---|
@@ -51,7 +53,7 @@ All eight of [Moko's](../moko/Moko.md) elevators were built to the standard patt
 In Aethos the elevators are a myth: **the Skyroot**, the place where the sky is tied down to the ground. Few people know it's real.
 
 - **The mountain anchor** sits on a peak in the ranges beyond Hexguard, above the tree line and above most people's reasons to climb. Its rope is still up. The handful who have reached it come back with a story about a dead Founder building and a black thread that goes up into the clouds and doesn't come back down. Hexguard is close enough that [Dranus Dovo](../characters/dranus_dovo.md) finding out what it is would be a matter of when.
-- **The jungle anchor** was destroyed. When an elevator's rope is cut, the part below the break falls and the part above it is flung outward. What came down here lies across the southern jungle as a long, nearly straight line of black rope, hundreds of miles of it, half-buried under the canopy and grown through with vines. It looks like a canyon seam laid on top of the ground instead of under it, and it never rots, because there's nothing in it to rot. The anchor itself is a wrecked, overgrown ruin at the head of the line. Locals follow the rope as a road through country with no other landmarks.
+- **The jungle anchor** was destroyed. When an elevator's rope is cut, the part below the break falls and the part above it is flung outward. What came down here lies across the southern jungle as a long, nearly straight line of black rope, hundreds of miles of it, half-buried under the canopy and grown through with vines. It looks a little like the rust line on a canyon floor, except that it never rots, because there's nothing in it to rot. The anchor itself is a wrecked, overgrown ruin at the head of the line. Locals follow the rope as a road through country with no other landmarks.
 
 #### Dorath: the Threadhouses
 
@@ -61,20 +63,20 @@ There's one on each side of the war. Vall's sits in the mountains and is treated
 
 #### Void
 
-The Void anchor was the reason the processing station was built where it was: refined Magic Metal went into the canyon conduits for the forges, or straight up the rope as batteries. Like everything else on Void, nobody who has gone looking for it has come back.
+The Void anchor was the reason the processing station was built where it was: finished Magic Metal went out by train to Dorath's forges, or straight up the rope as batteries. Like everything else on Void, nobody who has gone looking for it has come back.
 
 ### Null
 
 [Null's](../null/Null.md) eight elevators are where the ships are. Every interplanetary ship the Founders had on this side of the system docked at the stations above Null, and as far as anyone could know, they're still there.
 
-Null was the shipyard because of what it made. A ship carrying Magic Metal between worlds is a battery on a countdown the moment it leaves a magic world, and the only thing that slows that leak is a casing of [Null Metal](Null%20Metal.md#superinsulator). Hulls, battery holds and wiring were all fitted with Null Metal where Null Metal was forged, and the fleet came home to the same docks between runs. Moko was the battery and Null was the port.
+Null was the shipyard because of what it mined. Bare Magic Metal starts draining the moment it leaves a magic world, and the only thing that stops the leak is a casing of [Null Metal](Null%20Metal.md#superinsulator). A sealed battery arrives as full as it left, however long the trip. Hulls, battery holds and wiring were all fitted with Null Metal where Null Metal was mined and shaped, and the fleet came home to the same docks between runs. Moko was the battery and Null was the port.
 
-That's also why Null's elevators died. Null has no core output of its own, and the trickle it catches from Moko does nothing for a battery, so its elevators and stations ran entirely on charged batteries hauled over from Moko. When the [EMP](../species/Founders.md#virus-war) killed every Founder on Moko, those shipments stopped. Nothing on Null was fried: the stations, climbers and ships just ran down, one by one, with nobody coming to refill them. The ships are intact, dark, and sealed in their Null Metal hulls.
+That's also why Null's elevators died. Null has no core output of its own, and the trickle it catches from Moko does nothing for a battery, so its elevators and stations ran entirely on charged batteries hauled over from Moko. When the [last update](../species/Founders.md#the-last-update) wiped the Founders, those shipments stopped. Nothing on Null was damaged: the stations, climbers and ships just used up the batteries they were wired to, one by one, with nobody coming to replace them. The ships are intact and dark in their Null Metal hulls. A sealed battery nobody ever connected would still be as full as the day it was cased, so any spares left in their holds are waiting there at full charge.
 
 That makes them the biggest prize in the system for anyone who works it out. Getting off Moko would take:
 
 1. Charged Magic Metal, which Moko is full of.
-2. A way to Null. Moko's own climbers are stranded at the top of their ropes, so this means bringing one down first.
+2. A way to Null. Moko's own climbers are stranded at the top of their ropes, so this means finding or repairing a working anchor and bringing a climber down first.
 3. A way up one of Null's elevators, and enough batteries for the climb and to wake a ship.
 
 Whoever pulls that off has the only interplanetary travel in the system, and a ride to Cinder, Fae, or the Founders' homeworld.
@@ -91,11 +93,10 @@ All of [Fae's](../solar-system/Fae.md) elevators are destroyed. Fae's chaotic co
 
 ## Open Threads
 
+- Which of Moko's anchors are dead and which are only idle.
 - Where Moko's other elevators stand. The table above assumes two in Dorath, one on Void, and three at sea on the ocean-heavy hemisphere facing [Null](../null/Null.md). Neighboring anchors are about 70° of arc apart, so any continent holding two of them, Aethos included, spans both hemispheres or a quarter of the globe.
 - What destroyed the jungle elevator on Aethos, and when.
-- Whether the "satellites" in the [Plot](../plot/Plot.md) are Moko's stations. A station at the top of an elevator never moves in the sky: it hangs over its anchor while the stars turn around it.
-- How Heaven keeps Cinder's batteries charged, and whether its angels know the ropes were Founder work.
+- How Heaven keeps its batteries charged when they refill best at the anchors, down in Hell, and whether its angels know the ropes were Founder work.
 - What Hell's attack from below was, and what happened to the city built on that rope.
-- Who lives near Null's anchors, how many ships are docked above Null, and whether any still hold a charge.
-- Whether the station at Null-Moko L1 in the [Plot](../plot/Plot.md) was the ships' waypoint between the two worlds.
+- Who lives near Null's anchors, how many ships are docked above Null, and whether any sealed, full batteries were left in their holds.
 - Whether a climber could be brought down, and who would try first: Dranus, the [Chosen of Aethos](../moko/aethos/vael.md#chosen-of-aethos), or the [Church of the Missing](../moko/Moko.md#church-of-the-missing).

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Hell is the scorched surface of [Cinder](../Cinder.md), a world it shares uneasily with [Heaven](../heaven/heaven.md) high in the clouds above. Down here, power and cunning are the only currency that matters. Hell is ruled primarily by devils and demons, though other creatures scrape out a place in its hierarchy too — and the only way to rise is to be stronger or smarter than whoever's currently above you.
+Hell is the scorched surface of [Cinder](../Cinder.md), about 50 °C and never cooler, a world it shares uneasily with [Heaven](../heaven/heaven.md) high in the clouds above. Down here, power and cunning are the only currency that matters. Hell is ruled primarily by devils and demons, though other creatures scrape out a place in its hierarchy too — and the only way to rise is to be stronger or smarter than whoever's currently above you.
 
 ## Society
 
