@@ -216,7 +216,7 @@ The charge used to move things is free motes, so it drains into whatever the obj
 
 Resistance cuts both ways. The same resistance that makes an object hard to charge also slows its charge from draining away. A stone on dry ground holds a charge for a moment; an iron plate on wet mud loses it almost instantly. What the object is touching matters as much as what it's made of — a cart on dry wooden wheels drains slowly, a barefoot person on a wet deck drains fast.
 
-Enchantments don't drain this way, because they're trapped motes rather than free ones (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)).
+Potions and charged crystals don't drain this way, because they hold trapped motes rather than free ones (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)).
 
 ### Range
 
@@ -447,7 +447,7 @@ Within arm's reach, a skilled reader gets more than size. An aura carries traces
 - **Their control.** A calm, disciplined caster has a smooth, tightly aligned aura. A reflexive warrior or an untrained person under stress has one that surges and flickers with their heartbeat.
 - **Where they're from.** People raised in dense regions carry bigger reserves and refill faster, and over time a reader learns to recognize that (see [Environment](#environment)).
 
-Objects have auras too. Enchanted items and potions radiate their trapped charge, and a reader can tell a fresh enchantment from one that's nearly spent, or a keyed item from an unclaimed one. [Magic Metal](Magic%20Metal.md#how-much-it-can-supply) at rest is the exception: it leaks nothing, so a coin or a blade made of it has no aura.
+Objects have auras too. Potions and charged crystals radiate their trapped charge, and a reader can tell a fresh one from one that's nearly spent, or a keyed item from an unclaimed one. [Magic Metal](Magic%20Metal.md#how-much-it-can-supply) at rest is the exception: it leaks nothing, so a coin or a blade made of it has no aura.
 
 #### Reading and hiding
 

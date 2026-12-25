@@ -9,7 +9,7 @@ Dranus is obsessed with power. He can hide it relatively well but he will do any
 He is an eccentric billionaire who thinks he is always right.
 
 ## Buisness
-First major invention was a way to make customizable enchanted weapons. Can swap out enchantments packs to change the weapon to the users need. Gain a fortune from this idea and used it to build his company. To make one of these enchantment packs two things are needed, a small amount of magic metal to allow the weapon to conduct the magic and a source for the enchantment.
+His first major invention was the edged weapon: an ordinary steel blade with a thin strip of [Magic Metal](../misc/Magic%20Metal.md) pressed into its cutting edge. The strip is harder than any other metal, never dulls, and stays charged, so whoever holds it always has a reserve to [draw](../misc/Magic.md#drawing) on. A solid Magic Metal sword is out of almost anyone's reach, but an edge takes only a coin's worth. He made a fortune from the idea and used it to build his company.
 
 Another notable invention is the magical barrier. Dranus was able to figure out how a founder artifact worked and was able to produce the artifact from breaking down other artifacts. A magical barrier is a jammer: a thin curtain of scrambled motes that ruins any spell passing through it (see [Magic Metal — Jammers](../misc/Magic%20Metal.md#jammers--scrambling-an-area)).
 

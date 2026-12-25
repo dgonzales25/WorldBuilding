@@ -138,7 +138,7 @@ The source of magical energy is the core of a planet. Motes are made there at **
 
 A seed is a speck of exotic matter, far heavier than any atom: a twist in the field glints belong to, tied so it can't come undone. Seeds were made in the heat just after the Big Bang, and they're the only thing that can break the mote count. When particles strike a seed hard enough, the energy of the collision can come out as a mote with no antimote to balance it, which nothing else allows. The heat pays for each new mote's mass, and nothing else is used up. That's why only heat makes motes.
 
-Real physics predicts something very like this. Theories that unite the forces predict **magnetic monopoles**: very heavy leftovers from the Big Bang, each a twist in a field that can't come undone. In 1981 and 1982 Valery Rubakov and Curtis Callan showed that a monopole would break a count that everything else keeps: protons passing close to one would decay. No one has ever found one. Searches running since the 1980s have recorded at most a single possible sighting, by Blas Cabrera in 1982, and it was never repeated.
+Real physics predicts something very like this. Theories that unite the forces predict **magnetic monopoles**: very heavy leftovers from the Big Bang, each a twist in a field that can't come undone. In 1981 and 1982 Valery Rubakov and Curtis Callan showed that a monopole would break a count that everything else keeps: protons passing close to one would decay. No one has ever found one. A few searches have recorded a possible sighting, the most famous by Blas Cabrera in 1982, but none was ever repeated.
 
 - **Every world here got a share.** This system formed from a cloud of gas and dust, and the dust happened to hold seeds. A seed drags through rock and loses a little speed with every atom it passes, and it's far too heavy for anything to hold it up. So the seeds sank through the young worlds and settled at the middle of each one, the way iron sinks to form a core. Each world caught seeds in proportion to how much material it gathered as it formed, so a big world holds more than a small one. But heat matters far more than the count. Twice the seeds makes twice the motes, while a core only a little hotter makes many times more (see [Steep with heat](#steep-with-heat)). So a world's magic depends mostly on how hot its core is, and a small world like Null, whose core has cooled, makes none at all.
 - **Most star systems have none.** Seeds are so rare that most clouds of gas never held any, and the one Earth formed from didn't. Earth's core is hot, but there's nothing in it for the heat to work on. That's why the life the [Ark](The%20Ark.md) carried had no magic until it reached Moko.
@@ -198,7 +198,7 @@ Because nothing in nature insulates, released magic floods into whatever it touc
 Conducting and storing are different things.
 
 - **Free motes** hop through conductors and spread themselves out quickly, the way current runs through a wire. A flare is free motes, and it drains into whatever it touches.
-- **Trapped motes** sit in protected slots: pockets where an atom is held apart from its neighbors, so the mote inside isn't knocked loose and its tone isn't scrambled. The iron in blood, caged in hemoglobin, is the most important trap there is (see [Processing](#processing)). Some crystals have them too. Trapped motes leak out at their own slow rate no matter what the object is touching, which is why an enchanted sword lying on the ground keeps its enchantment.
+- **Trapped motes** sit in protected slots: pockets where an atom is held apart from its neighbors, so the mote inside isn't knocked loose and its tone isn't scrambled. The iron in blood, caged in hemoglobin, is the most important trap there is (see [Processing](#processing)). Some crystals have them too. Trapped motes leak out at their own slow rate no matter what the object is touching, which is why a potion on a shelf or a crystal in a riverbed keeps its charge.
 
 Trapped motes leak one at a time. A mote in a trap can't climb over the trap's wall, but it can slip through it, the way real particles tunnel through barriers (see [Tunneling](#tunneling)). Every trapped mote has the same small chance of slipping out in any given moment. That chance doesn't depend on how full the store is or what it's touching, and nothing is pushing the motes out: lined-up motes attract each other, so if anything a full store holds itself together. Three things follow:
 
@@ -206,7 +206,7 @@ Trapped motes leak one at a time. A mote in a trap can't climb over the trap's w
 - **Tighter traps last far longer.** A slightly thicker wall makes slipping through it far less likely, so half-lives range from moments to ages. Crystal traps are among the tightest (see [Lineages — Crystal bones](Lineages.md#crystal-bones)); a potion fades much sooner. Real half-lives span the same kind of range, from a split second to billions of years.
 - **The more stored, the more radiates.** That radiation can be measured to gauge someone's magical reserves. In living creatures it's called an aura (see [Casting — Aura reading](Casting.md#aura-reading)).
 
-A mote that slips out of a trap comes out moving, and it slows down among the atoms around it, warming them (see [Glints](#glints)). That's why [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) stay warm.
+A mote that slips out of a trap comes out moving, and it slows down among the atoms around it, warming them (see [Glints](#glints)). That's why [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) stay warm for centuries.
 
 **Magic dust:** a flare pushes motes out without a focus. Those loose motes latch onto floating dust, and because they come from one creature's blood they share its tone, so the charged grains pull together into a drifting haze that clings to clothes and skin. The haze falls apart and settles as the motes leak back into the background.
 
@@ -253,10 +253,10 @@ Put together, the easiest draw there is is a drained caster with a piece of char
 
 Other limits:
 
-- **Only spare charge can be drawn.** Charge only runs from fuller to emptier. A rock, a table, or the ground underfoot sits at the background level, so it has nothing to give a caster who isn't drained, and even a drained one gets charge out of it no faster than ordinary [recovery](Casting.md#recovery). What's worth drawing from is anything filled above the background, like an enchanted item or a charged object; a living creature's blood; and Magic Metal, which sits at the background level but holds an enormous amount there (see [Magic Metal — How much it can supply](Magic%20Metal.md#how-much-it-can-supply)).
+- **Only spare charge can be drawn.** Charge only runs from fuller to emptier. A rock, a table, or the ground underfoot sits at the background level, so it has nothing to give a caster who isn't drained, and even a drained one gets charge out of it no faster than ordinary [recovery](Casting.md#recovery). What's worth drawing from is anything filled above the background, like a potion or a charged object; a living creature's blood; and Magic Metal, which sits at the background level but holds an enormous amount there (see [Magic Metal — How much it can supply](Magic%20Metal.md#how-much-it-can-supply)).
 - **Contact area matters.** More empty slots against the source means more charge crossing at once. A fingertip draws slowly; a closed fist or a palm flat on the source draws quickly.
 - **The caster can only take what they have room for.** Like [recovery](Casting.md#recovery), drawing slows as the caster fills, and stops when they're full.
-- **Trapped charge comes out slower than free charge.** A store of free motes empties into a drawing hand almost at once. Trapped motes have to leave their traps first, so enchantments and potions give up their charge gradually. Magic Metal is the exception: it [superconducts](Magic%20Metal.md#superconductivity), so a drawing hand takes charge out of it as easily as the planet puts charge in.
+- **Trapped charge comes out slower than free charge.** A store of free motes empties into a drawing hand almost at once. Trapped motes have to leave their traps first, so potions and crystals give up their charge gradually. Magic Metal is the exception: it [superconducts](Magic%20Metal.md#superconductivity), so a drawing hand takes charge out of it as easily as the planet puts charge in.
 - **Drawn charge points the wrong way.** Charge that comes in from outside isn't lined up with the caster's own [signature](Casting.md#signatures). The blood holds it as it arrives, and it's turned into line as the blood circulates through the caster's bones. Casting freshly drawn charge straight back out works, but the bone has to turn it on the way through, which wastes some as heat.
 - **Living things resist.** A creature's blood is a store like any other, and a caster touching skin can draw on it. But the source can close the gates to its own skin, the same way a mage [hides an aura](Casting.md#reading-and-hiding), and a conscious, unwilling target is hard to draw from (see [Casting — Living targets](Casting.md#living-targets)). Someone asleep or drained is not.
 
@@ -336,9 +336,11 @@ Random, unaligned matter doesn't do this, which is why ordinary rocks and tables
 
 ## Magic items
 
-Enchanted magical items hold trapped motes, radiate them, and slowly lose their magic properties unless recharged by something or someone.
+Magic can't be put on an object as a lasting spell. An item only holds charge, and what happens to that charge is up to whoever uses it. There are three kinds:
 
-Potions are also magical items that slowly lose their magic potency over time.
+- **Charged items,** like crystals, hold trapped motes. They slowly leak and run down unless something recharges them.
+- **[Keyed items](Casting.md#keyed-items)** are lined up with their owner's tone, and answer that person more easily until it fades.
+- **Potions** hold charge in a liquid, and lose their potency over time.
 
 Items made from [Magic Metal](Magic%20Metal.md) will not lose their magical ability on a world with a magical core, because the planet's flow keeps them topped up. Taken off such a world, they starve and drain like anything else.
 

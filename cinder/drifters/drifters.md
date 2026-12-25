@@ -8,7 +8,7 @@ The Drifters are [Cinder](../Cinder.md)'s third society: nomads who live aboard 
 
 A Drifter airship is a hot air balloon envelope over a gondola or a cluster of lashed-together gondolas. Its lift comes from heated air, not gas, so it carries no hydrogen to explode, and it can rise or sink just by feeding or starving the burner.
 
-- **Burners.** The heat comes from [Phoenix eggs](../../biomes/desert/geo/Phoenix%20eggs.md), geodes that give off a constant magical heat. They burn without fuel, which suits a people who can't stop to gather any. The danger is that a cracked egg dumps all its heat at once, so a careless crew can cook or burst its own envelope.
+- **Burners.** The heat comes from [Phoenix eggs](../../biomes/desert/geo/Phoenix%20eggs.md), geodes that give off a steady magical heat for centuries, cooling too slowly for anyone to notice. A ship's eggs are handed down for generations. They burn without fuel, which suits a people who can't stop to gather any. The danger is that a cracked egg dumps all its heat at once, so a careless crew can cook or burst its own envelope.
 - **No steering.** Drifters don't fight the wind. They change altitude to find a current going roughly where they want, and then they ride it. Anything with an engine or a sail driving against the wind is considered rude to the sky.
 - **Flotillas.** Ships travel in loose groups tied together by long lines. A flotilla can split up when the winds divide and meet up again weeks later when they come back together.
 

@@ -16,7 +16,7 @@ Seven grades, each holding one tenth the Magic Metal of the grade above. All coi
 | 2 | 10% | 10⁻¹ | deci- | **Decum** | Tithe | Founders. Rarely re-struck from old stock. |
 | 3 | 1% | 10⁻² | centi- | **Centum** | Hum | Founders; struck again in the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) |
 | 4 | 0.1% | 10⁻³ | milli- | **Millum** | Spark | Founders and every mint since |
-| 5 | 0.01% | 10⁻⁴ | deci-milli- | **Demillum** | Glint | Post-war kingdoms |
+| 5 | 0.01% | 10⁻⁴ | deci-milli- | **Demillum** | Flicker | Post-war kingdoms |
 | 6 | 0.001% | 10⁻⁵ | centi-milli- | **Cemillum** | Dustbit | Post-war kingdoms |
 | 7 | 0.0001% | 10⁻⁶ | micro- | **Mikrum** | Ashbit | Post-war kingdoms |
 
@@ -30,7 +30,7 @@ The Founders never struck anything finer than a Millum, but their ledgers counte
 
 The bottom three grades were first struck by kingdoms in the [Age of Darkness](../ages/Age%20%283%29%20of%20Darkness.md) who had only scraps to mint with. They took the names from surviving Founder ledgers, because [Vaelish](Language.md#vaelish--the-prestige-dialect) administrators always reach for a Founder word when there is one. Everyone else calls them by their vernacular names, per the [two-layer rule](Language.md#the-two-layers).
 
-Street names come from how each coin feels when someone draws on it. A Korum gives so much that it surges in with every heartbeat, so it's a **Heart**. A Centum is a steady **hum** against the palm. A Millum is one quick prickle, a **spark**, and a Demillum is barely there and gone, a **glint**. Below that nothing can be felt at all: a Cemillum is a **Dustbit**, a bit of dust, and a Mikrum, less still, is an **Ashbit**.
+Street names come from how each coin feels when someone draws on it. A Korum gives so much that it surges in with every heartbeat, so it's a **Heart**. A Centum is a steady **hum** against the palm. A Millum is one quick prickle, a **spark**, and a Demillum is barely there and gone, a **flicker**. Below that nothing can be felt at all: a Cemillum is a **Dustbit**, a bit of dust, and a Mikrum, less still, is an **Ashbit**.
 
 Dialects shift these the usual way. Vallic has its own compounds for every grade, since Dwarves and Gnomes handle more coin metal than anyone. Dock Cant drops the grades and just says *heavy* and *light*. In [Mistspeech](Language.md#mistspeech--the-preserver) the word for coin is the old Standard word for the dead.
 
