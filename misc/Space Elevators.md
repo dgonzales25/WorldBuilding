@@ -24,7 +24,7 @@ A rope is also very thin and very dark. From the ground, it fades out of sight w
 
 The climbers and the stations both run on Magic Metal batteries. The climber's reactor draws off its batteries to drive it up the rope (see [Magic Metal — Reactors](Magic%20Metal.md#reactors--magic-into-electricity)), and it carries spare batteries up as freight to power the station at the top.
 
-That freight was the point. Magic Metal only recharges on a world with a magical core, and only while it sits in the core's upward flow (see [Magic Metal — A battery that refills itself](Magic%20Metal.md#a-battery-that-refills-itself)). A station that far up gets almost none of that flow, so the batteries it runs on only drain. The elevators ran a constant loop: charged batteries up, drained batteries down to refill in the deep charging shafts below the anchor (see [Magic Metal — How much it can supply](Magic%20Metal.md#how-much-it-can-supply)). That loop is also how Magic Metal left the magic worlds at all. Batteries rode the elevator up, then went out on ships from the station.
+That freight was the point. Magic Metal only recharges on a world with a magical core, and only while it sits in the core's upward flow (see [Magic Metal — A battery that refills itself](Magic%20Metal.md#a-battery-that-refills-itself)). A station that far up gets almost none of that flow, so the batteries it runs on only drain. The elevators ran a constant loop: charged batteries up, drained batteries down to refill at the anchor. That loop is also how Magic Metal left the magic worlds at all. Batteries rode the elevator up, then went out on ships from the station.
 
 Once nobody was running the loop, every station's batteries had a countdown.
 
