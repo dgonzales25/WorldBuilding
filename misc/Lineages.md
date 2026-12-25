@@ -139,7 +139,7 @@ A chain of crystal segments grown in line works like a single long channel, the 
 
 ### Signature — fixed for life
 
-Each new segment, and each new layer on an old one, grows seeded from the crystal next to it and locks in the tone of the charge that crystal holds. A young native's first crystal grows in its parent's charge, so it starts near its parent's tone. So **the whole skeleton shares one signature, and it barely moves over a native's whole life.** A broken segment regrows seeded from its neighbors and comes back on the same axis, so a native's signature can't jump the way a badly broken bone shifts a person's. The break itself is still bad: a cracked segment dumps its charge into the flesh around it in one painful burst.
+Each new segment, and each new layer on an old one, grows seeded from the crystal next to it and locks in the tone of the charge that crystal holds. A young native's first crystal grows in its parent's charge, so it starts near its parent's tone. So **the whole skeleton shares one signature, and it barely moves over a native's whole life.** A broken segment regrows seeded from its neighbors and comes back on the same tone, so a native's signature can't jump the way a badly broken bone shifts a person's. The break itself is still bad: a cracked segment dumps its charge into the flesh around it in one painful burst.
 
 The layers can be read. A cut segment shows its growth rings, and someone who knows natives can tell an animal's age from them.
 
@@ -156,7 +156,7 @@ Crystal bones outlast the bodies around them. They sit in the ground for years, 
 Buried deep enough for long enough, a native skeleton can make [Magic Metal](Magic%20Metal.md#natural-magic-metal) without any blood at all, if it comes to rest against a **vein of iron**.
 
 1. **The crystals keep catching the flow.** Deep underground the planet's flow runs denser than at the surface (see [Magic — Source](Magic.md#source)), and a buried skeleton's crystals keep trapping it, as they did in life.
-2. **The crystals line it up.** Motes that pass through crystal come out pointing along its axis, the same way bone [filters tone](Casting.md#bone-as-a-tone-filter).
+2. **The crystals line it up.** Motes that pass through crystal come out in its tone, the same way bone [filters tone](Casting.md#bone-as-a-tone-filter).
 3. **The iron catches what leaks.** Trapped motes always leak (see [Magic — Free and Trapped Motes](Magic.md#free-and-trapped-motes)). In ordinary rock they scatter and are lost. Against iron, which has more slots than almost anything and conducts cleanly, they land in the iron still lined up.
 4. **Hydrogen frees the iron.** Ore is iron bound up with oxygen, and pressure alone can't turn it into metal. Deep down, hot water reacting with certain rocks gives off hydrogen, which pulls the oxygen out. Real rocks do this, and natural iron-nickel metal is found where it happens. The crystals' lined-up charge [speeds the reaction up](Magic.md#tunneling) right where they touch the vein.
 5. **The ground does the forging.** Burial heat and the weight of the rock above press the loaded iron together until its motes bind into pairs (see [Magic — Pairs](Magic.md#pairs)).
@@ -239,7 +239,7 @@ A proposed sorting of the species written so far.
 
 - **What the crystal is made of.** Which mineral, and which metal sits in its pockets.
 - **Phoenix Eggs.** Are [Phoenix Eggs](../biomes/desert/geo/Phoenix%20eggs.md) fossil crystals from very large, very old natives that never touched iron, packed tighter by the ground over ages until they were unstable?
-- **Fossil signatures.** Natural Magic Metal was loaded by one skeleton along one axis. If Magic Metal [signatures](Magic%20Metal.md#signatures-not-yet-decided) are ever adopted, does a fossil seam answer a dead native's signature that no living thing shares?
+- **Fossil signatures.** Natural Magic Metal was loaded by one skeleton in one tone. If Magic Metal [signatures](Magic%20Metal.md#signatures-not-yet-decided) are ever adopted, does a fossil seam answer a dead native's signature that no living thing shares?
 - **Native minds.** Are any natives intelligent enough to cast on purpose rather than by instinct?
 - **Eating.** How much nourishment do Ancestors get from native food, and can natives digest Ark life?
 - **Native names.** Native species get plain vernacular names like everything else (see [Language — Vernacular Compounding](Language.md#vernacular-compounding)), but does anyone on Moko know which life is native and which came on the Ark?

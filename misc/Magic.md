@@ -64,16 +64,22 @@ Every particle that carries a count has an antiparticle with the opposite count.
 
 ## Tone
 
-Every mote carries a **tone**: a direction, but not one in the room. It points in an internal space of its own, the way real protons and neutrons carry a direction physicists call isospin. A tone can point any way in that space, but turning the object a mote sits in doesn't turn its tone. A sword's motes keep the same tone however the sword tumbles. **The force between two motes depends on the angle between their tones:**
+Every mote carries a **tone**: a direction, but not one in the room. It points in an internal space of its own, the way real protons and neutrons carry a direction physicists call isospin. A tone can point any way in that space, but turning the object a mote sits in doesn't turn its tone. A sword's motes keep the same tone however the sword tumbles.
+
+**Picture tone as a color on a color wheel.** Every mote is some color. The same color pulls, the color straight across the wheel pushes, and the ones a quarter of the way around do neither. The colors only stand for the idea; nobody sees them. (Strictly, tones cover the surface of a globe rather than the rim of a wheel, but the wheel is enough for everything here.)
+
+**The force between two motes depends on how far apart their tones are:**
 
 - **The same tone:** they pull together, as hard as two motes can.
-- **Opposite tones:** they push apart, just as hard.
-- **Tones at right angles:** they don't push or pull each other at all. They do still turn each other toward their own tones, and that turning is strongest at right angles (see [Alignment](#alignment)).
-- **In between:** a partial push or pull, depending on the angle.
+- **Opposite tones,** straight across the wheel: they push apart, just as hard.
+- **Tones a quarter-wheel apart:** they don't push or pull each other at all. They do still turn each other toward their own tones, and that turning is strongest here (see [Alignment](#alignment)).
+- **In between:** a partial push or pull, depending on how far apart they are.
 
 The force always acts along the straight line between the two motes. It pulls or pushes, but it never twists. It's the one force behind every effect magic has on matter.
 
 **Between two motes it's almost nothing.** One mote pulling on another does far less than anyone could ever feel (see [Glints](#glints) for why). Magic is weak one mote at a time and strong only in bulk, the way gravity is: gravity is the weakest force there is between two particles, yet it holds planets together, because every bit of mass adds to it. Magic adds up the same way, with one difference: only motes with lined-up tones add up. Random tones cancel.
+
+**The whole object shares one tone.** A magnet has two poles, one at each end. A lined-up object has none: its tone runs all the way through it, so every part of a sword pulls or pushes the same way, whichever way it's turned.
 
 **Why tone isn't a direction in space.** If it were, a mote's direction would turn whenever the thing holding it turned. Tilting an arm would change a caster's signature, and a pushed object would twist around until it was being pulled, the way a real magnet flips over and snaps to another. Because tone doesn't turn, a push stays a push and a signature stays a person's own.
 
@@ -92,7 +98,7 @@ Because it only reaches neighbors, it only works where neighbors stay put in ord
 Casting lines the patches up, and once they're lined up they stay. To turn a patch back, heat has to turn every mote in it together and tear it loose from its snags. A small patch gets turned by ordinary jostling all the time; a large one almost never does. It's the same reason the specks on real magnetic tape hold a recording for years, while specks that are too small lose it almost at once. Three consequences follow:
 
 - **A little alignment spreads.** Motes loaded into an object pull the object's own patches into line with them, and the spare tone leaves with the glints they throw off. A caster doesn't have to fill an object, only line up what's already there.
-- **Competing alignments blend.** An object can't stay split for long: patches pull their neighbors into line across every boundary, so it settles on one direction. But that direction isn't either side's. It points between them, weighted toward whichever side loaded more. If one side keeps feeding in more, the object turns toward them gradually, patch by patch as each tears loose from its snags. Two equal loads on opposite ends of the same axis cancel, and the object is left pointing nowhere.
+- **Competing alignments blend.** An object can't stay split for long: patches pull their neighbors into line across every boundary, so it settles on one direction. But that direction isn't either side's. It points between them, weighted toward whichever side loaded more. If one side keeps feeding in more, the object turns toward them gradually, patch by patch as each tears loose from its snags. Two equal loads of exactly opposite tones cancel, and the object is left pointing nowhere.
 - **Holding is cheaper than taking.** Lined-up patches hold each other in line, and snags hold them where they are, so a lined-up object resists being turned, the way a real magnet resists being flipped back (physicists call this hysteresis). A challenger has to push past the snags before the object starts to turn at all.
 
 Alignment fades. Heat turns the smallest patches first and the larger ones more slowly, and contact with random matter feeds in motes of random tone, so a lined-up object drifts back to random unless something keeps it aligned. How fast depends on patch size, and patch size depends on how orderly the material is. Metal's long, neat rows grow large patches that hold for a long time. Stone's jumbled grains make small ones that let go quickly. Liquids and air can't keep patches at all, because their atoms never stay put (see [Conductors](#conductors)). [Magic Metal](Magic%20Metal.md) is the far end of the scale: its whole shared state is one patch, and it never lets go.
@@ -296,7 +302,7 @@ See [Casting](Casting.md) for the full mechanics: how blood, marrow, bone, and a
 
 Because everything conducts and raw motes point every which way, the hard part of magic isn't putting energy out. It's **steering it and lining it up**. Released motes want to flood into everything nearby with scrambled tones; skill is forcing them down one path, all pointing the same way, to one target. That's what a **focus** does. A flare without a focus has no path, sprays in every direction, and ends up as magic dust.
 
-Every person's bones line motes up along an axis that belongs to them alone, their **signature** (see [Casting — Signatures](Casting.md#signatures)). Push and pull are the two ends of that axis. Because an object settles on one direction, two casters working on the same object pull its tone between their axes, and it turns toward whichever is feeding it more (see [Casting — Contests](Casting.md#contests)).
+Every person's bones line motes up on a tone that belongs to them alone, their **signature** (see [Casting — Signatures](Casting.md#signatures)). A caster can send only two tones: their own, which pulls, and the one straight across the [color wheel](#tone), which pushes. Because an object settles on one tone, two casters working on the same object drag it to somewhere between theirs, and it turns toward whichever is feeding it more (see [Casting — Contests](Casting.md#contests)).
 
 Living creatures make hard targets. A creature's blood is already lined up with its own signature, so a caster has to overpower all of it, and the creature feels it happening and can fight back. Defending close to the body is cheap and reaching across distance is expensive (see [Casting — Living targets](Casting.md#living-targets)).
 
@@ -324,7 +330,7 @@ On its own this force is slight, and how slight depends on how much charge is li
 
 Random, unaligned matter doesn't do this, which is why ordinary rocks and tables sit together quietly. [Null Metal](Null%20Metal.md) can't be lined up at all, so this pull doesn't touch it.
 
-**Flaring** changes the scale entirely. A creature can push a flood of motes out through itself for a brief moment, spiking the force by orders of magnitude. From the same end of its axis as its own blood, a flare grabs: it pulls loose objects in. From the opposite end, it shoves, enough to physically deflect an incoming weapon. This takes skill and can't be sustained; it's a controlled overload of the everyday force, not a different one (see [Casting — Throwing a sword](Casting.md#throwing-a-sword)).
+**Flaring** changes the scale entirely. A creature can push a flood of motes out through itself for a brief moment, spiking the force by orders of magnitude. In the creature's own tone, a flare grabs: it pulls loose objects in. In the opposite tone, it shoves, enough to physically deflect an incoming weapon. This takes skill and can't be sustained; it's a controlled overload of the everyday force, not a different one (see [Casting — Throwing a sword](Casting.md#throwing-a-sword)).
 
 ## Magic items
 
