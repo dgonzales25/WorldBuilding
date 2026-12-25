@@ -216,6 +216,7 @@ Outside Magic Metal, the drag only matters at enormous currents:
 
 - **Lightning** carries enough current that its drag on motes is real. Ground a bolt has struck holds stray magical charge for a while, and the glass tubes lightning fuses in sand can keep a little.
 - **Nerves** run on tiny electrical signals. Casting depends on that: steady nerve signals are how a caster holds their alignment (see [Casting — Mind and Body](Casting.md#2-mind-and-body)). It also runs the other way: heavy channeling drags a little current into the nerves, which is why over-channeling brings twitching and muscle spasms (see [Casting — Physical Limits](Casting.md#5-physical-limits-and-risks)).
+- **[Sky Jellies](../biomes/eurytopic/fauna/Sky%20jellies.md)** get around the waste by stacking thousands of thin layers of flesh, each adding a tiny push, until the current is strong enough to split water. Nearly all the magic still goes to heat.
 
 What doesn't happen: the drag needs both flows in the same conductor. [Null Metal](Null%20Metal.md), which carries neither, can't host it at all.
 
@@ -266,7 +267,7 @@ In the [Age of Magic](../ages/Age%20%284%29%20of%20Magic.md) this is a working r
 
 ## Coupling
 
-Besides pushing and pulling, which works on anything with slots, still or moving (see [Casting — Moving Things](Casting.md#4-moving-things)), everything magic does to matter is feeding something already there: a reaction that can run, an object that's moving, a force already at work. Magic never creates matter, and it never makes a reaction go that couldn't go on its own.
+Besides pushing and pulling, which works on anything with slots, still or moving (see [Casting — Moving Things](Casting.md#4-moving-things)), everything magic does to matter is feeding something already there: a reaction that can run, an object that's moving, a force already at work. Magic never creates matter, and it never makes a reaction go that couldn't go on its own. (An electric current can, and magic can drive a current, but then the electricity does the work and the magic pays for all of it; see [Magic and Electricity](#magic-and-electricity).)
 
 Fire is an ongoing reaction, so motes can pump it hotter and bigger. Empty air has nothing for the motes to couple to, so no fire appears. Heating kindling until it catches doesn't break the rule, because the kindling was always able to burn (see [Casting — Heating](Casting.md#heating)). A sword swing is already moving, so motes can make it hit harder. This is why every spell needs a source.
 
